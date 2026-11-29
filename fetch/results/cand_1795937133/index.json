@@ -1,0 +1,167 @@
+[
+ {
+  "n": 1,
+  "url": "https://www.freejobalert.com/articles/bhel-recruitment-2026-technician-apprentice-3085245",
+  "ok": true,
+  "status": 200,
+  "type": "html",
+  "chars": 48878,
+  "file": "001.md"
+ },
+ {
+  "n": 2,
+  "url": "https://www.freejobalert.com/articles/btsl-recruitment-2026-deputy-engineer-manager-supply-chain-3085061",
+  "ok": true,
+  "status": 200,
+  "type": "html",
+  "chars": 53914,
+  "file": "002.md"
+ },
+ {
+  "n": 3,
+  "url": "https://www.freejobalert.com/articles/cspdcl-recruitment-2026-graduate-apprentice-diploma-apprentice-3085639",
+  "ok": true,
+  "status": 200,
+  "type": "html",
+  "chars": 48589,
+  "file": "003.md"
+ },
+ {
+  "n": 4,
+  "url": "https://www.freejobalert.com/articles/directorate-of-social-justice-recruitment-2026-clerk-3085665",
+  "ok": true,
+  "status": 200,
+  "type": "html",
+  "chars": 47198,
+  "file": "004.md"
+ },
+ {
+  "n": 5,
+  "url": "https://www.freejobalert.com/articles/kea-lecturer-recruitment-2026-3085148",
+  "ok": true,
+  "status": 200,
+  "type": "html",
+  "chars": 63579,
+  "file": "005.md"
+ },
+ {
+  "n": 6,
+  "url": "https://www.freejobalert.com/articles/kea-recruitment-2026-lecturer-3085133",
+  "ok": true,
+  "status": 200,
+  "type": "html",
+  "chars": 56782,
+  "file": "006.md"
+ },
+ {
+  "n": 7,
+  "url": "https://www.freejobalert.com/articles/meity-scientist-b-recruitment-2026-apply-online-for-20-posts-3084454",
+  "ok": true,
+  "status": 200,
+  "type": "html",
+  "chars": 45603,
+  "file": "007.md"
+ },
+ {
+  "n": 8,
+  "url": "https://www.freejobalert.com/articles/nsic-recruitment-2026-chief-general-manager-manager-3083348",
+  "ok": true,
+  "status": 200,
+  "type": "html",
+  "chars": 64006,
+  "file": "008.md"
+ },
+ {
+  "n": 9,
+  "url": "https://www.freejobalert.com/articles/nsic-recruitment-2026-general-manager-deputy-general-manager-3083346",
+  "ok": true,
+  "status": 200,
+  "type": "html",
+  "chars": 61657,
+  "file": "009.md"
+ },
+ {
+  "n": 10,
+  "url": "https://www.freejobalert.com/articles/rcf-recruitment-2026-technician-trainee-junior-fireman-3085618",
+  "ok": true,
+  "status": 200,
+  "type": "html",
+  "chars": 64733,
+  "file": "010.md"
+ },
+ {
+  "n": 11,
+  "url": "https://www.freejobalert.com/articles/tcil-recruitment-2026-cloud-solution-architect-data-scientist-3085326",
+  "ok": true,
+  "status": 200,
+  "type": "html",
+  "chars": 50172,
+  "file": "011.md"
+ },
+ {
+  "n": 12,
+  "url": "https://www.indgovtjobs.in/2026/11/nsic-various-posts-recruitment.html",
+  "ok": true,
+  "status": 200,
+  "type": "html",
+  "chars": 16219,
+  "file": "012.md"
+ },
+ {
+  "n": 13,
+  "url": "https://www.meity.gov.in/static/uploads/2026/11/25f10c47770171bb6677b89ccc1eadf7.pdf",
+  "ok": true,
+  "status": 200,
+  "type": "pdf",
+  "chars": 8710,
+  "file": "013.md"
+ },
+ {
+  "n": 14,
+  "url": "https://career.nsic.co.in/",
+  "ok": true,
+  "status": 200,
+  "type": "html",
+  "chars": 1171,
+  "file": "014.md"
+ },
+ {
+  "n": 15,
+  "url": "https://www.nsic.co.in/Careers",
+  "ok": true,
+  "status": 200,
+  "type": "html",
+  "chars": 8937,
+  "file": "015.md"
+ },
+ {
+  "n": 16,
+  "url": "https://www.rcfltd.com/hr/recruitment",
+  "ok": false,
+  "status": 404,
+  "type": "html",
+  "chars": 64,
+  "file": "016.md"
+ },
+ {
+  "n": 17,
+  "url": "https://cetonline.karnataka.gov.in/kea/",
+  "ok": false,
+  "error": "ConnectTimeout: HTTPSConnectionPool(host='cetonline.karnataka.gov.in', port=443): Max retries exceeded with url: /kea/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='cetonline.karnataka.gov.in', port=443) at 0"
+ },
+ {
+  "n": 18,
+  "url": "https://trichy.bhel.com/tms/app_pro/Circular_%20Graduate%20App.%202026.pdf",
+  "ok": false,
+  "status": 403,
+  "type": "html",
+  "chars": 435,
+  "file": "018.md"
+ },
+ {
+  "n": 19,
+  "url": "https://cspdcl.co.in/cspdcl/frmRecruitment.aspx",
+  "ok": false,
+  "error": "ConnectTimeout: HTTPSConnectionPool(host='cspdcl.co.in', port=443): Max retries exceeded with url: /cspdcl/frmRecruitment.aspx (Caused by ConnectTimeoutError(<HTTPSConnection(host='cspdcl.co.in', port=443) at 0x76e4e"
+ }
+]
