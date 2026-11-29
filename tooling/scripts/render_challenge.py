@@ -6,7 +6,8 @@ Usage:  python3 render_reel.py spec.json [--no-tts]
 The fixed WELCOME scene (signature line) and END scene (website + 3 QR codes) are added
 automatically - the spec contains only the job scenes (first one must be kind "hook").
 See references/scene_kinds.md for every scene kind and its fields.
-Voice: ElevenLabs (config.json), one clip per scene, scene = clip + gap. Clips are cached
+Voice: ElevenLabs (config.json), one clip per scene, scene = clip + gap. When the ElevenLabs credits are used up
+it switches to Sarvam AI "aditya" (English, env SARVAM_KEY; see tts_engine.py) and goes on. Clips are cached
 by text so the welcome/end lines are only billed once.
 
 Optional spec fields (defaults keep the nightly GATE90 reel unchanged):
@@ -38,30 +39,62 @@ END = dict(kind="end", voice="Comment GATE ninety to get all the links. For test
 QRS = [("Telegram", "qr_telegram.jpeg"), ("Website", "qr_website.jpeg")]  # no mobile app any more (Naveen, 10 Nov 2026)
 
 # ---------------- TTS ----------------
-def tts(text, out, cache, use_api=True):
-    key = os.environ.get("XI") or CFG.get("elevenlabs_api_key")
+# ElevenLabs while its credits last, then Sarvam AI "aditya" in English (en-IN) for the rest of the run
+# (Ritu, 29 Nov 2026) - see tts_engine.py. Every clip is cached by engine + text, so re-renders don't re-bill.
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import tts_engine as TE
+SV_LANG = "en-IN"   # GATE90 voice is English
+
+def _xi_settings():
     voice = os.environ.get("VOICE_ID") or CFG["voice_id"]
     speed = float(os.environ.get("SPEED") or CFG.get("speed", 1.1))
-    h = hashlib.sha1(f"{voice}|{speed}|{CFG['tts_model']}|{text}".encode()).hexdigest()[:16]
-    cp = os.path.join(cache, h + ".wav")
-    if not os.path.exists(cp):
-        if use_api and key:
-            body = {"text": text, "model_id": CFG["tts_model"],
-                    "voice_settings": {"stability": 0.5, "similarity_boost": 0.75, "speed": speed}}
-            req = urllib.request.Request(
-                f"https://api.elevenlabs.io/v1/text-to-speech/{voice}?output_format=mp3_44100_128",
-                data=json.dumps(body).encode(), headers={"xi-api-key": key, "Content-Type": "application/json"})
-            try:
-                data = urllib.request.urlopen(req, timeout=120).read()
-            except urllib.error.HTTPError as e:
-                sys.exit(f"ElevenLabs error {e.code}: {e.read()[:300]}")
-            open(cp + ".mp3", "wb").write(data)
-            subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", cp + ".mp3", cp], check=True)
-        else:  # silent placeholder for layout tests (~13 chars/sec)
+    return voice, CFG["tts_model"], speed
+
+def xi_cache_path(text, cache):
+    voice, model, speed = _xi_settings()
+    h = hashlib.sha1(f"{voice}|{speed}|{model}|{text}".encode()).hexdigest()[:16]
+    return os.path.join(cache, h + ".wav")
+
+def tts(text, out, cache, use_api=True, cached_xi_ok=False):
+    """Write the clip for `text` to `out`; returns the engine used ("elevenlabs", "sarvam" or "silent")."""
+    key = os.environ.get("XI") or CFG.get("elevenlabs_api_key")
+    if not use_api or not (key or os.environ.get("SARVAM_KEY")):   # silent placeholder for layout tests (~13 chars/sec)
+        cp = os.path.join(cache, "silent_" + hashlib.sha1(text.encode()).hexdigest()[:16] + ".wav")
+        if not os.path.exists(cp):
             d = max(1.5, len(text) / 15)
             subprocess.run(["ffmpeg", "-y", "-v", "error", "-f", "lavfi", "-i", "anullsrc=r=44100:cl=mono",
                             "-t", str(d), cp], check=True)
-    shutil.copy(cp, out)
+        shutil.copy(cp, out); return "silent"
+    cp = xi_cache_path(text, cache)
+    if os.path.exists(cp) and (cached_xi_ok or not TE.xi_exhausted()):
+        shutil.copy(cp, out); return "elevenlabs"
+    if key and not TE.xi_exhausted():
+        try:
+            TE.elevenlabs(text, cp + ".tmp.wav", key, *_xi_settings())
+            os.replace(cp + ".tmp.wav", cp)
+            shutil.copy(cp, out); return "elevenlabs"
+        except TE.Exhausted as e:
+            TE.mark_exhausted(str(e))
+    sp = TE.sarvam_cache_path(text, cache, SV_LANG)
+    if not os.path.exists(sp):
+        TE.sarvam(text, sp + ".tmp.wav", SV_LANG)
+        os.replace(sp + ".tmp.wav", sp)
+    shutil.copy(sp, out); return "sarvam"
+
+def voice_scenes(scenes, work, cache, use_api, min_dur_fn):
+    """Voice every scene into work/s<i>.wav, set s["dur"], return the engine used. One voice per reel: if the
+    credits run out half-way the whole reel is re-voiced with Sarvam; a reel fully in the ElevenLabs cache keeps it."""
+    gap = CFG.get("scene_gap_s", 0.4)
+    def run(cached_xi_ok):
+        used = set()
+        for i, s in enumerate(scenes):
+            p = f"{work}/s{i}.wav"; used.add(tts(s["voice"], p, cache, use_api, cached_xi_ok))
+            s["dur"] = max(dur(p) + gap, min_dur_fn(s), s.get("min_dur", 0))
+        return used
+    used = run(TE.xi_exhausted() and all(os.path.exists(xi_cache_path(s["voice"], cache)) for s in scenes))
+    if {"elevenlabs", "sarvam"} <= used:
+        used = run(False)
+    return "+".join(sorted(used))
 
 dur = lambda p: float(subprocess.check_output(["ffprobe", "-v", "error", "-show_entries", "format=duration",
                                                 "-of", "csv=p=0", p]))
@@ -259,10 +292,7 @@ def main():
     series = spec.get("series", "GATE ME 90 Days Challenge")
     out = spec["out"]; work = out + ".work"; os.makedirs(work, exist_ok=True)
     cache = os.path.join(os.path.dirname(os.path.abspath(out)), ".tts_cache"); os.makedirs(cache, exist_ok=True)
-    gap = CFG.get("scene_gap_s", 0.4)
-    for i, s in enumerate(scenes):
-        p = f"{work}/s{i}.wav"; tts(s["voice"], p, cache, use_api)
-        s["dur"] = max(dur(p) + gap, min_dur(s), s.get("min_dur", 0))
+    engine = voice_scenes(scenes, work, cache, use_api, min_dur)   # ElevenLabs, or Sarvam once credits are out
     ins = sum((["-i", f"{work}/s{i}.wav"] for i in range(len(scenes))), [])
     flt = "".join(f"[{i}]aresample=44100,aformat=channel_layouts=mono,apad=whole_dur={s['dur']}[a{i}];" for i, s in enumerate(scenes))
     flt += "".join(f"[a{i}]" for i in range(len(scenes))) + \
@@ -317,7 +347,7 @@ def main():
         st += s["dur"]
     ff.stdin.close(); ff.wait()
     shutil.rmtree(work, ignore_errors=True)
-    print(json.dumps({"out": out, "duration_s": round(total, 1), "scenes": len(scenes)}))
+    print(json.dumps({"out": out, "duration_s": round(total, 1), "scenes": len(scenes), "voice": engine}))
 
 if __name__ == "__main__":
     main()

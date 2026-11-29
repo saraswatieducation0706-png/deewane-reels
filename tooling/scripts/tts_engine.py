@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
-"""Voice engines for the job videos and teasers (used by render_reel.py and render_job_landscape.py).
+"""Voice engines for every renderer in this repo: job videos/teasers (render_reel.py, render_job_landscape.py),
+GATE90 reels (render_challenge.py, render_landscape.py) and Christ's Blessings (christs-blessings/tooling/cb_common.py).
 
 Rule (Ritu, 29 Nov 2026): no more ElevenLabs top-ups. Use the ElevenLabs credits that are left; as soon as
 ElevenLabs reports them used up (quota_exceeded / 401 / 402 about credits), switch to Sarvam AI
@@ -69,7 +70,7 @@ def elevenlabs(text, wav, key, voice, model, speed):
         data = urllib.request.urlopen(req, timeout=120).read()
     except urllib.error.HTTPError as e:
         msg = e.read()[:500].decode("utf-8", "replace")
-        if e.code == 402 or (e.code in (401, 403, 429) and CREDIT_WORDS.search(msg)):
+        if is_credit_error(e.code, msg):
             raise Exhausted(f"{e.code} {msg}")
         sys.exit(f"ElevenLabs error {e.code}: {msg[:300]}")
     open(wav + ".mp3", "wb").write(data)
@@ -83,8 +84,10 @@ def sarvam_text(text):
     return re.sub(r"\s+", " ", TAG.sub(" ", text)).strip()
 
 
-def sarvam_cache_path(text, cache):
-    h = hashlib.sha1(f"sarvam|{SV_SPEAKER}|{SV_MODEL}|{SV_PACE}|{sarvam_text(text)}".encode()).hexdigest()[:16]
+def sarvam_cache_path(text, cache, lang="hi-IN", pace=None):
+    pace = SV_PACE if pace is None else pace
+    tag = "" if lang == "hi-IN" else f"{lang}|"          # keeps the job-video cache names unchanged
+    h = hashlib.sha1(f"sarvam|{tag}{SV_SPEAKER}|{SV_MODEL}|{pace}|{sarvam_text(text)}".encode()).hexdigest()[:16]
     return os.path.join(cache, "sv_" + h + ".wav")
 
 
@@ -103,9 +106,9 @@ def _chunks(text):
     return out
 
 
-def _sarvam_request(chunk, key):
-    body = {"text": chunk, "target_language_code": "hi-IN", "speaker": SV_SPEAKER, "model": SV_MODEL,
-            "pace": SV_PACE, "speech_sample_rate": 24000, "enable_preprocessing": True}
+def _sarvam_request(chunk, key, lang, pace):
+    body = {"text": chunk, "target_language_code": lang, "speaker": SV_SPEAKER, "model": SV_MODEL,
+            "pace": pace, "speech_sample_rate": 24000, "enable_preprocessing": True}
     for attempt in range(5):
         req = urllib.request.Request("https://api.sarvam.ai/text-to-speech", data=json.dumps(body).encode(),
                                      headers={"api-subscription-key": key, "Content-Type": "application/json"})
@@ -125,15 +128,22 @@ def _sarvam_request(chunk, key):
     sys.exit(f"Sarvam error after 5 tries: {err}")
 
 
-def sarvam(text, wav):
-    """Write `wav` (44.1 kHz mono, like the ElevenLabs clips) for `text` with Sarvam aditya."""
+def is_credit_error(code, msg):
+    """True when an ElevenLabs HTTP error means the credits are used up."""
+    return code == 402 or (code in (401, 403, 429) and bool(CREDIT_WORDS.search(msg or "")))
+
+
+def sarvam(text, wav, lang="hi-IN", pace=None):
+    """Write `wav` (44.1 kHz mono, like the ElevenLabs clips) for `text` with Sarvam aditya.
+    lang: "hi-IN" for Hinglish (job videos), "en-IN" for English (GATE90, Christ's Blessings)."""
+    pace = SV_PACE if pace is None else pace
     key = os.environ.get("SARVAM_KEY")
     if not key:
         sys.exit("STOP: ElevenLabs credits are used up and SARVAM_KEY is not set - "
                  "add the Sarvam key to the cloud routine's environment")
     parts = []
     for j, chunk in enumerate(_chunks(sarvam_text(text))):
-        for k, b64 in enumerate(_sarvam_request(chunk, key)):
+        for k, b64 in enumerate(_sarvam_request(chunk, key, lang, pace)):
             p = f"{wav}.{j}_{k}.part.wav"
             open(p, "wb").write(base64.b64decode(b64)); parts.append(p)
     if not parts:
