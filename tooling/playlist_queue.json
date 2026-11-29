@@ -149,7 +149,8 @@
     "slot": "2026-11-29T18:00+05:30",
     "type": "roundup",
     "playlist": "PLclE7tdz8arc",
-    "status": "pending"
+    "status": "done",
+    "video_id": "A5fj1toP2oM"
   },
   {
     "media": "https://raw.githubusercontent.com/saraswatieducation0706-png/deewane-reels/main/2026-11-29/01_video.mp4",
@@ -157,7 +158,8 @@
     "slot": "2026-11-29T20:00+05:30",
     "type": "permanent",
     "playlist": "PLbjTnj-t5GknGF9SMm4uOIsIlmKVMPQVE",
-    "status": "pending"
+    "status": "done",
+    "video_id": "K6RvLbk0R6c"
   },
   {
     "media": "https://raw.githubusercontent.com/saraswatieducation0706-png/deewane-reels/main/2026-11-29/02_video.mp4",
@@ -165,6 +167,7 @@
     "slot": "2026-11-29T22:00+05:30",
     "type": "permanent",
     "playlist": "PLbjTnj-t5GknGF9SMm4uOIsIlmKVMPQVE",
-    "status": "pending"
+    "status": "done",
+    "video_id": "oXjLXiaeTb4"
   }
 ]
