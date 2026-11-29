@@ -1,0 +1,35 @@
+[
+ {
+  "n": 1,
+  "url": "https://www.nsic.co.in/documents/PDFs/Careers/career_20261120163919.pdf",
+  "ok": true,
+  "status": 200,
+  "type": "pdf",
+  "chars": 46073,
+  "file": "001.md"
+ },
+ {
+  "n": 2,
+  "url": "https://www.nsic.co.in/documents/PDFs/Careers/career_20261120164031.pdf",
+  "ok": true,
+  "status": 200,
+  "type": "pdf",
+  "chars": 40926,
+  "file": "002.md"
+ },
+ {
+  "n": 3,
+  "url": "https://cetonline.karnataka.gov.in/keawebentry456/dsepuerpc2026/PU_RPC_NOTI_26112026kannada.pdf",
+  "ok": false,
+  "error": "ConnectTimeout: HTTPSConnectionPool(host='cetonline.karnataka.gov.in', port=443): Max retries exceeded with url: /keawebentry456/dsepuerpc2026/PU_RPC_NOTI_26112026kannada.pdf (Caused by ConnectTimeoutError(<HTTPSConn"
+ },
+ {
+  "n": 4,
+  "url": "https://www.indgovtjobs.in/2026/11/kea-lecturer-recruitment.html",
+  "ok": true,
+  "status": 200,
+  "type": "html",
+  "chars": 15428,
+  "file": "004.md"
+ }
+]
