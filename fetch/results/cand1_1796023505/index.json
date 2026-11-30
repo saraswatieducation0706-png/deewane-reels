@@ -1,0 +1,89 @@
+[
+ {
+  "n": 1,
+  "url": "https://www.freejobalert.com/articles/meity-scientist-b-recruitment-2026-apply-online-for-20-posts-3084454",
+  "ok": true,
+  "status": 200,
+  "type": "html",
+  "chars": 45959,
+  "file": "001.md"
+ },
+ {
+  "n": 2,
+  "url": "https://www.freejobalert.com/articles/jkssb-junior-engineer-civil-recruitment-2026-3076234",
+  "ok": true,
+  "status": 200,
+  "type": "html",
+  "chars": 43626,
+  "file": "002.md"
+ },
+ {
+  "n": 3,
+  "url": "https://www.freejobalert.com/articles/bhel-recruitment-2026-medical-officer-gdmo-3085539",
+  "ok": true,
+  "status": 200,
+  "type": "html",
+  "chars": 52143,
+  "file": "003.md"
+ },
+ {
+  "n": 4,
+  "url": "https://www.freejobalert.com/articles/rcf-recruitment-2026-technician-trainee-junior-fireman-3085618",
+  "ok": true,
+  "status": 200,
+  "type": "html",
+  "chars": 64615,
+  "file": "004.md"
+ },
+ {
+  "n": 5,
+  "url": "https://www.freejobalert.com/articles/cabs-drdo-recruitment-2027-junior-research-fellow-jrf-3085544",
+  "ok": true,
+  "status": 200,
+  "type": "html",
+  "chars": 48903,
+  "file": "005.md"
+ },
+ {
+  "n": 6,
+  "url": "https://www.meity.gov.in/static/uploads/2026/11/25f10c47770171bb6677b89ccc1eadf7.pdf",
+  "ok": true,
+  "status": 200,
+  "type": "pdf",
+  "chars": 8710,
+  "file": "006.md"
+ },
+ {
+  "n": 7,
+  "url": "https://www.meity.gov.in/recruitment",
+  "ok": true,
+  "status": 200,
+  "type": "html",
+  "chars": 44,
+  "file": "007.md"
+ },
+ {
+  "n": 8,
+  "url": "https://jkssb.nic.in/",
+  "ok": false,
+  "error": "SSLError: HTTPSConnectionPool(host='jkssb.nic.in', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable"
+ },
+ {
+  "n": 9,
+  "url": "https://careers.bhel.in/",
+  "ok": false,
+  "status": 403,
+  "type": "html",
+  "chars": 342,
+  "file": "009.md"
+ },
+ {
+  "n": 10,
+  "url": "https://www.rcfltd.com/hrd/careers",
+  "ok": false,
+  "status": 404,
+  "type": "html",
+  "chars": 61,
+  "file": "010.md"
+ }
+]
