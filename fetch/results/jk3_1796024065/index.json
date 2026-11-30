@@ -1,0 +1,26 @@
+[
+ {
+  "n": 1,
+  "url": "https://govtjobsalert.in/jkssb-junior-engineer-civil-recruitment-2026/",
+  "ok": true,
+  "status": 200,
+  "type": "html",
+  "chars": 41969,
+  "file": "001.md"
+ },
+ {
+  "n": 2,
+  "url": "https://quicksarkari.com/jkssb-je-civil-recruitment-2026/",
+  "ok": true,
+  "status": 200,
+  "type": "html",
+  "chars": 16695,
+  "file": "002.md"
+ },
+ {
+  "n": 3,
+  "url": "https://jkssb.nic.in/Pdf/Advertisement_11OF2026_27102026.pdf",
+  "ok": false,
+  "error": "SSLError: HTTPSConnectionPool(host='jkssb.nic.in', port=443): Max retries exceeded with url: /Pdf/Advertisement_11OF2026_27102026.pdf (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FA"
+ }
+]
