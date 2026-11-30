@@ -7,7 +7,7 @@ The fixed WELCOME scene (signature line) and END scene (website + 3 QR codes) ar
 automatically - the spec contains only the job scenes (first one must be kind "hook").
 See references/scene_kinds.md for every scene kind and its fields.
 Voice: ElevenLabs (config.json), one clip per scene, scene = clip + gap. When the ElevenLabs credits are used up
-it switches to Sarvam AI "aditya" (English, env SARVAM_KEY; see tts_engine.py) and goes on. Clips are cached
+it switches to DIG Voice in the lecture voice (Hinglish scripts; see tts_engine.py) and goes on. Clips are cached
 by text so the welcome/end lines are only billed once.
 
 Optional spec fields (defaults keep the nightly GATE90 reel unchanged):
@@ -39,11 +39,12 @@ END = dict(kind="end", voice="Comment GATE ninety to get all the links. For test
 QRS = [("Telegram", "qr_telegram.jpeg"), ("Website", "qr_website.jpeg")]  # no mobile app any more (Naveen, 10 Nov 2026)
 
 # ---------------- TTS ----------------
-# ElevenLabs while its credits last, then Sarvam AI "aditya" in English (en-IN) for the rest of the run
-# (Ritu, 29 Nov 2026) - see tts_engine.py. Every clip is cached by engine + text, so re-renders don't re-bill.
+# ElevenLabs while its credits last, then straight to our own DIG Voice in the lecture voice (no Sarvam) -
+# Ritu, 30 Nov 2026; see tts_engine.py. Once DIG Voice is in use the reel scripts are written in Hinglish
+# (Devanagari + English terms), like the lectures. Every clip is cached by engine + text.
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import tts_engine as TE
-SV_LANG = "en-IN"   # GATE90 voice is English
+CHAIN = ("elevenlabs", "digvoice")
 
 def _xi_settings():
     voice = os.environ.get("VOICE_ID") or CFG["voice_id"]
@@ -55,46 +56,39 @@ def xi_cache_path(text, cache):
     h = hashlib.sha1(f"{voice}|{speed}|{model}|{text}".encode()).hexdigest()[:16]
     return os.path.join(cache, h + ".wav")
 
+# Hinglish versions of the fixed English lines, used once DIG Voice speaks (it reads Hindi letters only)
+HINGLISH_FIXED = {
+    WELCOME["voice"]: "[warmly] नमस्ते दोस्तों, उम्मीद है आपकी exam की preparation अच्छी चल रही है।",
+    END["voice"]: "[warmly] सारे links के लिए comment कीजिए GATE ninety. Test series और study material के लिए "
+                  "visit कीजिए web dot D I G career thrust dot com. QR codes scan करके हमारे Telegram channel "
+                  "से जुड़िए, और website भी देखिए।",
+}
+
 def tts(text, out, cache, use_api=True, cached_xi_ok=False):
-    """Write the clip for `text` to `out`; returns the engine used ("elevenlabs", "sarvam" or "silent")."""
-    key = os.environ.get("XI") or CFG.get("elevenlabs_api_key")
-    if not use_api or not (key or os.environ.get("SARVAM_KEY")):   # silent placeholder for layout tests (~13 chars/sec)
+    """Write the clip for `text` to `out`; returns the engine used ("elevenlabs", "digvoice" or "silent")."""
+    if use_api and TE.xi_exhausted():
+        text = HINGLISH_FIXED.get(text, text)
+    if not use_api:   # silent placeholder for layout tests (~13 chars/sec)
         cp = os.path.join(cache, "silent_" + hashlib.sha1(text.encode()).hexdigest()[:16] + ".wav")
         if not os.path.exists(cp):
             d = max(1.5, len(text) / 15)
             subprocess.run(["ffmpeg", "-y", "-v", "error", "-f", "lavfi", "-i", "anullsrc=r=44100:cl=mono",
                             "-t", str(d), cp], check=True)
         shutil.copy(cp, out); return "silent"
-    cp = xi_cache_path(text, cache)
-    if os.path.exists(cp) and (cached_xi_ok or not TE.xi_exhausted()):
-        shutil.copy(cp, out); return "elevenlabs"
-    if key and not TE.xi_exhausted():
-        try:
-            TE.elevenlabs(text, cp + ".tmp.wav", key, *_xi_settings())
-            os.replace(cp + ".tmp.wav", cp)
-            shutil.copy(cp, out); return "elevenlabs"
-        except TE.Exhausted as e:
-            TE.mark_exhausted(str(e))
-    sp = TE.sarvam_cache_path(text, cache, SV_LANG)
-    if not os.path.exists(sp):
-        TE.sarvam(text, sp + ".tmp.wav", SV_LANG)
-        os.replace(sp + ".tmp.wav", sp)
-    shutil.copy(sp, out); return "sarvam"
+    key = os.environ.get("XI") or CFG.get("elevenlabs_api_key")
+    try:
+        path, engine = TE.clip(text, cache, CHAIN, xi=(key, *_xi_settings()), xi_path=xi_cache_path(text, cache),
+                               cached_xi_ok=cached_xi_ok, dv_kind="hinglish")
+    except Exception as e:     # credits ran out on this very line: say the Hinglish version of a fixed line
+        if type(e).__name__ != "UnknownWords" or HINGLISH_FIXED.get(text, text) == text:
+            raise
+        return tts(HINGLISH_FIXED[text], out, cache, use_api, cached_xi_ok)
+    shutil.copy(path, out); return engine
 
 def voice_scenes(scenes, work, cache, use_api, min_dur_fn):
-    """Voice every scene into work/s<i>.wav, set s["dur"], return the engine used. One voice per reel: if the
-    credits run out half-way the whole reel is re-voiced with Sarvam; a reel fully in the ElevenLabs cache keeps it."""
-    gap = CFG.get("scene_gap_s", 0.4)
-    def run(cached_xi_ok):
-        used = set()
-        for i, s in enumerate(scenes):
-            p = f"{work}/s{i}.wav"; used.add(tts(s["voice"], p, cache, use_api, cached_xi_ok))
-            s["dur"] = max(dur(p) + gap, min_dur_fn(s), s.get("min_dur", 0))
-        return used
-    used = run(TE.xi_exhausted() and all(os.path.exists(xi_cache_path(s["voice"], cache)) for s in scenes))
-    if {"elevenlabs", "sarvam"} <= used:
-        used = run(False)
-    return "+".join(sorted(used))
+    """Voice all scenes (one voice per reel; see tts_engine.voice_scenes). Returns the engine used."""
+    return TE.voice_scenes(scenes, work, cache, use_api, CFG.get("scene_gap_s", 0.4), min_dur_fn,
+                           tts, xi_cache_path, dur, spoken_fn=lambda t: HINGLISH_FIXED.get(t, t))
 
 dur = lambda p: float(subprocess.check_output(["ffprobe", "-v", "error", "-show_entries", "format=duration",
                                                 "-of", "csv=p=0", p]))
@@ -292,7 +286,7 @@ def main():
     series = spec.get("series", "GATE ME 90 Days Challenge")
     out = spec["out"]; work = out + ".work"; os.makedirs(work, exist_ok=True)
     cache = os.path.join(os.path.dirname(os.path.abspath(out)), ".tts_cache"); os.makedirs(cache, exist_ok=True)
-    engine = voice_scenes(scenes, work, cache, use_api, min_dur)   # ElevenLabs, or Sarvam once credits are out
+    engine = voice_scenes(scenes, work, cache, use_api, min_dur)   # ElevenLabs, then the next voice once credits are out
     ins = sum((["-i", f"{work}/s{i}.wav"] for i in range(len(scenes))), [])
     flt = "".join(f"[{i}]aresample=44100,aformat=channel_layouts=mono,apad=whole_dur={s['dur']}[a{i}];" for i, s in enumerate(scenes))
     flt += "".join(f"[a{i}]" for i in range(len(scenes))) + \

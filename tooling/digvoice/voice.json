@@ -1,0 +1,29 @@
+{
+ "_about": "DIG Voice - the ONE definition of our own voices. Everything reads this folder: the PC app (LocalVoice\\dig_voice, used by the video lectures) updates its copy from this repo every time it loads the voice, and every cloud run clones the repo. To upgrade DIG Voice, change this folder (code, samples, this file), raise 'version' and the voice_id that changed (new clips are then made; old cached clips are not reused), merge to main.",
+ "version": "1.0",
+ "hinglish": {
+  "voice_id": "rasa-m-explaining-v1",
+  "about": "Lecture voice: IndicF5 (MIT) cloning AI4Bharat Rasa Hindi male studio samples (CC BY 4.0). Reads Devanagari only; English words go through hindi_text.py + hinglish_words.json.",
+  "credit": "Voice: AI4Bharat Rasa dataset (CC BY 4.0)",
+  "model_repo": "ai4bharat/IndicF5",
+  "vocoder_repo": "charactr/vocos-mel-24khz",
+  "nfe_step": 32,
+  "cfg_strength": 2.0,
+  "default_speed": 1.07,
+  "styles": {
+   "explain": "CONV_06",
+   "calm": "studio_explaining",
+   "question": "CONV_13",
+   "excited": "SURPRISE_03",
+   "warm": "HAPPY_02",
+   "serious": "WIKI_01"
+  }
+ },
+ "en_us": {
+  "voice_id": "kokoro-am_michael-v1",
+  "about": "American English male for Christ's Blessings: Kokoro-82M (Apache-2.0) voice am_michael, chosen by Ritu 30 Nov 2026.",
+  "model_repo": "hexgrad/Kokoro-82M",
+  "voice": "am_michael",
+  "default_speed": 1.0
+ }
+}

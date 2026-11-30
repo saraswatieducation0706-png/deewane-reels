@@ -32,8 +32,9 @@ def spoken(text):
     return text.replace("LORD", "Lord")
 
 
-# ElevenLabs while its credits last; once ElevenLabs says they are used up, Sarvam AI "aditya" (English, en-IN)
-# for this clip and every later one, and the run goes on (Ritu, 29 Nov 2026). Shared logic: tooling/scripts/tts_engine.py.
+# ElevenLabs while its credits last; then Sarvam AI "aditya" (English, en-IN); once Sarvam is used up too, our own
+# DIG Voice "en-us" (American male am_michael, Kokoro). Each switch holds for this clip and every later one, and
+# the run goes on (Ritu, 29-30 Nov 2026). Shared logic: tooling/scripts/tts_engine.py; DIG Voice: tooling/digvoice.
 import sys, urllib.error  # noqa: E402
 sys.path.insert(0, os.path.join(HERE, "..", "..", "tooling", "scripts"))
 import tts_engine as TE  # noqa: E402
@@ -76,8 +77,43 @@ def _sarvam_clip(say, speed):
     return wav, js, "sarvam"
 
 
+def _alignment_from_words(say, words, seconds):
+    """Kokoro word timings -> per-character alignment of `say` (same format as ElevenLabs')."""
+    starts, ends = [None] * len(say), [None] * len(say)
+    pos = 0
+    for w, a, b in words:
+        w = w.strip()
+        i = say.find(w, pos) if w else -1
+        if i < 0:
+            continue
+        for k in range(i, i + len(w)):
+            starts[k] = a + (b - a) * (k - i) / max(1, len(w)); ends[k] = a + (b - a) * (k - i + 1) / max(1, len(w))
+        pos = i + len(w)
+    if all(s is None for s in starts):
+        return _estimate_alignment(say, seconds)
+    last = 0.0                                   # spaces / punctuation take the time of the previous character
+    for k in range(len(say)):
+        if starts[k] is None:
+            starts[k] = ends[k] = last
+        last = ends[k]
+    return {"characters": list(say), "character_start_times_seconds": starts, "character_end_times_seconds": ends}
+
+
+def _digvoice_clip(say, speed):
+    wav = TE.digvoice_cache_path(say, CACHE, "en-us", speed)
+    js = wav[:-4] + ".json"
+    if not (os.path.exists(wav) and os.path.exists(js)):
+        words = TE.digvoice(say, wav + ".tmp.wav", "en-us", speed) or []
+        os.replace(wav + ".tmp.wav", wav)
+        secs = float(subprocess.check_output(["ffprobe", "-v", "error", "-show_entries", "format=duration",
+                                              "-of", "csv=p=0", wav]))
+        json.dump(_alignment_from_words(say, words, secs), open(js, "w"))
+    return wav, js, "digvoice"
+
+
 def _clip(text, speed=None, cached_xi_ok=None):
-    """Return (audio_path, alignment_json_path, engine)."""
+    """Return (audio_path, alignment_json_path, engine).
+    Chain: ElevenLabs -> Sarvam AI (aditya, en-IN) -> DIG Voice "en-us" (am_michael) - Ritu, 29-30 Nov 2026."""
     cached_xi_ok = _CACHED_XI_OK if cached_xi_ok is None else cached_xi_ok
     speed = speed or CFG["speed"]
     say = spoken(text)
@@ -85,6 +121,8 @@ def _clip(text, speed=None, cached_xi_ok=None):
     if os.path.exists(mp3) and (cached_xi_ok or not TE.xi_exhausted()):
         return mp3, js, "elevenlabs"
     key = os.environ.get("XI")
+    if not key and not TE.xi_exhausted():
+        TE.mark_exhausted("no ElevenLabs key (XI not set)")
     if key and not TE.xi_exhausted():
         body = json.dumps({
             "text": say, "model_id": CFG["tts_model"],
@@ -114,7 +152,12 @@ def _clip(text, speed=None, cached_xi_ok=None):
             open(mp3, "wb").write(base64.b64decode(d["audio_base64"]))
             json.dump(d["alignment"], open(js, "w"))
             return mp3, js, "elevenlabs"
-    return _sarvam_clip(say, speed)
+    if not TE.sarvam_out():
+        try:
+            return _sarvam_clip(say, speed)
+        except TE.SarvamOut:
+            pass
+    return _digvoice_clip(say, speed)
 
 
 def tts(text, speed=None):
@@ -127,12 +170,14 @@ def tts(text, speed=None):
 def voice_all(texts, speed=None):
     """Voice every line of one video before it is built, so the whole video has ONE voice: if the ElevenLabs
     credits run out half-way, everything is re-voiced with Sarvam; after the switch, a video whose lines are all
-    in the ElevenLabs cache keeps that voice (no billing). Returns "elevenlabs" or "sarvam"."""
+    in the ElevenLabs cache keeps that voice (no billing). Returns "elevenlabs", "sarvam" or "digvoice"."""
     global _CACHED_XI_OK
     speed = speed or CFG["speed"]
     _CACHED_XI_OK = TE.xi_exhausted() and all(os.path.exists(_xi_paths(spoken(t), speed)[0]) for t in texts)
     used = {_clip(t, speed)[2] for t in texts}
-    if len(used) > 1:
+    for _ in range(2):                   # an engine ran out half-way: voice it all again with the next one
+        if len(used) <= 1:
+            break
         _CACHED_XI_OK = False
         used = {_clip(t, speed)[2] for t in texts}
     engine = "+".join(sorted(used)) or "none"

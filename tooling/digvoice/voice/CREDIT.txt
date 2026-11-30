@@ -1,0 +1,2 @@
+Reference voice: AI4Bharat Rasa dataset, Hindi male speaker, file HIN_M_WIKI_00637. Licence CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
+Credit line for video descriptions: Voice: AI4Bharat Rasa dataset (CC BY 4.0)

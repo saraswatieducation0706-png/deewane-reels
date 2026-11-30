@@ -250,7 +250,7 @@ def main():
     scenes = ([dict(WELCOME)] if spec.get("welcome") else []) + spec["scenes"] + [dict(END)]
     out = spec["out"]; work = out + ".work"; os.makedirs(work, exist_ok=True)
     cache = os.path.join(os.path.dirname(os.path.abspath(out)), ".tts_cache"); os.makedirs(cache, exist_ok=True)
-    engine = rr.voice_scenes(scenes, work, cache, use_api, min_dur)   # ElevenLabs, or Sarvam once credits are out
+    engine = rr.voice_scenes(scenes, work, cache, use_api, min_dur)   # ElevenLabs, then the next voice once credits are out
     ins = sum((["-i", f"{work}/s{i}.wav"] for i in range(len(scenes))), [])
     flt = "".join(f"[{i}]aresample=44100,aformat=channel_layouts=mono,apad=whole_dur={s['dur']}[a{i}];" for i, s in enumerate(scenes))
     flt += "".join(f"[a{i}]" for i in range(len(scenes))) + \

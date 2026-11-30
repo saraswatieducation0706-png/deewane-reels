@@ -19,6 +19,11 @@ This file is read by the scheduled runs. Never put API keys or tokens in this pu
 ## Setup (every run)
 1. `add_repo` saraswatieducation0706-png/deewane-reels (push); `git clone --depth 1 https://github.com/saraswatieducation0706-png/deewane-reels ~/deewane-reels` (10-min timeout).
 2. For reel runs: export the ElevenLabs key exactly as the `deewane-job-reels` skill's set-up step says (never print it, never commit it).
+   **Voice (Ritu, 30 Nov 2026):** ElevenLabs while its credits last, then our own **DIG Voice** in the lecture voice
+   (no Sarvam for GATE90). Before writing the reel, run `python3 tooling/scripts/tts_engine.py status --probe`.
+   If ElevenLabs has fewer than ~2,000 characters left (or is "USED UP"), this reel is made with DIG Voice:
+   `export TTS_ENGINE=digvoice` and write the voice lines in **Hinglish** (step B.3). DIG Voice needs env
+   `HF_TOKEN` (cloud environment) and installs itself on first use (a few minutes; or `bash tooling/digvoice/setup.sh`).
 3. `pip install --break-system-packages -q weasyprint` if `import weasyprint` fails. ffmpeg and pandoc are needed.
 4. Commit as "Deewane Reels Bot <bot@digcareerthrust.com>"; before pushing: `git fetch origin main && git rebase origin/main`.
 
@@ -94,6 +99,15 @@ For each day N (row N of the Master Schedule):
      never use the word "free" for anything but the practice PDF;
      LAST: `toppers` scene, title "Day P Toppers", voice congratulating them by name (ranks, shared ranks).
    - Voice: English, "GATE M. E.", numbers in words where natural; ≤ 30 words per scene.
+   - **With DIG Voice** (setup step 2): voice lines in Hinglish like the lectures and job videos: Hindi in Devanagari,
+     English terms in English letters ("आज का subject है Engineering Mechanics"), one tone tag per scene
+     ([excited] hook, [calm] topic/tip, [warmly] toppers), numbers in Hindi words or digits. On-screen text stays
+     English. Set `"end_voice"` only if you change the ending (the renderer already has Hinglish welcome/end lines).
+     Before rendering: `python3 -c "import sys; sys.path.insert(0,'tooling/scripts'); import tts_engine as T, json;
+     s=json.load(open('<spec>')); print(T.digvoice_missing([x['voice'] for x in s['scenes']]))"` - every English word
+     printed needs a Devanagari spelling in `tooling/digvoice/hinglish_words.json` (add, commit with the reel).
+     The renderer stops with exit code 7 and the same list if one is missing. Credit line in the description:
+     "Voice: AI4Bharat Rasa dataset (CC BY 4.0)".
    - Render, check 3 frames, then `tooling/scripts/thumbnail.py <dir>/DayN --org "GATE ME" --big "DAY N/90" --line "<Topic>" --badge "Test Tonight 7 PM" --badge2 "<X> Days to GATE" --header "90 DAYS CHALLENGE"` (never the default "NEW GOVT JOB" header: misleading on a study reel, YOUTUBE_RULES §7).
 4. Copy `DayN_reel.mp4` + `DayN_cover.jpg` to `gate90/reels/`, delete reels of days older than N−3 from that folder,
    push, wait for raw URL HTTP 200.

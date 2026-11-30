@@ -7,7 +7,8 @@ The fixed WELCOME scene (signature line) and END scene (website + 3 QR codes) ar
 automatically - the spec contains only the job scenes (first one must be kind "hook").
 See references/scene_kinds.md for every scene kind and its fields.
 Voice: ElevenLabs (config.json), one clip per scene, scene = clip + gap. When the ElevenLabs credits are used
-up it switches to Sarvam AI "aditya" (needs env SARVAM_KEY; see tts_engine.py) and the run goes on.
+up it switches to Sarvam AI "aditya" (env SARVAM_KEY), and when those are used up to our own DIG Voice in the
+lecture voice (see tts_engine.py); the run goes on.
 Clips are cached by engine + text so the welcome/end lines are only billed once.
 """
 import subprocess, os, sys, json, hashlib, urllib.request, shutil
@@ -36,10 +37,11 @@ TEASER_END = dict(kind="teaser_end", voice="[excited] पूरी details व�
 QRS = [("Telegram", "qr_telegram.jpeg"), ("Website", "qr_website.jpeg")]  # no mobile app any more (Naveen, 10 Nov 2026)
 
 # ---------------- TTS ----------------
-# ElevenLabs while its credits last, then Sarvam AI "aditya" for the rest of the run (Ritu, 29 Nov 2026) -
-# see tts_engine.py. Every clip is cached by engine + text, so re-renders don't re-bill.
+# ElevenLabs while its credits last, then Sarvam AI "aditya", then our own DIG Voice (lecture voice) - Ritu,
+# 29-30 Nov 2026; see tts_engine.py. Every clip is cached by engine + text, so re-renders don't re-bill.
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import tts_engine as TE
+CHAIN = ("elevenlabs", "sarvam", "digvoice")
 
 def _xi_settings():
     # job videos/teasers: Hindi-English young male voice on ElevenLabs v3 (Naveen, 23 Nov 2026)
@@ -53,49 +55,28 @@ def xi_cache_path(text, cache):
     h = hashlib.sha1(f"{voice}|{speed}|{model}|{text}".encode()).hexdigest()[:16]
     return os.path.join(cache, h + ".wav")
 
-def tts(text, out, cache, use_api=True, cached_xi_ok=False):
-    """Write the clip for `text` to `out`; returns the engine used ("elevenlabs", "sarvam" or "silent").
-    cached_xi_ok: after the switch, still use an ElevenLabs clip that is already in the cache."""
-    key = os.environ.get("XI") or CFG.get("elevenlabs_api_key")
-    if not use_api or not (key or os.environ.get("SARVAM_KEY")):   # silent placeholder for layout tests (~13 chars/sec)
+def tts(text, out, cache, use_api=True, cached_xi_ok=False, chain=CHAIN, xi_settings=None,
+        sv_lang="hi-IN"):
+    """Write the clip for `text` to `out`; returns the engine used ("elevenlabs", "sarvam", "digvoice" or
+    "silent"). cached_xi_ok: after the switch, still use an ElevenLabs clip that is already in the cache."""
+    if not use_api:   # silent placeholder for layout tests (~13 chars/sec)
         cp = os.path.join(cache, "silent_" + hashlib.sha1(text.encode()).hexdigest()[:16] + ".wav")
         if not os.path.exists(cp):
             d = max(1.5, len(text) / 15)
             subprocess.run(["ffmpeg", "-y", "-v", "error", "-f", "lavfi", "-i", "anullsrc=r=44100:cl=mono",
                             "-t", str(d), cp], check=True)
         shutil.copy(cp, out); return "silent"
-    cp = xi_cache_path(text, cache)
-    if os.path.exists(cp) and (cached_xi_ok or not TE.xi_exhausted()):
-        shutil.copy(cp, out); return "elevenlabs"
-    if key and not TE.xi_exhausted():
-        try:
-            TE.elevenlabs(text, cp + ".tmp.wav", key, *_xi_settings())
-            os.replace(cp + ".tmp.wav", cp)
-            shutil.copy(cp, out); return "elevenlabs"
-        except TE.Exhausted as e:
-            TE.mark_exhausted(str(e))
-    sp = TE.sarvam_cache_path(text, cache)
-    if not os.path.exists(sp):
-        TE.sarvam(text, sp + ".tmp.wav")
-        os.replace(sp + ".tmp.wav", sp)
-    shutil.copy(sp, out); return "sarvam"
+    settings = (xi_settings or _xi_settings)()
+    key = os.environ.get("XI") or CFG.get("elevenlabs_api_key")
+    h = hashlib.sha1(f"{settings[0]}|{settings[2]}|{settings[1]}|{text}".encode()).hexdigest()[:16]
+    path, engine = TE.clip(text, cache, chain, xi=(key, *settings), xi_path=os.path.join(cache, h + ".wav"),
+                           cached_xi_ok=cached_xi_ok, sv_lang=sv_lang, dv_kind="hinglish")
+    shutil.copy(path, out); return engine
 
 def voice_scenes(scenes, work, cache, use_api, min_dur_fn):
-    """Voice every scene into work/s<i>.wav, set s["dur"], and return the engine used.
-    One voice per video: if the credits run out half-way, the whole video is re-voiced with Sarvam, and after
-    the switch a video whose clips are all still in the ElevenLabs cache keeps that voice (no billing)."""
-    gap = CFG.get("scene_gap_s", 0.4)
-    def run(cached_xi_ok):
-        used = set()
-        for i, s in enumerate(scenes):
-            p = f"{work}/s{i}.wav"; used.add(tts(s["voice"], p, cache, use_api, cached_xi_ok))
-            s["dur"] = max(dur(p) + gap, min_dur_fn(s), s.get("min_dur", 0))
-        return used
-    all_xi_cached = TE.xi_exhausted() and all(os.path.exists(xi_cache_path(s["voice"], cache)) for s in scenes)
-    used = run(all_xi_cached)
-    if {"elevenlabs", "sarvam"} <= used:
-        used = run(False)
-    return "+".join(sorted(used))
+    """Voice all scenes (one voice per video; see tts_engine.voice_scenes). Returns the engine used."""
+    return TE.voice_scenes(scenes, work, cache, use_api, CFG.get("scene_gap_s", 0.4), min_dur_fn,
+                           tts, xi_cache_path, dur)
 
 dur = lambda p: float(subprocess.check_output(["ffprobe", "-v", "error", "-show_entries", "format=duration",
                                                 "-of", "csv=p=0", p]))
