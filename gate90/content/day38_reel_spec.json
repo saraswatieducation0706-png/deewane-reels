@@ -1,0 +1,25 @@
+{
+ "out": "Day38_reel.mp4",
+ "footer": "Day 38/90  •  67 days to GATE 2027",
+ "scenes": [
+  {"kind": "hook", "title": ["DAY 38/90", "ENTROPY"],
+   "sub": "Why heat never flows uphill on its own",
+   "voice": "Day thirty eight of the GATE M. E. ninety days challenge, sixty seven days to go! Today, the second law, where most thermo marks are won or lost."},
+  {"kind": "card", "title": "Today's Topic", "lines": ["Thermodynamics", "Second Law & Entropy"],
+   "voice": "Today's topic is the second law of thermodynamics and entropy, from heat engines and the Carnot cycle to the Clausius inequality."},
+  {"kind": "steps", "title": "Cover Today",
+   "steps": ["Kelvin-Planck & Clausius", "Carnot engine, fridge, HP", "Clausius inequality", "Entropy change & generation"],
+   "voice": "Cover the Kelvin Planck and Clausius statements, Carnot engines, refrigerators and heat pumps, the Clausius inequality, then entropy change and entropy generation."},
+  {"kind": "card", "title": "Quick Tip",
+   "lines": ["Carnot eff. = 1 − TL/TH", "Always use Kelvin", "COP(HP) = COP(R) + 1"],
+   "voice": "Quick tip. Carnot efficiency is one minus T low over T high, with temperatures in kelvin, never Celsius. And for the same temperatures, heat pump C O P equals refrigerator C O P plus one."},
+  {"kind": "dates", "title": "Today's Plan",
+   "lines": [["Practice PDF", "Telegram, now"], ["Test (₹1 course)", "7 to 9 PM"], ["Take test", "Telegram link / website"], ["Toppers", "Next reel"]],
+   "voice": "Grab the practice PDF on Telegram now. Tonight's test runs seven to nine P. M. Take it through the link in our Telegram channel, or simply visit our website, on mobile or laptop."},
+  {"kind": "toppers", "title": "Day 37 Toppers",
+   "entries": [{"rank": 1, "name": "Rahul Yadav", "marks": "26/30"},
+               {"rank": 1, "name": "Shivam Sahu", "marks": "26/30"},
+               {"rank": 3, "name": "Sai Avinash", "marks": "18.34/30"}],
+   "voice": "First law toppers! Rahul Yadav and Shivam Sahu share rank one with twenty six out of thirty. Sai Avinash takes rank three. Great work!"}
+ ]
+}
