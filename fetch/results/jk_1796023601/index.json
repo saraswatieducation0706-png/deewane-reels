@@ -1,0 +1,29 @@
+[
+ {
+  "n": 1,
+  "url": "https://jkssb.nic.in/Pdf/Advertisement_11OF2026_27102026.pdf",
+  "ok": false,
+  "error": "SSLError: HTTPSConnectionPool(host='jkssb.nic.in', port=443): Max retries exceeded with url: /Pdf/Advertisement_11OF2026_27102026.pdf (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FA"
+ },
+ {
+  "n": 2,
+  "url": "http://jkssb.nic.in/Pdf/Advertisement_11OF2026_27102026.pdf",
+  "ok": false,
+  "error": "ConnectTimeout: HTTPConnectionPool(host='jkssb.nic.in', port=80): Max retries exceeded with url: /Pdf/Advertisement_11OF2026_27102026.pdf (Caused by ConnectTimeoutError(<HTTPConnection(host='jkssb.nic.in', port=80) a"
+ },
+ {
+  "n": 3,
+  "url": "http://jkssb.nic.in/",
+  "ok": false,
+  "error": "ConnectTimeout: HTTPConnectionPool(host='jkssb.nic.in', port=80): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPConnection(host='jkssb.nic.in', port=80) at 0x7b1546803e10>, 'Connection to jkssb"
+ },
+ {
+  "n": 4,
+  "url": "https://www.freejobalert.com/articles/cabs-drdo-recruitment-2027-junior-research-fellow-jrf-3085544",
+  "ok": true,
+  "status": 200,
+  "type": "html",
+  "chars": 48903,
+  "file": "004.md"
+ }
+]
