@@ -1,0 +1,125 @@
+[
+ {
+  "n": 1,
+  "url": "https://www.govtjobsalert.in/",
+  "ok": true,
+  "status": 200,
+  "type": "html",
+  "chars": 29248,
+  "file": "001.md"
+ },
+ {
+  "n": 2,
+  "url": "https://www.govtjobguru.in/?s=jkssb",
+  "ok": true,
+  "status": 200,
+  "type": "html",
+  "chars": 103,
+  "file": "002.md"
+ },
+ {
+  "n": 3,
+  "url": "https://www.sarkariexam.com/?s=jkssb",
+  "ok": true,
+  "status": 200,
+  "type": "html",
+  "chars": 2205,
+  "file": "003.md"
+ },
+ {
+  "n": 4,
+  "url": "https://www.rojgarresult.com/?s=jkssb",
+  "ok": true,
+  "status": 200,
+  "type": "html",
+  "chars": 14841,
+  "file": "004.md"
+ },
+ {
+  "n": 5,
+  "url": "https://www.quicksarkari.com/",
+  "ok": true,
+  "status": 200,
+  "type": "html",
+  "chars": 40317,
+  "file": "005.md"
+ },
+ {
+  "n": 6,
+  "url": "https://www.indgovtjobs.in/search?q=jkssb",
+  "ok": true,
+  "status": 200,
+  "type": "html",
+  "chars": 55207,
+  "file": "006.md"
+ },
+ {
+  "n": 7,
+  "url": "https://upsc.gov.in/whats-new",
+  "ok": true,
+  "status": 200,
+  "type": "html",
+  "chars": 9864,
+  "file": "007.md"
+ },
+ {
+  "n": 8,
+  "url": "https://www.ibps.in/",
+  "ok": true,
+  "status": 200,
+  "type": "html",
+  "chars": 5299,
+  "file": "008.md"
+ },
+ {
+  "n": 9,
+  "url": "https://opportunities.rbi.org.in/Scripts/Vacancies.aspx",
+  "ok": true,
+  "status": 200,
+  "type": "html",
+  "chars": 63,
+  "file": "009.md"
+ },
+ {
+  "n": 10,
+  "url": "https://www.powergrid.in/en/job-opportunities",
+  "ok": true,
+  "status": 200,
+  "type": "html",
+  "chars": 220916,
+  "file": "010.md"
+ },
+ {
+  "n": 11,
+  "url": "https://careers.ntpc.co.in/",
+  "ok": false,
+  "status": 403,
+  "type": "html",
+  "chars": 148,
+  "file": "011.md"
+ },
+ {
+  "n": 12,
+  "url": "https://www.iocl.com/latest-job-opening",
+  "ok": true,
+  "status": 307,
+  "type": "html",
+  "chars": 74,
+  "file": "012.md"
+ },
+ {
+  "n": 13,
+  "url": "https://www.coalindia.in/career-cil/jobs-coal-india/",
+  "ok": false,
+  "status": 403,
+  "type": "html",
+  "chars": 75,
+  "file": "013.md"
+ },
+ {
+  "n": 14,
+  "url": "https://gpsc.gujarat.gov.in/",
+  "ok": false,
+  "error": "ConnectionError: HTTPSConnectionPool(host='gpsc.gujarat.gov.in', port=443): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPSConnection(host='gpsc.gujarat.gov.in', port=443): Failed to establish a "
+ }
+]
