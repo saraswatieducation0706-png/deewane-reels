@@ -1,0 +1,53 @@
+[
+ {
+  "n": 1,
+  "url": "https://www.lpsc.gov.in/docs/ADVERTISEMENT_05-12-2026.pdf",
+  "ok": true,
+  "status": 200,
+  "type": "pdf",
+  "chars": 5213,
+  "file": "001.md"
+ },
+ {
+  "n": 2,
+  "url": "https://slprb.ap.gov.in/2026_PDFS/SLPRB_AP_SI_Notification_2026.pdf",
+  "ok": false,
+  "error": "ConnectTimeout: HTTPSConnectionPool(host='slprb.ap.gov.in', port=443): Max retries exceeded with url: /2026_PDFS/SLPRB_AP_SI_Notification_2026.pdf (Caused by ConnectTimeoutError(<HTTPSConnection(host='slprb.ap.gov.in"
+ },
+ {
+  "n": 3,
+  "url": "http://slprb.ap.gov.in/2026_PDFS/SLPRB_AP_SI_COMM_PTO_Notification_2026.pdf",
+  "ok": false,
+  "error": "ConnectTimeout: HTTPConnectionPool(host='slprb.ap.gov.in', port=80): Max retries exceeded with url: /2026_PDFS/SLPRB_AP_SI_COMM_PTO_Notification_2026.pdf (Caused by ConnectTimeoutError(<HTTPConnection(host='slprb.ap."
+ },
+ {
+  "n": 4,
+  "url": "http://slprb.ap.gov.in/2026_PDFS/PressNote_dated_26112026.pdf",
+  "ok": false,
+  "error": "ConnectTimeout: HTTPConnectionPool(host='slprb.ap.gov.in', port=80): Max retries exceeded with url: /2026_PDFS/PressNote_dated_26112026.pdf (Caused by ConnectTimeoutError(<HTTPConnection(host='slprb.ap.gov.in', port="
+ },
+ {
+  "n": 5,
+  "url": "https://www.slprb.ap.gov.in/",
+  "ok": false,
+  "error": "ConnectTimeout: HTTPSConnectionPool(host='www.slprb.ap.gov.in', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.slprb.ap.gov.in', port=443) at 0x70d9a4b64b90>, 'C"
+ },
+ {
+  "n": 6,
+  "url": "https://www.freejobalert.com/articles/meity-scientist-b-recruitment-2026-apply-online-for-20-posts-3084454",
+  "ok": true,
+  "status": 200,
+  "type": "html",
+  "chars": 47221,
+  "file": "006.md"
+ },
+ {
+  "n": 7,
+  "url": "https://www.iocl.com/apprenticeships",
+  "ok": true,
+  "status": 307,
+  "type": "html",
+  "chars": 71,
+  "file": "007.md"
+ }
+]
