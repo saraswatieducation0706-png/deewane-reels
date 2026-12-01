@@ -1,0 +1,122 @@
+[
+ {
+  "n": 1,
+  "url": "https://www.freejobalert.com/articles/rbi-grade-a-recruitment-notification-2026-3086126",
+  "ok": true,
+  "status": 200,
+  "type": "html",
+  "chars": 49650,
+  "file": "001.md"
+ },
+ {
+  "n": 2,
+  "url": "https://www.freejobalert.com/articles/psb-recruitment-2026-manager-senior-manager-3086094",
+  "ok": true,
+  "status": 200,
+  "type": "html",
+  "chars": 60417,
+  "file": "002.md"
+ },
+ {
+  "n": 3,
+  "url": "https://www.freejobalert.com/articles/isro-lpsc-apprentice-recruitment-2026-3085948",
+  "ok": true,
+  "status": 200,
+  "type": "html",
+  "chars": 52545,
+  "file": "003.md"
+ },
+ {
+  "n": 4,
+  "url": "https://www.freejobalert.com/articles/slprb-ap-police-recruitment-2026-apply-online-for-2050-constbale-si-driver-and-more-posts-3067847",
+  "ok": true,
+  "status": 200,
+  "type": "html",
+  "chars": 60633,
+  "file": "004.md"
+ },
+ {
+  "n": 5,
+  "url": "https://www.freejobalert.com/articles/kea-fda-sda-recruitment-2026-3077035",
+  "ok": true,
+  "status": 200,
+  "type": "html",
+  "chars": 52021,
+  "file": "005.md"
+ },
+ {
+  "n": 6,
+  "url": "https://www.freejobalert.com/articles/sbi-rajbhasha-adhikari-recruitment-2026-3085826",
+  "ok": true,
+  "status": 200,
+  "type": "html",
+  "chars": 58216,
+  "file": "006.md"
+ },
+ {
+  "n": 7,
+  "url": "https://www.freejobalert.com/articles/iocl-recruitment-2026-trade-apprentice-3086090",
+  "ok": true,
+  "status": 200,
+  "type": "html",
+  "chars": 56867,
+  "file": "007.md"
+ },
+ {
+  "n": 8,
+  "url": "https://www.freejobalert.com/articles/iiit-lucknow-recruitment-2027-junior-assistant-junior-engineer-3086098",
+  "ok": true,
+  "status": 200,
+  "type": "html",
+  "chars": 55709,
+  "file": "008.md"
+ },
+ {
+  "n": 9,
+  "url": "https://opportunities.rbi.org.in/Scripts/Vacancies.aspx",
+  "ok": true,
+  "status": 200,
+  "type": "html",
+  "chars": 33588,
+  "file": "009.md"
+ },
+ {
+  "n": 10,
+  "url": "https://upsc.gov.in/examinations/active-exams",
+  "ok": false,
+  "status": 404,
+  "type": "html",
+  "chars": 10134,
+  "file": "010.md"
+ },
+ {
+  "n": 11,
+  "url": "https://www.lpsc.gov.in/",
+  "ok": true,
+  "status": 200,
+  "type": "html",
+  "chars": 4301,
+  "file": "011.md"
+ },
+ {
+  "n": 12,
+  "url": "https://slprb.ap.gov.in/",
+  "ok": false,
+  "error": "ConnectionError: HTTPSConnectionPool(host='slprb.ap.gov.in', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='slprb.ap.gov.in', port=443): Failed to resolve 'slprb.ap.g"
+ },
+ {
+  "n": 13,
+  "url": "https://punjabandsindbank.co.in/content/recruitment",
+  "ok": false,
+  "error": "ConnectionError: HTTPSConnectionPool(host='punjabandsindbank.co.in', port=443): Max retries exceeded with url: /content/recruitment (Caused by NameResolutionError(\"HTTPSConnection(host='punjabandsindbank.co.in', port="
+ },
+ {
+  "n": 14,
+  "url": "https://upsc.gov.in/whats-new",
+  "ok": true,
+  "status": 200,
+  "type": "html",
+  "chars": 9643,
+  "file": "014.md"
+ }
+]
