@@ -1,0 +1,90 @@
+{
+ "out": "Day39_reel.mp4",
+ "footer": "Day 39/90  •  66 days to GATE 2027",
+ "scenes": [
+  {
+   "kind": "hook",
+   "title": [
+    "DAY 39/90",
+    "DIFF. EQUATIONS"
+   ],
+   "sub": "Spot the type, and the method follows",
+   "voice": "Day thirty nine of the GATE M. E. ninety days challenge, sixty six days left! Today, differential equations. Recognise the type in five seconds, and the marks are yours."
+  },
+  {
+   "kind": "card",
+   "title": "Today's Topic",
+   "lines": [
+    "Engineering Mathematics",
+    "Differential Equations"
+   ],
+   "voice": "Today's subject is engineering mathematics, and the topic is differential equations, the same maths behind vibrations and heat conduction."
+  },
+  {
+   "kind": "steps",
+   "title": "Cover Today",
+   "steps": [
+    "First-order ODEs",
+    "Higher-order linear ODEs",
+    "Euler-Cauchy & Laplace",
+    "Heat, wave, Laplace PDEs"
+   ],
+   "voice": "Cover first order equations, higher order linear equations with constant coefficients, the Euler Cauchy equation, Laplace transforms, and the basic heat, wave and Laplace P. D. E.s."
+  },
+  {
+   "kind": "card",
+   "title": "Quick Tip",
+   "lines": [
+    "Euler-Cauchy: x²y'' + axy' + by = 0",
+    "Put y = x^m",
+    "m(m − 1) + am + b = 0"
+   ],
+   "voice": "Quick tip. For an Euler Cauchy equation, put y equal to x to the power m. You get m into m minus one, plus a m, plus b, equals zero. Solve that, done."
+  },
+  {
+   "kind": "dates",
+   "title": "Today's Plan",
+   "lines": [
+    [
+     "Practice PDF",
+     "Telegram, now"
+    ],
+    [
+     "Test (₹1 course)",
+     "7 to 9 PM"
+    ],
+    [
+     "Take test",
+     "Telegram link / website"
+    ],
+    [
+     "Toppers",
+     "Next reel"
+    ]
+   ],
+   "voice": "Your free practice PDF is on Telegram now. Tonight's test is open seven to nine P. M. Take it through the link in our Telegram channel, or simply visit our website, on mobile or laptop."
+  },
+  {
+   "kind": "toppers",
+   "title": "Day 38 Toppers",
+   "entries": [
+    {
+     "rank": 1,
+     "name": "Pranshu Kumar Yadav",
+     "marks": "28.67/30"
+    },
+    {
+     "rank": 2,
+     "name": "Sweta Rani Sahoo",
+     "marks": "26/30"
+    },
+    {
+     "rank": 3,
+     "name": "Shivam Sahu",
+     "marks": "24/30"
+    }
+   ],
+   "voice": "Second law toppers! Pranshu Kumar Yadav tops with twenty eight point six seven. Sweta Rani Sahoo is second with twenty six, and Shivam Sahu third with twenty four. Well done!"
+  }
+ ]
+}
