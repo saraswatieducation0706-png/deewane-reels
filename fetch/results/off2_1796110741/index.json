@@ -1,0 +1,56 @@
+[
+ {
+  "n": 1,
+  "url": "file: https://www.lpsc.gov.in/docs/ADVERTISEMENT_05-12-2026.pdf",
+  "ok": true,
+  "status": 200,
+  "type": "file",
+  "chars": 4507772,
+  "file": "001.pdf"
+ },
+ {
+  "n": 2,
+  "url": "https://www.sarkariexam.com/?s=AP+Police+SI",
+  "ok": true,
+  "status": 200,
+  "type": "html",
+  "chars": 6576,
+  "file": "002.md"
+ },
+ {
+  "n": 3,
+  "url": "https://www.rojgarresult.com/?s=AP+Police",
+  "ok": true,
+  "status": 200,
+  "type": "html",
+  "chars": 20236,
+  "file": "003.md"
+ },
+ {
+  "n": 4,
+  "url": "https://www.govtjobguru.in/?s=AP+Police+SI",
+  "ok": true,
+  "status": 200,
+  "type": "html",
+  "chars": 29028,
+  "file": "004.md"
+ },
+ {
+  "n": 5,
+  "url": "https://majhinaukri.in/?s=AP+Police",
+  "ok": true,
+  "status": 200,
+  "type": "html",
+  "chars": 16021,
+  "file": "005.md"
+ },
+ {
+  "n": 6,
+  "url": "https://www.lpsc.gov.in/careers.html",
+  "ok": false,
+  "status": 404,
+  "type": "html",
+  "chars": 118,
+  "file": "006.md"
+ }
+]
