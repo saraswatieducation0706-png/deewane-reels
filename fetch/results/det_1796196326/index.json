@@ -1,0 +1,134 @@
+[
+ {
+  "n": 1,
+  "url": "https://www.freejobalert.com/articles/petronet-lng-executive-and-non-executive-recruitment-2026-3086568",
+  "ok": true,
+  "status": 200,
+  "type": "html",
+  "chars": 48657,
+  "file": "001.md"
+ },
+ {
+  "n": 2,
+  "url": "https://www.indgovtjobs.in/2026/12/petronet-lng-recruitment.html",
+  "ok": true,
+  "status": 200,
+  "type": "html",
+  "chars": 13903,
+  "file": "002.md"
+ },
+ {
+  "n": 3,
+  "url": "https://govtjobguru.in/jobs/uksssc-graduate-level-recruitment-2026-27/",
+  "ok": true,
+  "status": 200,
+  "type": "html",
+  "chars": 22230,
+  "file": "003.md"
+ },
+ {
+  "n": 4,
+  "url": "https://rojgarresult.com/iffco-phulpur-trainee-post-2026/",
+  "ok": true,
+  "status": 200,
+  "type": "html",
+  "chars": 13384,
+  "file": "004.md"
+ },
+ {
+  "n": 5,
+  "url": "https://www.freejobalert.com/articles/konkan-railway-apprentice-recruitment-2026-3086645",
+  "ok": true,
+  "status": 200,
+  "type": "html",
+  "chars": 59910,
+  "file": "005.md"
+ },
+ {
+  "n": 6,
+  "url": "https://www.freejobalert.com/articles/dshm-recruitment-2026-pharmacist-medical-officer-3086540",
+  "ok": true,
+  "status": 200,
+  "type": "html",
+  "chars": 53398,
+  "file": "006.md"
+ },
+ {
+  "n": 7,
+  "url": "https://www.freejobalert.com/articles/rbi-grade-a-recruitment-notification-2026-3086126",
+  "ok": true,
+  "status": 200,
+  "type": "html",
+  "chars": 49745,
+  "file": "007.md"
+ },
+ {
+  "n": 8,
+  "url": "https://www.freejobalert.com/articles/balmer-lawrie-recruitment-2026-deputy-manager-3086546",
+  "ok": true,
+  "status": 200,
+  "type": "html",
+  "chars": 64157,
+  "file": "008.md"
+ },
+ {
+  "n": 9,
+  "url": "https://rojgarresult.com/india-post-artisan-2026/",
+  "ok": true,
+  "status": 200,
+  "type": "html",
+  "chars": 13410,
+  "file": "009.md"
+ },
+ {
+  "n": 10,
+  "url": "https://www.sarkarinaukriblog.com/2026/11/power-grid-engineer-trainee-recruitment.html",
+  "ok": true,
+  "status": 200,
+  "type": "html",
+  "chars": 19218,
+  "file": "010.md"
+ },
+ {
+  "n": 11,
+  "url": "https://www.sarkariexam.com/uksssc-draughtsman-other-2026/",
+  "ok": true,
+  "status": 200,
+  "type": "html",
+  "chars": 16780,
+  "file": "011.md"
+ },
+ {
+  "n": 12,
+  "url": "https://www.petronetlng.in/career",
+  "ok": false,
+  "status": 404,
+  "type": "html",
+  "chars": 7458,
+  "file": "012.md"
+ },
+ {
+  "n": 13,
+  "url": "https://sssc.uk.gov.in/",
+  "ok": true,
+  "status": 200,
+  "type": "html",
+  "chars": 14513,
+  "file": "013.md"
+ },
+ {
+  "n": 14,
+  "url": "https://konkanrailway.com/pages/viewpage/current_notifications",
+  "ok": false,
+  "error": "ConnectTimeout: HTTPSConnectionPool(host='konkanrailway.com', port=443): Max retries exceeded with url: /pages/viewpage/current_notifications (Caused by ConnectTimeoutError(<HTTPSConnection(host='konkanrailway.com', "
+ },
+ {
+  "n": 15,
+  "url": "https://opportunities.rbi.org.in/Scripts/Vacancies.aspx",
+  "ok": true,
+  "status": 200,
+  "type": "html",
+  "chars": 33588,
+  "file": "015.md"
+ }
+]
