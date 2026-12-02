@@ -1,0 +1,46 @@
+{
+ "out": "Day40_reel.mp4",
+ "footer": "Day 40/90  •  65 days to GATE 2027",
+ "scenes": [
+  {
+   "kind": "hook",
+   "title": ["DAY 40/90", "THERMODYNAMICS"],
+   "sub": "How much of your energy is actually useful?",
+   "voice": "Day forty of the GATE M. E. ninety days challenge, sixty five days to go! Not all energy can do work. Today we find out how much really can."
+  },
+  {
+   "kind": "card",
+   "title": "Today's Topic",
+   "lines": ["Thermodynamics", "Availability & Relations"],
+   "voice": "Today's subject is thermodynamics, and the topic is availability and thermodynamic relations, the last piece before heat transfer begins."
+  },
+  {
+   "kind": "steps",
+   "title": "Cover Today",
+   "steps": ["Availability (exergy)", "Irreversibility & 2nd-law eff.", "Maxwell relations", "Tds & Clapeyron equations"],
+   "voice": "Cover availability of closed and flow systems, irreversibility and second law efficiency, then Maxwell relations, the T d s equations and the Clapeyron equation."
+  },
+  {
+   "kind": "card",
+   "title": "Quick Tip",
+   "lines": ["Gouy-Stodola: I = T0 × S_gen", "T0 = surroundings, in kelvin", "Reversible process: I = 0"],
+   "voice": "Quick tip. Irreversibility equals T zero times the entropy generated, where T zero is the surroundings temperature in kelvin. No entropy generated, no lost work."
+  },
+  {
+   "kind": "dates",
+   "title": "Today's Plan",
+   "lines": [["Practice PDF", "Telegram, now"], ["Test (₹1 course)", "7 to 9 PM"], ["Take test", "Telegram link / website"], ["Toppers", "Next reel"]],
+   "voice": "Grab the free practice PDF on Telegram now. The test runs seven to nine P. M. tonight. Use the link in our Telegram channel, or simply visit our website, on mobile or laptop."
+  },
+  {
+   "kind": "toppers",
+   "title": "Day 39 Toppers",
+   "entries": [
+    {"rank": 1, "name": "Sweta Rani Sahoo", "marks": "27.67/30"},
+    {"rank": 2, "name": "Rahul Yadav", "marks": "17/30"},
+    {"rank": 3, "name": "Sai Avinash", "marks": "13.34/30"}
+   ],
+   "voice": "Differential equations toppers! Sweta Rani Sahoo tops with twenty seven point six seven. Rahul Yadav is second with seventeen, and Sai Avinash third with thirteen point three four. Well done!"
+  }
+ ]
+}
