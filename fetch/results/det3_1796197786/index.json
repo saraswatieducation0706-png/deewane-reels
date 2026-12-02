@@ -1,0 +1,56 @@
+[
+ {
+  "n": 1,
+  "url": "https://hckrecruitment.keralacourts.in/hck/",
+  "ok": false,
+  "error": "ConnectTimeout: HTTPSConnectionPool(host='hckrecruitment.keralacourts.in', port=443): Max retries exceeded with url: /hck/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='hckrecruitment.keralacourts.in', port=4"
+ },
+ {
+  "n": 2,
+  "url": "https://highcourt.kerala.gov.in/",
+  "ok": false,
+  "error": "ConnectTimeout: HTTPSConnectionPool(host='highcourt.kerala.gov.in', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='highcourt.kerala.gov.in', port=443) at 0x74831c133"
+ },
+ {
+  "n": 3,
+  "url": "https://www.indgovtjobs.in/search?q=kerala+high+court+assistant",
+  "ok": true,
+  "status": 200,
+  "type": "html",
+  "chars": 28542,
+  "file": "003.md"
+ },
+ {
+  "n": 4,
+  "url": "https://www.indgovtjobs.in/search?q=konkan+railway+apprentice",
+  "ok": true,
+  "status": 200,
+  "type": "html",
+  "chars": 62037,
+  "file": "004.md"
+ },
+ {
+  "n": 5,
+  "url": "https://www.sarkarinaukriblog.com/search?q=kerala+high+court",
+  "ok": true,
+  "status": 200,
+  "type": "html",
+  "chars": 12361,
+  "file": "005.md"
+ },
+ {
+  "n": 6,
+  "url": "https://govtjobguru.in/jobs/dshm-vacancy-2026/",
+  "ok": true,
+  "status": 200,
+  "type": "html",
+  "chars": 15051,
+  "file": "006.md"
+ },
+ {
+  "n": 7,
+  "url": "https://www.konkanrailway.com/",
+  "ok": false,
+  "error": "ConnectionError: HTTPSConnectionPool(host='www.konkanrailway.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='www.konkanrailway.com', port=443): Failed to resolve"
+ }
+]
