@@ -1,0 +1,352 @@
+[
+ {
+  "id": "s1",
+  "date": "2026-12-07",
+  "template": "A",
+  "scene": "sunrise_lake",
+  "seed": 63,
+  "music_key": "A",
+  "cover": [
+   "Thy prayer",
+   "is heard"
+  ],
+  "title": "Day 7 of 24 Days to Christmas: the prayer you stopped praying",
+  "description": "Day 7 of 24 Days to Christmas: an old priest in the temple, and a long-ago prayer. Luke 1:13 (KJV).\n\nA new prayer every morning, with longer prayers and Bible stories every week.\n\n🌙 Can't sleep? Our full guided sleep prayers are on the channel: open Christ's Blessings and look under Videos.\n\n#24daystochristmas #advent #luke1 #prayer #bibleverse #christianshorts",
+  "tags": [
+   "luke 1 13",
+   "thy prayer is heard",
+   "zacharias and elisabeth",
+   "24 days to christmas",
+   "advent day 7",
+   "long unanswered prayer"
+  ],
+  "segments": [
+   {
+    "role": "hook",
+    "text": "Day 7 of 24 Days to Christmas. Is there a prayer you quietly stopped praying years ago?"
+   },
+   {
+    "role": "ref",
+    "text": "Luke 1, verse 13.",
+    "label": "Luke 1:13"
+   },
+   {
+    "role": "verse",
+    "text": "But the angel said unto him, Fear not, Zacharias: for thy prayer is heard; and thy wife Elisabeth shall bear thee a son, and thou shalt call his name John.",
+    "label": "Luke 1:13"
+   },
+   {
+    "role": "reflection",
+    "text": "Zacharias and Elisabeth had asked God for a child for years, and now they were old. He had probably stopped asking. Then, in the temple, an angel told him: thy prayer is heard. Heard all along. God doesn't promise that every prayer will be answered the way we hope. But not one honest prayer is ignored. Not one gets lost on the way."
+   },
+   {
+    "role": "prayer",
+    "text": "Lord, thank You for hearing every prayer I've prayed, even the ones I gave up on. Amen."
+   },
+   {
+    "role": "close",
+    "text": "Share this with someone who's been praying a long time, and see you tomorrow for Day 8."
+   }
+  ]
+ },
+ {
+  "id": "s2",
+  "date": "2026-12-08",
+  "template": "D",
+  "scene": "candle",
+  "seed": 64,
+  "music_key": "Bb",
+  "cover": [
+   "He looked",
+   "on me"
+  ],
+  "title": "Day 8 of 24 Days to Christmas: God saw what she carried quietly",
+  "description": "Day 8 of 24 Days to Christmas: Elisabeth's quiet months at home. Luke 1:24-25 (KJV).\n\nA new prayer every morning, with longer prayers and Bible stories every week.\n\n🌙 Can't sleep? Our full guided sleep prayers are on the channel: open Christ's Blessings and look under Videos.\n\n#24daystochristmas #advent #elisabeth #godseesyou #bibleverse #christianshorts",
+  "tags": [
+   "luke 1 25",
+   "elisabeth",
+   "god sees you",
+   "24 days to christmas",
+   "advent day 8",
+   "advent devotional"
+  ],
+  "segments": [
+   {
+    "role": "hook",
+    "text": "Day 8 of 24 Days to Christmas. Carrying something quietly that no one else sees?"
+   },
+   {
+    "role": "ref",
+    "text": "Luke 1, verses 24 and 25.",
+    "label": "Luke 1:24-25"
+   },
+   {
+    "role": "verse",
+    "text": "And after those days his wife Elisabeth conceived, and hid herself five months, saying, Thus hath the Lord dealt with me in the days wherein he looked on me, to take away my reproach among men.",
+    "label": "Luke 1:24-25"
+   },
+   {
+    "role": "reflection",
+    "text": "In Elisabeth's world, a woman without children often lived with sideways looks and whispers. She had carried that for decades. Now she spends five quiet months at home, and her first words are about God: he looked on me. Before the neighbours knew anything, God had seen her. Whatever you've carried out of sight, He has been looking on you too."
+   },
+   {
+    "role": "prayer",
+    "text": "Lord, thank You that You see what I carry when no one else does. Amen."
+   },
+   {
+    "role": "close",
+    "text": "Leave one word below if you'd like us to pray. See you tomorrow for Day 9."
+   }
+  ]
+ },
+ {
+  "id": "s3",
+  "date": "2026-12-09",
+  "template": "B",
+  "scene": "forest_fork",
+  "seed": 65,
+  "music_key": "E",
+  "cover": [
+   "Trust",
+   "His word"
+  ],
+  "title": "Day 9 of 24 Days to Christmas: when you can't see a way through",
+  "description": "Day 9 of 24 Days to Christmas: what Gabriel told Mary when she asked how. Luke 1:37 (KJV).\n\nA new prayer every morning, with longer prayers and Bible stories every week.\n\n🌙 Can't sleep? Our full guided sleep prayers are on the channel: open Christ's Blessings and look under Videos.\n\n#24daystochristmas #advent #luke1 #trustgod #bibleverse #christianshorts",
+  "tags": [
+   "luke 1 37",
+   "with god nothing shall be impossible",
+   "trusting god",
+   "24 days to christmas",
+   "advent day 9",
+   "mary and gabriel"
+  ],
+  "segments": [
+   {
+    "role": "hook",
+    "text": "Day 9 of 24 Days to Christmas. When you can't see a way through, listen to what the angel told Mary."
+   },
+   {
+    "role": "ref",
+    "text": "Luke 1, verse 37.",
+    "label": "Luke 1:37"
+   },
+   {
+    "role": "verse",
+    "text": "For with God nothing shall be impossible.",
+    "label": "Luke 1:37"
+   },
+   {
+    "role": "reflection",
+    "text": "Mary had just asked, how shall this be? Gabriel didn't hand her a plan. He pointed to her old cousin Elisabeth, already six months along, and then he said this. It isn't a promise that we'll get whatever we want. It's a promise that God can keep every word He has spoken. When you can't see the way, you can still trust the One who can."
+   },
+   {
+    "role": "prayer",
+    "text": "Lord, when I can't see the way, help me trust that nothing You've promised is too hard for You. Amen."
+   },
+   {
+    "role": "close",
+    "text": "Our new sleep prayer on letting go is on the channel for tonight. See you tomorrow for Day 10."
+   }
+  ]
+ },
+ {
+  "id": "s4",
+  "date": "2026-12-10",
+  "template": "E",
+  "scene": "parchment",
+  "seed": 66,
+  "music_key": "C",
+  "cover": [
+   "Be it",
+   "unto me"
+  ],
+  "title": "Day 10 of 24 Days to Christmas: pray Mary's yes with me",
+  "description": "Day 10 of 24 Days to Christmas: Mary's prayer of letting go. Luke 1:38 (KJV).\n\nA new prayer every morning, with longer prayers and Bible stories every week.\n\n🌙 Can't sleep? Our full guided sleep prayers are on the channel: open Christ's Blessings and look under Videos.\n\n#24daystochristmas #advent #behandmaidofthelord #lettinggo #prayer #christianshorts",
+  "tags": [
+   "luke 1 38",
+   "be it unto me according to thy word",
+   "prayer of surrender",
+   "24 days to christmas",
+   "advent day 10",
+   "letting go prayer"
+  ],
+  "segments": [
+   {
+    "role": "hook",
+    "text": "Day 10 of 24 Days to Christmas. Pray with me the bravest prayer in the Christmas story."
+   },
+   {
+    "role": "ref",
+    "text": "Luke 1, verse 38.",
+    "label": "Luke 1:38"
+   },
+   {
+    "role": "verse",
+    "text": "And Mary said, Behold the handmaid of the Lord; be it unto me according to thy word. And the angel departed from her.",
+    "label": "Luke 1:38"
+   },
+   {
+    "role": "reflection",
+    "text": "Mary was young, engaged, and about to be misunderstood by nearly everyone she knew. She didn't have the whole picture. But she said yes. Be it unto me according to thy word. It's a prayer of letting go. Not giving up, but handing over. Try it tonight with whatever you can't control. Open your hands, and say it slowly."
+   },
+   {
+    "role": "prayer",
+    "text": "Lord, I hand You what I can't control. Be it unto me according to Thy word. Amen."
+   },
+   {
+    "role": "close",
+    "text": "Our full sleep prayer built on Mary's yes is on the channel. See you tomorrow for Day 11."
+   }
+  ]
+ },
+ {
+  "id": "s5",
+  "date": "2026-12-11",
+  "template": "A",
+  "scene": "dawn_lake",
+  "seed": 67,
+  "music_key": "G",
+  "cover": [
+   "My soul",
+   "magnifies"
+  ],
+  "title": "Day 11 of 24 Days to Christmas: a song for when you feel low",
+  "description": "Day 11 of 24 Days to Christmas: Mary's song of praise. Luke 1:46-49 (KJV).\n\nA new prayer every morning, with longer prayers and Bible stories every week.\n\n🌙 Can't sleep? Our full guided sleep prayers are on the channel: open Christ's Blessings and look under Videos.\n\n#24daystochristmas #advent #magnificat #praise #bibleverse #christianshorts",
+  "tags": [
+   "luke 1 46",
+   "my soul doth magnify the lord",
+   "magnificat",
+   "24 days to christmas",
+   "advent day 11",
+   "feeling overlooked"
+  ],
+  "segments": [
+   {
+    "role": "hook",
+    "text": "Day 11 of 24 Days to Christmas. Feeling low or overlooked? Mary sang this."
+   },
+   {
+    "role": "ref",
+    "text": "Luke 1, verses 46 to 49.",
+    "label": "Luke 1:46-49"
+   },
+   {
+    "role": "verse",
+    "text": "And Mary said, My soul doth magnify the Lord, And my spirit hath rejoiced in God my Saviour. For he hath regarded the low estate of his handmaiden: for, behold, from henceforth all generations shall call me blessed. For he that is mighty hath done to me great things; and holy is his name.",
+    "label": "Luke 1:46-49"
+   },
+   {
+    "role": "reflection",
+    "text": "Mary was a young woman from a small village, with no money and no title. Yet she sang, and look at her reason: he hath regarded the low estate. God had noticed her. Praise doesn't have to wait until life looks impressive. It can start here: He sees me, and holy is His name."
+   },
+   {
+    "role": "prayer",
+    "text": "Lord, my soul magnifies You, low places and all. Amen."
+   },
+   {
+    "role": "close",
+    "text": "Share one thing you're thankful for below. Day 12 is tomorrow."
+   }
+  ]
+ },
+ {
+  "id": "s6",
+  "date": "2026-12-12",
+  "template": "D",
+  "scene": "candle",
+  "seed": 68,
+  "music_key": "D",
+  "cover": [
+   "Joseph's",
+   "quiet yes"
+  ],
+  "title": "Day 12 of 24 Days to Christmas: Joseph never says a single word",
+  "description": "Day 12 of 24 Days to Christmas: Joseph's quiet obedience. Matthew 1:24 (KJV).\n\nA new prayer every morning, with longer prayers and Bible stories every week.\n\n🌙 Can't sleep? Our full guided sleep prayers are on the channel: open Christ's Blessings and look under Videos.\n\n#24daystochristmas #advent #joseph #faith #bibleverse #christianshorts",
+  "tags": [
+   "matthew 1 24",
+   "joseph",
+   "joseph and mary",
+   "24 days to christmas",
+   "advent day 12",
+   "quiet faith"
+  ],
+  "segments": [
+   {
+    "role": "hook",
+    "text": "Day 12 of 24 Days to Christmas. Did you know Joseph never speaks a single word in the Bible?"
+   },
+   {
+    "role": "ref",
+    "text": "Matthew 1, verse 24.",
+    "label": "Matthew 1:24"
+   },
+   {
+    "role": "verse",
+    "text": "Then Joseph being raised from sleep did as the angel of the Lord had bidden him, and took unto him his wife:",
+    "label": "Matthew 1:24"
+   },
+   {
+    "role": "reflection",
+    "text": "Joseph had decided to end the engagement quietly. Then, in a dream, an angel told him, fear not. And what does Joseph do? No speech. No argument. He wakes up and does what God asked. Sometimes faith sounds like Mary's song. Sometimes it looks like Joseph: getting up in the morning and quietly doing the next right thing."
+   },
+   {
+    "role": "prayer",
+    "text": "Lord, give me Joseph's quiet courage to do the next right thing today. Amen."
+   },
+   {
+    "role": "close",
+    "text": "Share this with someone who quietly holds everything together. See you tomorrow for Day 13."
+   }
+  ]
+ },
+ {
+  "id": "s7",
+  "date": "2026-12-13",
+  "template": "C",
+  "scene": "dark_gold",
+  "seed": 69,
+  "music_key": "F",
+  "cover": [
+   "Great",
+   "joy"
+  ],
+  "title": "Day 13 of 24 Days to Christmas: Joy Sunday, and who heard it first",
+  "description": "Day 13 of 24 Days to Christmas, the third Sunday of Advent: Joy Sunday. Luke 2:10 (KJV).\n\nA new prayer every morning, with longer prayers and Bible stories every week.\n\n🌙 Can't sleep? Our full guided sleep prayers are on the channel: open Christ's Blessings and look under Videos.\n\n#24daystochristmas #advent #joysunday #christmas #bibleverse #christianshorts",
+  "tags": [
+   "luke 2 10",
+   "good tidings of great joy",
+   "joy sunday",
+   "third sunday of advent",
+   "24 days to christmas",
+   "shepherds christmas"
+  ],
+  "segments": [
+   {
+    "role": "hook",
+    "text": "Day 13 of 24 Days to Christmas. It's the third Sunday of Advent: Joy Sunday."
+   },
+   {
+    "role": "ref",
+    "text": "Luke 2, verse 10.",
+    "label": "Luke 2:10"
+   },
+   {
+    "role": "verse",
+    "text": "And the angel said unto them, Fear not: for, behold, I bring you good tidings of great joy, which shall be to all people.",
+    "label": "Luke 2:10"
+   },
+   {
+    "role": "reflection",
+    "text": "The first people to hear the Christmas news weren't kings or priests. They were shepherds on the night shift, out in the cold at the edge of town. Notice the angel's first words: fear not. Then: great joy, to all people. That includes the tired, the overlooked, and the ones working late. If you've felt left out of the joy, this news was meant for you."
+   },
+   {
+    "role": "prayer",
+    "text": "Lord, let Your good tidings reach the places in me that feel far from joy. Amen."
+   },
+   {
+    "role": "close",
+    "text": "Our full Joy Sunday video on the shepherds is on the channel. See you tomorrow for Day 14."
+   }
+  ]
+ }
+]

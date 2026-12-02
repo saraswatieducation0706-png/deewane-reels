@@ -1,0 +1,107 @@
+{
+ "long1": {
+  "date_et": "2026-12-07",
+  "slot_ist": "2026-12-08T06:30:00",
+  "type": "sleep prayer (Advent)",
+  "script": "long1_script.txt",
+  "scene": "night_lake",
+  "seed": 70,
+  "music_key": "Eb",
+  "render": {
+   "intro": "Be It unto Me",
+   "subtitles": "dim",
+   "seed": 70,
+   "music_key": "Eb",
+   "music_db": -16,
+   "lufs": -20
+  },
+  "title": "Be It unto Me | A Sleep Prayer for Letting Go with Mary (Advent Bedtime Prayer, KJV)",
+  "thumb_big": "Open Your Hands",
+  "thumb_small": "Advent sleep prayer with Mary",
+  "thumb_scene": "galilee_dusk",
+  "description": "A gentle Advent sleep prayer for anyone who is holding on too tightly tonight. We pray with Mary of Nazareth through the story of the angel's visit in Luke 1: hearing \"Fear not, Mary\", bringing our own honest \"How shall this be?\" questions to God, remembering that \"with God nothing shall be impossible\" (a promise that He keeps His word, not that we get everything we want), and then praying Mary's own words of surrender, \"be it unto me according to thy word\", over the unfinished day, the people we love, the outcome we're waiting for and tomorrow. We cast our care on Him (1 Peter 5:7), relax the body from head to toe, and pray \"Into thine hand I commit my spirit\" with our breathing. After the prayer, about 17 minutes of quiet music stays with you while you fall asleep.\n\nScripture (KJV): Luke 1:28, 30, 34, 37-38; 1 Peter 5:7; Psalm 31:5.\n\nThis prayer is not a substitute for professional care. If you are struggling, please reach out to someone you trust or a local helpline.\n\n[Chapters from <out>_chapters.txt]\n\nWe will never ask you for money or to message us privately.\n\n#sleepprayer #advent #lettinggo #bedtimeprayer",
+  "tags": [
+   "sleep prayer",
+   "prayer for letting go",
+   "be it unto me according to thy word",
+   "luke 1 38",
+   "advent sleep prayer",
+   "mary mother of jesus",
+   "casting all your care upon him",
+   "guided sleep prayer",
+   "christian sleep meditation",
+   "christ's blessings"
+  ],
+  "ig_caption": "Holding on too tightly tonight? Open your hands and pray Mary's yes with us: be it unto me according to Thy word.\n\nThe full 32-minute guided sleep prayer is on our YouTube channel: Christ's Blessings (link in bio).\n\nWe will never ask you for money or to message us privately.\n\n#sleepprayer #advent #lettinggo #bedtimeprayer #christianprayer #faith #jesus"
+ },
+ "long2": {
+  "date_et": "2026-12-10",
+  "slot_ist": "2026-12-11T06:30:00",
+  "type": "morning prayer (Advent)",
+  "script": "long2_script.txt",
+  "scene": "sunrise_lake",
+  "seed": 71,
+  "music_key": "G",
+  "render": {
+   "intro": "The Dayspring from on High",
+   "subtitles": "dim",
+   "seed": 71,
+   "music_key": "G",
+   "music_db": -16,
+   "lufs": -18
+  },
+  "title": "A Morning Prayer for Advent | The Dayspring from on High (Zacharias' Song, Luke 1, KJV)",
+  "thumb_big": "Morning Prayer",
+  "thumb_small": "Begin your day with Zacharias' song",
+  "thumb_scene": "sunrise_lake",
+  "description": "A calm guided morning prayer for the Advent season, to listen to before the phone and the to-do list take over. We pray through the song of Zacharias (Luke 1:68-79), the old priest whose first words after nine months of silence were praise: thanking God for the new day, inviting Him into every room we'll walk into, asking for courage to \"serve him without fear\" in whatever we're dreading today, receiving His \"tender mercy\" as a fresh start, and praying for everyone who woke up in the dark this morning. We also pray Psalm 143:8 and Psalm 90:14 and close with a blessing for the day. Save it for tomorrow morning. After the prayer, about 15 minutes of quiet music lets you stay in the stillness a little longer.\n\nScripture (KJV): Luke 1:64, 68, 74-75, 78-79; Psalm 143:8; Psalm 90:14.\n\nThis prayer is not a substitute for professional care. If you are struggling, please reach out to someone you trust or a local helpline.\n\n[Chapters from <out>_chapters.txt]\n\nWe will never ask you for money or to message us privately.\n\n#morningprayer #advent #benedictus #christianprayer",
+  "tags": [
+   "morning prayer",
+   "advent morning prayer",
+   "christian morning prayer",
+   "the dayspring from on high",
+   "song of zacharias",
+   "benedictus",
+   "luke 1 78",
+   "psalm 143 8",
+   "start your day with god",
+   "christ's blessings"
+  ],
+  "ig_caption": "Before the phone, before the list: give the first minutes of your day to God.\n\nThe full 29-minute Advent morning prayer with Zacharias' song is on our YouTube channel: Christ's Blessings (link in bio).\n\nWe will never ask you for money or to message us privately.\n\n#morningprayer #advent #christianprayer #startyourdaywithgod #faith #jesus"
+ },
+ "long3": {
+  "date_et": "2026-12-12",
+  "slot_ist": "2026-12-13T06:30:00",
+  "type": "Bible story explained (Advent: Joy Sunday)",
+  "script": "long3_script.txt",
+  "scene": "hills_sunset",
+  "seed": 72,
+  "music_key": "C",
+  "render": {
+   "intro": "Good Tidings of Great Joy",
+   "subtitles": "normal",
+   "seed": 72,
+   "music_key": "C",
+   "music_db": -23,
+   "lufs": -16
+  },
+  "title": "The Shepherds of Bethlehem Explained | Good Tidings of Great Joy (Luke 2, Advent Joy Sunday)",
+  "thumb_big": "Great Joy",
+  "thumb_small": "The shepherds, Luke 2 explained",
+  "thumb_scene": "dark_gold",
+  "description": "On the third Sunday of Advent, many churches light the candle of joy. In this video we sit by the fire with the shepherds of Bethlehem and walk through Luke 2:8-20: who the shepherds were and why Bethlehem remembered another shepherd boy, David; why the angel's first words were \"Fear not\"; what \"good tidings of great joy, which shall be to all people\" really announced; the strange sign of a baby lying in a manger; the shepherds going \"with haste\"; and how they returned to the same fields glorifying and praising God. Four lessons about joy that lasts beyond the holidays, an honest word about joy and grief (Habakkuk 3:18), and a prayer for Joy Sunday.\n\nScripture (KJV): Luke 2:8-20; 1 Samuel 16:11; Habakkuk 3:18.\n\nThis video is spiritual encouragement, not a substitute for professional care. If you are struggling, please reach out to someone you trust or a local helpline.\n\n[Chapters from <out>_chapters.txt]\n\nWe will never ask you for money or to message us privately.\n\n#advent #joysunday #luke2 #christmas",
+  "tags": [
+   "shepherds of bethlehem",
+   "good tidings of great joy",
+   "luke 2 10",
+   "luke 2 explained",
+   "joy sunday",
+   "third sunday of advent",
+   "christmas bible story",
+   "bible story explained",
+   "advent 2026",
+   "christ's blessings"
+  ],
+  "ig_caption": "The first people to hear the Christmas news were shepherds on the night shift. Good tidings of great joy, to all people.\n\nThe full 14-minute Bible story video for Joy Sunday is on our YouTube channel: Christ's Blessings (link in bio).\n\nWe will never ask you for money or to message us privately.\n\n#advent #joysunday #shepherds #christmas #luke2 #faith #jesus"
+ }
+}
