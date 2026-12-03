@@ -1,0 +1,107 @@
+[
+ {
+  "n": 1,
+  "url": "https://upsc.gov.in/examinations/active-examinations",
+  "ok": false,
+  "status": 404,
+  "type": "html",
+  "chars": 12351,
+  "file": "001.md"
+ },
+ {
+  "n": 2,
+  "url": "https://upsc.gov.in/whats-new",
+  "ok": true,
+  "status": 200,
+  "type": "html",
+  "chars": 9644,
+  "file": "002.md"
+ },
+ {
+  "n": 3,
+  "url": "https://upsc.gov.in/exam-notification",
+  "ok": true,
+  "status": 200,
+  "type": "html",
+  "chars": 10632,
+  "file": "003.md"
+ },
+ {
+  "n": 4,
+  "url": "https://www.du.ac.in/uploads/new-web/02122026-2Advt.%20328%20Vacancy.pdf",
+  "ok": false,
+  "status": 403,
+  "type": "html",
+  "chars": 96,
+  "file": "004.md"
+ },
+ {
+  "n": 5,
+  "url": "https://www.du.ac.in/uploads/new-web/02122026-3Advt.%20328%20Qualifications.pdf",
+  "ok": false,
+  "status": 403,
+  "type": "html",
+  "chars": 103,
+  "file": "005.md"
+ },
+ {
+  "n": 6,
+  "url": "https://www.du.ac.in/uploads/new-web/02122026-4Advt.%20328%20Scheme%20of%20Examination.pdf",
+  "ok": false,
+  "status": 403,
+  "type": "html",
+  "chars": 114,
+  "file": "006.md"
+ },
+ {
+  "n": 7,
+  "url": "https://www.du.ac.in/uploads/new-web/01122026-FOT-2Advt.%20327%20%20NT%20Vacancy.pdf",
+  "ok": false,
+  "status": 403,
+  "type": "html",
+  "chars": 108,
+  "file": "007.md"
+ },
+ {
+  "n": 8,
+  "url": "https://www.du.ac.in/uploads/new-web/01122026-FOT-3Advt.%20327%20Qualification.pdf",
+  "ok": false,
+  "status": 403,
+  "type": "html",
+  "chars": 106,
+  "file": "008.md"
+ },
+ {
+  "n": 9,
+  "url": "https://ipa.org.in/recruitment-view/87/je-civil-20-posts-je-mechanical-08-posts",
+  "ok": true,
+  "status": 200,
+  "type": "html",
+  "chars": 5479,
+  "file": "009.md"
+ },
+ {
+  "n": 10,
+  "url": "https://ipa.org.in/upload/media/media-2026112810443561743639.pdf",
+  "ok": true,
+  "status": 200,
+  "type": "pdf",
+  "chars": 33248,
+  "file": "010.md"
+ },
+ {
+  "n": 11,
+  "url": "https://drdo.gov.in/drdo/sites/default/files/vacancy/advtNSTL02122026.pdf",
+  "ok": false,
+  "error": "ConnectionError: HTTPSConnectionPool(host='drdo.gov.in', port=443): Max retries exceeded with url: /drdo/sites/default/files/vacancy/advtNSTL02122026.pdf (Caused by NewConnectionError(\"HTTPSConnection(host='drdo.gov.i"
+ },
+ {
+  "n": 12,
+  "url": "https://www.centralcoalfields.in/ind/carr/apprentice.php",
+  "ok": true,
+  "status": 202,
+  "type": "html",
+  "chars": 64,
+  "file": "012.md"
+ }
+]
