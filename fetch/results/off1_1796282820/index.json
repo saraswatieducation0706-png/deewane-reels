@@ -1,0 +1,122 @@
+[
+ {
+  "n": 1,
+  "url": "https://www.freejobalert.com/articles/upsc-cds-1-2027-notification-3086932",
+  "ok": true,
+  "status": 200,
+  "type": "html",
+  "chars": 64274,
+  "file": "001.md"
+ },
+ {
+  "n": 2,
+  "url": "https://www.freejobalert.com/articles/ipa-alhw-junior-engineer-recruitment-2026-3086927",
+  "ok": true,
+  "status": 200,
+  "type": "html",
+  "chars": 57115,
+  "file": "002.md"
+ },
+ {
+  "n": 3,
+  "url": "https://www.freejobalert.com/articles/drdo-nstl-apprentice-recruitment-2026-3086892",
+  "ok": true,
+  "status": 200,
+  "type": "html",
+  "chars": 54367,
+  "file": "003.md"
+ },
+ {
+  "n": 4,
+  "url": "https://www.freejobalert.com/articles/rbi-grade-a-recruitment-notification-2026-3086126",
+  "ok": true,
+  "status": 200,
+  "type": "html",
+  "chars": 49261,
+  "file": "004.md"
+ },
+ {
+  "n": 5,
+  "url": "https://upsc.gov.in/examinations/active-exams",
+  "ok": false,
+  "status": 404,
+  "type": "html",
+  "chars": 10130,
+  "file": "005.md"
+ },
+ {
+  "n": 6,
+  "url": "https://opportunities.rbi.org.in/Scripts/Vacancies.aspx",
+  "ok": true,
+  "status": 200,
+  "type": "html",
+  "chars": 33313,
+  "file": "006.md"
+ },
+ {
+  "n": 7,
+  "url": "https://www.du.ac.in/index.php?page=non-teaching-advertisements",
+  "ok": false,
+  "status": 403,
+  "type": "html",
+  "chars": 87,
+  "file": "007.md"
+ },
+ {
+  "n": 8,
+  "url": "https://www.du.ac.in",
+  "ok": false,
+  "status": 403,
+  "type": "html",
+  "chars": 45,
+  "file": "008.md"
+ },
+ {
+  "n": 9,
+  "url": "https://www.indianportsassociation.com",
+  "ok": false,
+  "error": "ConnectionError: HTTPSConnectionPool(host='www.indianportsassociation.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='www.indianportsassociation.com', port=443):"
+ },
+ {
+  "n": 10,
+  "url": "https://www.centralcoalfields.in",
+  "ok": true,
+  "status": 202,
+  "type": "html",
+  "chars": 41,
+  "file": "010.md"
+ },
+ {
+  "n": 11,
+  "url": "https://cgssb.cgstate.gov.in",
+  "ok": false,
+  "error": "ConnectTimeout: HTTPSConnectionPool(host='cgssb.cgstate.gov.in', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='cgssb.cgstate.gov.in', port=443) at 0x71ea61f92fd0>, "
+ },
+ {
+  "n": 12,
+  "url": "https://www.freejobalert.com/articles/ccl-apprentice-recruitment-2026-3087061",
+  "ok": true,
+  "status": 200,
+  "type": "html",
+  "chars": 62472,
+  "file": "012.md"
+ },
+ {
+  "n": 13,
+  "url": "https://www.freejobalert.com/articles/delhi-university-recruitment-2026-laboratory-assistant-technical-assistant-3086347",
+  "ok": true,
+  "status": 200,
+  "type": "html",
+  "chars": 48104,
+  "file": "013.md"
+ },
+ {
+  "n": 14,
+  "url": "https://www.freejobalert.com/articles/du-non-teaching-recruitment-2026-3086916",
+  "ok": true,
+  "status": 200,
+  "type": "html",
+  "chars": 58885,
+  "file": "014.md"
+ }
+]
