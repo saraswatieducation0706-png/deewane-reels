@@ -1,0 +1,46 @@
+{
+ "out": "Day41_reel.mp4",
+ "footer": "Day 41/90  •  64 days to GATE 2027",
+ "scenes": [
+  {
+   "kind": "hook",
+   "title": ["DAY 41/90", "HEAT TRANSFER"],
+   "sub": "Can more insulation mean more heat loss?",
+   "voice": "Day forty one of the GATE M. E. ninety days challenge, sixty four days to go! Heat transfer starts today. Can adding insulation make a pipe lose more heat?"
+  },
+  {
+   "kind": "card",
+   "title": "Today's Topic",
+   "lines": ["Heat Transfer", "1-D Conduction"],
+   "voice": "Today's subject is heat transfer, and the topic is one dimensional steady conduction, the base for fins, convection and heat exchangers in the coming days."
+  },
+  {
+   "kind": "steps",
+   "title": "Cover Today",
+   "steps": ["Modes of heat transfer", "Fourier's law, 1-D steady", "Thermal resistance networks", "Critical radius of insulation"],
+   "voice": "Cover conduction, convection and radiation, Fourier's law for walls, cylinders and spheres, thermal resistances in series and parallel, and the critical radius of insulation."
+  },
+  {
+   "kind": "card",
+   "title": "Quick Tip",
+   "lines": ["Cylinder: r_critical = k / h", "Sphere: r_critical = 2k / h", "Below it, insulation adds loss"],
+   "voice": "Quick tip. Critical radius is k over h for a cylinder and two k over h for a sphere. Below it, adding insulation actually increases heat loss."
+  },
+  {
+   "kind": "dates",
+   "title": "Today's Plan",
+   "lines": [["Practice PDF", "Telegram, now"], ["Test (₹1 course)", "7 to 9 PM"], ["Take test", "Telegram link / website"], ["Toppers", "Next reel"]],
+   "voice": "Free practice PDF is on Telegram now. Test tonight, seven to nine P. M. Take it via the link in our Telegram channel, or visit our website, mobile or laptop."
+  },
+  {
+   "kind": "toppers",
+   "title": "Day 40 Toppers",
+   "entries": [
+    {"rank": 1, "name": "Shivam Sahu", "marks": "25.33/30"},
+    {"rank": 1, "name": "Rahul Yadav", "marks": "25.33/30"},
+    {"rank": 3, "name": "Student", "marks": "15/30"}
+   ],
+   "voice": "Availability toppers! Shivam Sahu and Rahul Yadav share first place with twenty five point three three each. Our third-place student scored fifteen. Brilliant work, all of you!"
+  }
+ ]
+}
