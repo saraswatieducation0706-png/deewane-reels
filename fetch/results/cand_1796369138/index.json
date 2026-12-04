@@ -1,0 +1,80 @@
+[
+ {
+  "n": 1,
+  "url": "https://www.freejobalert.com/articles/rbi-grade-a-recruitment-notification-2026-3086126",
+  "ok": true,
+  "status": 200,
+  "type": "html",
+  "chars": 80528,
+  "file": "001.md"
+ },
+ {
+  "n": 2,
+  "url": "https://www.freejobalert.com/articles/cpcl-executive-recruitment-2026-3078361",
+  "ok": true,
+  "status": 200,
+  "type": "html",
+  "chars": 68042,
+  "file": "002.md"
+ },
+ {
+  "n": 3,
+  "url": "https://www.freejobalert.com/articles/cgssb-sub-engineer-recruitment-2026-3085748",
+  "ok": true,
+  "status": 200,
+  "type": "html",
+  "chars": 45715,
+  "file": "003.md"
+ },
+ {
+  "n": 4,
+  "url": "https://www.freejobalert.com/articles/cspgcl-recruitment-2026-graduate-apprentice-diploma-apprentice-3085141",
+  "ok": true,
+  "status": 200,
+  "type": "html",
+  "chars": 52712,
+  "file": "004.md"
+ },
+ {
+  "n": 5,
+  "url": "https://www.freejobalert.com/articles/meity-scientist-b-recruitment-2026-apply-online-for-20-posts-3084454",
+  "ok": true,
+  "status": 200,
+  "type": "html",
+  "chars": 47234,
+  "file": "005.md"
+ },
+ {
+  "n": 6,
+  "url": "https://www.freejobalert.com/articles/jkssb-recruitment-2027-driver-anm-electrician-3087029",
+  "ok": true,
+  "status": 200,
+  "type": "html",
+  "chars": 64676,
+  "file": "006.md"
+ },
+ {
+  "n": 7,
+  "url": "https://opportunities.rbi.org.in/Scripts/Vacancies.aspx",
+  "ok": true,
+  "status": 200,
+  "type": "html",
+  "chars": 33595,
+  "file": "007.md"
+ },
+ {
+  "n": 8,
+  "url": "https://www.cpcl.co.in/careers/",
+  "ok": false,
+  "error": "ConnectTimeout: HTTPSConnectionPool(host='www.cpcl.co.in', port=443): Max retries exceeded with url: /careers/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.cpcl.co.in', port=443) at 0x7668616f3ed0>, 'Con"
+ },
+ {
+  "n": 9,
+  "url": "https://www.govtjobguru.in/",
+  "ok": true,
+  "status": 200,
+  "type": "html",
+  "chars": 16577,
+  "file": "009.md"
+ }
+]
