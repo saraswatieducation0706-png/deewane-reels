@@ -1,0 +1,90 @@
+{
+ "out": "Day42_reel.mp4",
+ "footer": "Day 42/90  •  63 days to GATE 2027",
+ "scenes": [
+  {
+   "kind": "hook",
+   "title": [
+    "DAY 42/90",
+    "WEEK 7 TEST"
+   ],
+   "sub": "Thermo, ODEs and conduction: can you link them?",
+   "voice": "Day forty two of the GATE M. E. ninety days challenge, sixty three days to go! Week seven ends tonight with one test on thermo, maths and heat transfer."
+  },
+  {
+   "kind": "card",
+   "title": "Today's Topic",
+   "lines": [
+    "Weekly Revision",
+    "Week 7: all five topics"
+   ],
+   "voice": "No new chapter today. It is week seven revision: first law, second law and entropy, differential equations, availability, and one dimensional conduction."
+  },
+  {
+   "kind": "steps",
+   "title": "Cover Today",
+   "steps": [
+    "First law & SFEE",
+    "Entropy & availability",
+    "ODEs & Laplace",
+    "Conduction resistances"
+   ],
+   "voice": "Revise the steady flow energy equation, entropy and availability, differential equations with Laplace transforms, and thermal resistance networks. Rework every mistake from this week."
+  },
+  {
+   "kind": "card",
+   "title": "Quick Tip",
+   "lines": [
+    "s2 − s1 = cp ln(T2/T1)",
+    "minus R ln(p2/p1)",
+    "Isentropic: s2 = s1"
+   ],
+   "voice": "Quick tip. Ideal gas entropy change is c p log T two by T one, minus R log p two by p one. For isentropic processes, it is zero."
+  },
+  {
+   "kind": "dates",
+   "title": "Today's Plan",
+   "lines": [
+    [
+     "Practice PDF",
+     "Telegram, now"
+    ],
+    [
+     "Weekly test (₹1)",
+     "7 to 9 PM"
+    ],
+    [
+     "Take test",
+     "Telegram link / website"
+    ],
+    [
+     "Toppers",
+     "Next reel"
+    ]
+   ],
+   "voice": "Free practice PDF is on Telegram now. Weekly test tonight, seven to nine P. M. Take it via our Telegram channel link, or visit our website, mobile or laptop."
+  },
+  {
+   "kind": "toppers",
+   "title": "Day 41 Toppers",
+   "entries": [
+    {
+     "rank": 1,
+     "name": "Rajeev Kumar",
+     "marks": "5.34/30"
+    },
+    {
+     "rank": 1,
+     "name": "Kunal",
+     "marks": "5.34/30"
+    },
+    {
+     "rank": 3,
+     "name": "Bhikya Naik",
+     "marks": "5/30"
+    }
+   ],
+   "voice": "Conduction toppers! Rajeev Kumar and Kunal share rank one, and Bhikya Naik is rank three. A tough paper, so keep going, everyone!"
+  }
+ ]
+}
