@@ -1,0 +1,29 @@
+[
+ {
+  "n": 1,
+  "url": "https://rbidocs.rbi.org.in/rdocs/content/pdfs/DARODR04122026_AP2.pdf",
+  "ok": true,
+  "status": 200,
+  "type": "pdf",
+  "chars": 6470,
+  "file": "001.md"
+ },
+ {
+  "n": 2,
+  "url": "https://gpsc.gujarat.gov.in/",
+  "ok": false,
+  "error": "ConnectionError: HTTPSConnectionPool(host='gpsc.gujarat.gov.in', port=443): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPSConnection(host='gpsc.gujarat.gov.in', port=443): Failed to establish a "
+ },
+ {
+  "n": 3,
+  "url": "https://gsssb.gujarat.gov.in/",
+  "ok": false,
+  "error": "ConnectionError: HTTPSConnectionPool(host='gsssb.gujarat.gov.in', port=443): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPSConnection(host='gsssb.gujarat.gov.in', port=443): Failed to establish "
+ },
+ {
+  "n": 4,
+  "url": "https://ojas.gujarat.gov.in/",
+  "ok": false,
+  "error": "ConnectionError: HTTPSConnectionPool(host='ojas.gujarat.gov.in', port=443): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPSConnection(host='ojas.gujarat.gov.in', port=443): Failed to establish a "
+ }
+]
