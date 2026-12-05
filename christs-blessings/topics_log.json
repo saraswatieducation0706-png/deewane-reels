@@ -504,5 +504,68 @@
   "theme": "The Prince of Peace: Isaiah 9 Explained | Unto Us a Child Is Born (Advent Peace Sunday)",
   "ref": "Isaiah 9:1-7; 2 Kings 15:29; Matthew 4:13-16; Luke 2:14; John 14:27",
   "template": "Bible story explained (Advent: Peace Sunday)"
+ },
+ {
+  "week": "2026-12-07",
+  "id": "s1",
+  "theme": "Day 7 of 24 Days to Christmas: the prayer you stopped praying",
+  "ref": "Luke 1:13",
+  "template": "A"
+ },
+ {
+  "week": "2026-12-07",
+  "id": "s2",
+  "theme": "Day 8 of 24 Days to Christmas: God saw what she carried quietly",
+  "ref": "Luke 1:24-25",
+  "template": "D"
+ },
+ {
+  "week": "2026-12-07",
+  "id": "s3",
+  "theme": "Day 9 of 24 Days to Christmas: when you can't see a way through",
+  "ref": "Luke 1:37",
+  "template": "B"
+ },
+ {
+  "week": "2026-12-07",
+  "id": "s4",
+  "theme": "Day 10 of 24 Days to Christmas: pray Mary's yes with me",
+  "ref": "Luke 1:38",
+  "template": "E"
+ },
+ {
+  "week": "2026-12-07",
+  "id": "s5",
+  "theme": "Day 11 of 24 Days to Christmas: a song for when you feel low",
+  "ref": "Luke 1:46-49",
+  "template": "A"
+ },
+ {
+  "week": "2026-12-07",
+  "id": "s6",
+  "theme": "Day 12 of 24 Days to Christmas: Joseph never says a single word",
+  "ref": "Matthew 1:24",
+  "template": "D"
+ },
+ {
+  "week": "2026-12-07",
+  "id": "s7",
+  "theme": "Day 13 of 24 Days to Christmas: Joy Sunday, and who heard it first",
+  "ref": "Luke 2:10",
+  "template": "C"
+ },
+ {
+  "week": "2026-12-07",
+  "id": "long1",
+  "theme": "Be It unto Me | A Sleep Prayer for Letting Go with Mary (Advent Bedtime Prayer, KJV)",
+  "ref": "Luke 1:28-38; 1 Peter 5:7; Psalm 31:5",
+  "template": "sleep prayer (Advent)"
+ },
+ {
+  "week": "2026-12-07",
+  "id": "long2",
+  "theme": "A Morning Prayer for Advent | The Dayspring from on High (Zacharias' Song, Luke 1, KJV)",
+  "ref": "Luke 1:64-79; Psalm 143:8; Psalm 90:14",
+  "template": "morning prayer (Advent)"
  }
 ]
