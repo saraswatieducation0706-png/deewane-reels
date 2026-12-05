@@ -1,0 +1,86 @@
+[
+ {
+  "n": 1,
+  "url": "https://tnpsc.gov.in/document/english/CTS%20-Non%20Interview-II%20English.pdf",
+  "ok": true,
+  "status": 200,
+  "type": "pdf",
+  "chars": 255676,
+  "file": "001.md"
+ },
+ {
+  "n": 2,
+  "url": "https://www.tnpsc.gov.in/english/press_releases.aspx",
+  "ok": true,
+  "status": 200,
+  "type": "html",
+  "chars": 60173,
+  "file": "002.md"
+ },
+ {
+  "n": 3,
+  "url": "https://uppbpb.gov.in/FilesUploaded/Notice/1-%20Application%20Form%20Vigyapti%20Dated-04.12.20261e36f29e-6d40-44e1-afef-f0d3ddc6d69f.pdf",
+  "ok": true,
+  "status": 200,
+  "type": "pdf",
+  "chars": 603,
+  "file": "003.md"
+ },
+ {
+  "n": 4,
+  "url": "https://uppbpb.gov.in/Home/Notice",
+  "ok": true,
+  "status": 200,
+  "type": "html",
+  "chars": 15419,
+  "file": "004.md"
+ },
+ {
+  "n": 5,
+  "url": "https://www.indiaseeds.com/career/2026Rec/RecAdv2026.pdf",
+  "ok": false,
+  "error": "ConnectionError: HTTPSConnectionPool(host='www.indiaseeds.com', port=443): Max retries exceeded with url: /career/2026Rec/RecAdv2026.pdf (Caused by NewConnectionError(\"HTTPSConnection(host='www.indiaseeds.com', port=4"
+ },
+ {
+  "n": 6,
+  "url": "https://www.deendayalport.gov.in/uploads/Detailed_Advertisement_6ff95483cb.pdf",
+  "ok": true,
+  "status": 200,
+  "type": "pdf",
+  "chars": 507,
+  "file": "006.md"
+ },
+ {
+  "n": 7,
+  "url": "https://iocl.com/admin/img/Apprenticeships/Files/c69ecbd244a54f77af469dd89ac12bcd.pdf",
+  "ok": true,
+  "status": 200,
+  "type": "pdf",
+  "chars": 45472,
+  "file": "007.md"
+ },
+ {
+  "n": 8,
+  "url": "https://jkb.bank.in/sites/default/files/2026-12/Annexure-B.pdf",
+  "ok": false,
+  "error": "ConnectTimeout: HTTPSConnectionPool(host='jkb.bank.in', port=443): Max retries exceeded with url: /sites/default/files/2026-12/Annexure-B.pdf (Caused by ConnectTimeoutError(<HTTPSConnection(host='jkb.bank.in', port=4"
+ },
+ {
+  "n": 9,
+  "url": "https://jkb.bank.in/",
+  "ok": false,
+  "error": "ConnectTimeout: HTTPSConnectionPool(host='jkb.bank.in', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='jkb.bank.in', port=443) at 0x747f554f3d90>, 'Connection to jkb"
+ },
+ {
+  "n": 10,
+  "url": "https://www.apprenticeship.hpseb.in/",
+  "ok": false,
+  "error": "ConnectionError: HTTPSConnectionPool(host='www.apprenticeship.hpseb.in', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='www.apprenticeship.hpseb.in', port=443): Faile"
+ },
+ {
+  "n": 11,
+  "url": "https://gsphc.gujarat.gov.in/ViewewFile?getEncryptCouchID=GamF8BtNpOM9Bnm69fZPbIeVZ-6UhSsTXvck1UCuvJnNlPPTyyiM8Q%3D%3D&getEncryptRevID=yNZfrZeX5vVS7y-RF-8wR48E2SiGif3KOGnGbjxh42bfoIPw5FRdEA%3D%3D&FileName=RPeOU7Qg%207srWGI7BJPqbA%3D%3D",
+  "ok": false,
+  "error": "ConnectionError: HTTPSConnectionPool(host='gsphc.gujarat.gov.in', port=443): Max retries exceeded with url: /ViewewFile?getEncryptCouchID=GamF8BtNpOM9Bnm69fZPbIeVZ-6UhSsTXvck1UCuvJnNlPPTyyiM8Q%3D%3D&getEncryptRevID=yN"
+ }
+]
