@@ -1,0 +1,20 @@
+[
+ {
+  "n": 1,
+  "url": "file: https://uppbpb.gov.in/FilesUploaded/Notice/1-%20Application%20Form%20Vigyapti%20Dated-04.12.20261e36f29e-6d40-44e1-afef-f0d3ddc6d69f.pdf",
+  "ok": true,
+  "status": 200,
+  "type": "file",
+  "chars": 12519790,
+  "file": "001.pdf"
+ },
+ {
+  "n": 2,
+  "url": "https://www.sarkariexam.com/national-seeds-nscl-various-post-2026/",
+  "ok": true,
+  "status": 200,
+  "type": "html",
+  "chars": 15806,
+  "file": "002.md"
+ }
+]
