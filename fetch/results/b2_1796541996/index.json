@@ -1,0 +1,134 @@
+[
+ {
+  "n": 1,
+  "url": "https://www.freejobalert.com/articles/tnpsc-recruitment-2027-assistant-engineer-and-chemist-3087596",
+  "ok": true,
+  "status": 200,
+  "type": "html",
+  "chars": 82503,
+  "file": "001.md"
+ },
+ {
+  "n": 2,
+  "url": "https://govtjobguru.in/jobs/tnpsc-ctse-non-interview-ii-notification-2026/",
+  "ok": true,
+  "status": 200,
+  "type": "html",
+  "chars": 23282,
+  "file": "002.md"
+ },
+ {
+  "n": 3,
+  "url": "https://www.tnpsc.gov.in/English/Notification.aspx",
+  "ok": true,
+  "status": 200,
+  "type": "html",
+  "chars": 138653,
+  "file": "003.md"
+ },
+ {
+  "n": 4,
+  "url": "https://www.freejobalert.com/articles/up-police-si-recruitment-2026-3087587",
+  "ok": true,
+  "status": 200,
+  "type": "html",
+  "chars": 83121,
+  "file": "004.md"
+ },
+ {
+  "n": 5,
+  "url": "https://govtjobguru.in/jobs/up-police-sub-inspector-si-bharti-2026/",
+  "ok": true,
+  "status": 200,
+  "type": "html",
+  "chars": 17702,
+  "file": "005.md"
+ },
+ {
+  "n": 6,
+  "url": "https://uppbpb.gov.in/",
+  "ok": true,
+  "status": 200,
+  "type": "html",
+  "chars": 6703,
+  "file": "006.md"
+ },
+ {
+  "n": 7,
+  "url": "https://www.freejobalert.com/articles/national-seeds-corporation-trainee-recruitment-2026-3087600",
+  "ok": true,
+  "status": 200,
+  "type": "html",
+  "chars": 83876,
+  "file": "007.md"
+ },
+ {
+  "n": 8,
+  "url": "https://govtjobguru.in/jobs/nsc-trainee-recruitment-2026-27/",
+  "ok": true,
+  "status": 200,
+  "type": "html",
+  "chars": 20346,
+  "file": "008.md"
+ },
+ {
+  "n": 9,
+  "url": "https://www.indiaseeds.com/",
+  "ok": false,
+  "error": "ConnectionError: HTTPSConnectionPool(host='www.indiaseeds.com', port=443): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPSConnection(host='www.indiaseeds.com', port=443): Failed to establish a ne"
+ },
+ {
+  "n": 10,
+  "url": "https://govtjobguru.in/jobs/hpsebl-apprentice-2026/",
+  "ok": true,
+  "status": 200,
+  "type": "html",
+  "chars": 18006,
+  "file": "010.md"
+ },
+ {
+  "n": 11,
+  "url": "https://www.freejobalert.com/articles/hpsebl-apprentice-recruitment-2026-3087924",
+  "ok": true,
+  "status": 200,
+  "type": "html",
+  "chars": 47239,
+  "file": "011.md"
+ },
+ {
+  "n": 12,
+  "url": "https://govtjobguru.in/jobs/uco-bank-apprentice-recruitment-2026/",
+  "ok": true,
+  "status": 200,
+  "type": "html",
+  "chars": 15949,
+  "file": "012.md"
+ },
+ {
+  "n": 13,
+  "url": "https://govtjobguru.in/jobs/concor-mt-recruitment-2026/",
+  "ok": true,
+  "status": 200,
+  "type": "html",
+  "chars": 20824,
+  "file": "013.md"
+ },
+ {
+  "n": 14,
+  "url": "https://govtjobguru.in/jobs/iocl-panipat-apprentice-jobs-2026/",
+  "ok": true,
+  "status": 200,
+  "type": "html",
+  "chars": 20723,
+  "file": "014.md"
+ },
+ {
+  "n": 15,
+  "url": "https://www.freejobalert.com/articles/gsphc-graduate-apprentice-recruitment-2026-3087690",
+  "ok": true,
+  "status": 200,
+  "type": "html",
+  "chars": 52520,
+  "file": "015.md"
+ }
+]
