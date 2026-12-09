@@ -1,0 +1,107 @@
+{
+ "long1": {
+  "date_et": "2026-12-14",
+  "slot_ist": "2026-12-15T06:30:00",
+  "type": "sleep prayer (Advent/Christmas)",
+  "script": "long1_script.txt",
+  "scene": "night_lake",
+  "seed": 80,
+  "music_key": "F",
+  "render": {
+   "intro": "Keeping Watch by Night",
+   "subtitles": "dim",
+   "seed": 80,
+   "music_key": "F",
+   "music_db": -16,
+   "lufs": -20
+  },
+  "title": "Keeping Watch by Night | A Christmas Sleep Prayer for Tired Hearts (Luke 2, KJV)",
+  "thumb_big": "He Keeps Watch",
+  "thumb_small": "A Christmas sleep prayer",
+  "thumb_scene": "hills_sunset",
+  "description": "A gentle Christmas sleep prayer for everyone who is usually the one keeping watch: parents, carers, night workers, and anyone lying awake for someone they love. We go back to the hillside outside Bethlehem where the shepherds were \"keeping watch over their flock by night\" (Luke 2:8), let the light that \"shone round about them\" settle round about us, breathe in the angels' song of peace, and do what Mary did, keeping the day and pondering it before God (Luke 2:19): one good thing, one hard thing, and one thing for tomorrow. We pray Psalm 63:6 and Psalm 42:8 for the night watches, hear Jesus say \"I am the good shepherd\" (John 10:14), and rest in God's promise \"I will cause them to lie down\" (Ezekiel 34:15), praying for all who keep watch tonight. After the prayer, about 17 minutes of quiet music stays with you while you fall asleep.\n\nScripture (KJV): Luke 2:8-9, 14, 19; Psalm 42:8; Psalm 63:6; John 10:14; Ezekiel 34:15.\n\nThis prayer is not a substitute for professional care. If you are struggling, please reach out to someone you trust or a local helpline.\n\n[Chapters from <out>_chapters.txt]\n\nWe will never ask you for money or to message us privately.\n\n#sleepprayer #christmas #bedtimeprayer #advent",
+  "tags": [
+   "sleep prayer",
+   "christmas sleep prayer",
+   "bedtime prayer",
+   "keeping watch by night",
+   "luke 2 8",
+   "the good shepherd",
+   "prayer for caregivers",
+   "guided sleep prayer",
+   "christian sleep meditation",
+   "christ's blessings"
+  ],
+  "ig_caption": "Always the one keeping watch? Tonight, let the Good Shepherd keep it for you.\n\nThe full 34-minute guided Christmas sleep prayer is on our YouTube channel: Christ's Blessings (link in bio).\n\nWe will never ask you for money or to message us privately.\n\n#sleepprayer #christmas #bedtimeprayer #advent #christianprayer #faith #jesus"
+ },
+ "long2": {
+  "date_et": "2026-12-17",
+  "slot_ist": "2026-12-18T06:30:00",
+  "type": "sleep prayer (Christmas, loneliness)",
+  "script": "long2_script.txt",
+  "scene": "candle",
+  "seed": 81,
+  "music_key": "D",
+  "render": {
+   "intro": "God with Us",
+   "subtitles": "dim",
+   "seed": 81,
+   "music_key": "D",
+   "music_db": -16,
+   "lufs": -20
+  },
+  "title": "God with Us | A Sleep Prayer for When You Feel Alone at Christmas (Emmanuel, KJV)",
+  "thumb_big": "Never Alone",
+  "thumb_small": "Sleep prayer: Emmanuel, God with us",
+  "thumb_scene": "candle",
+  "description": "A quiet sleep prayer for anyone who feels alone this Christmas: living alone, far from home, missing someone, or lonely in a full room. We rest in the name Emmanuel, \"God with us\" (Matthew 1:23), remember that Jesus was born where \"there was no room for them in the inn\" (Luke 2:7), and breathe in His promise \"I will not leave you comfortless\" (John 14:18). We hear that we are \"graven upon the palms of his hands\" (Isaiah 49:15-16), that the LORD goes before us into the new year (Deuteronomy 31:8), and that \"God setteth the solitary in families\" (Psalm 68:6), and we ask honestly for the right people in our lives. We pray for everyone alone tonight and close with \"lo, I am with you alway\" (Matthew 28:20). After the prayer, about 17 minutes of quiet music stays with you as you fall asleep.\n\nScripture (KJV): Matthew 1:23; Luke 2:7; John 14:18; Isaiah 49:15-16; Deuteronomy 31:8; Psalm 68:6; Matthew 28:20.\n\nThis prayer is not a substitute for professional care. If you are struggling, please reach out to someone you trust or a local helpline.\n\n[Chapters from <out>_chapters.txt]\n\nWe will never ask you for money or to message us privately.\n\n#sleepprayer #christmas #lonely #emmanuel",
+  "tags": [
+   "sleep prayer",
+   "prayer for loneliness",
+   "lonely at christmas",
+   "emmanuel god with us",
+   "matthew 1 23",
+   "i will not leave you comfortless",
+   "christmas sleep prayer",
+   "guided sleep prayer",
+   "bedtime prayer",
+   "christ's blessings"
+  ],
+  "ig_caption": "Feeling alone this Christmas? His name is Emmanuel: God with us. God with you.\n\nThe full 32-minute guided sleep prayer is on our YouTube channel: Christ's Blessings (link in bio).\n\nWe will never ask you for money or to message us privately.\n\n#sleepprayer #christmas #emmanuel #lonely #christianprayer #faith #jesus"
+ },
+ "long3": {
+  "date_et": "2026-12-19",
+  "slot_ist": "2026-12-20T06:30:00",
+  "type": "Bible story explained (Advent: Love Sunday)",
+  "script": "long3_script.txt",
+  "scene": "galilee_dusk",
+  "seed": 82,
+  "music_key": "Bb",
+  "render": {
+   "intro": "For God So Loved the World",
+   "subtitles": "normal",
+   "seed": 82,
+   "music_key": "Bb",
+   "music_db": -23,
+   "lufs": -16
+  },
+  "title": "For God So Loved the World | Nicodemus at Night, John 3 Explained (Advent Love Sunday)",
+  "thumb_big": "God So Loved",
+  "thumb_small": "Nicodemus & John 3:16 explained",
+  "thumb_scene": "galilee_dusk",
+  "description": "On the fourth Sunday of Advent, many churches light the candle of love. In this video we sit in on the night-time conversation between Jesus and Nicodemus in John 3: who Nicodemus was, what Jesus meant by \"born again\", the honest question \"How can a man be born when he is old?\", the wind and the Spirit, the serpent Moses lifted up in the wilderness, and then John 3:16, taken a phrase at a time, with John 3:17: God sent His Son \"not to condemn the world\" but to save it. We follow Nicodemus to John 7 and John 19, where the man who came by night steps into the daylight. Four lessons for this Christmas week and a prayer for Love Sunday.\n\nScripture (KJV): John 3:1-17; Numbers 21:8-9; John 7:50-51; John 19:39; 1 John 4:19.\n\nThis video is spiritual encouragement, not a substitute for professional care. If you are struggling, please reach out to someone you trust or a local helpline.\n\n[Chapters from <out>_chapters.txt]\n\nWe will never ask you for money or to message us privately.\n\n#advent #lovesunday #john316 #christmas",
+  "tags": [
+   "john 3 16",
+   "for god so loved the world",
+   "nicodemus",
+   "john 3 explained",
+   "born again meaning",
+   "love sunday",
+   "fourth sunday of advent",
+   "bible story explained",
+   "advent 2026",
+   "christ's blessings"
+  ],
+  "ig_caption": "A respected teacher came to Jesus by night with his questions, and heard the most famous verse in the Bible: For God so loved the world.\n\nThe full 15-minute Bible story video for Love Sunday is on our YouTube channel: Christ's Blessings (link in bio).\n\nWe will never ask you for money or to message us privately.\n\n#advent #lovesunday #john316 #nicodemus #christmas #faith #jesus"
+ }
+}
