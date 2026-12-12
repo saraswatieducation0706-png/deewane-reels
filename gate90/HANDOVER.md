@@ -1,3 +1,5 @@
+> **Update 13 Dec 2026 (owner):** GATE90 reels now use an **English script** with a free **Indian male English voice** (Kokoro-82M hm_omega, local), not the Hinglish DIG Voice in section 5. The reel voice has preference over the lecture voice on the laptop. See `gate90/VOICE_DIG_LOCAL.md`.
+
 # GATE ME 90 Days Challenge: daily reel run (handover prompt for Claude work)
 
 Paste everything below the line into a new Claude work session on Naveen's laptop. The first run sets

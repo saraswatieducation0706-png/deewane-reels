@@ -2,7 +2,6 @@
  "out": "Day49_reel.mp4",
  "footer": "Day 49/90  •  54 days to GATE 2027",
  "welcome": false,
- "end_voice": "[warm] सारे links पाने के लिए, नीचे comment में लिखिए, GATE नब्बे, GATE नब्बे. Test series और study material के लिए हमारी website पर आइए, web dot D I G career thrust dot com. Codes scan करके Telegram भी join कीजिए.",
  "scenes": [
   {
    "kind": "hook",
@@ -11,7 +10,7 @@
     "IC ENGINES"
    ],
    "sub": "Otto, Diesel or dual: which wins?",
-   "voice": "[excited] नमस्ते दोस्तों! GATE mechanical नब्बे दिन challenge में आज है दिन उनचास. GATE में अब सिर्फ़ चौवन दिन बचे हैं, और आज का topic है I C engines."
+   "voice": "Day forty nine of the GATE Mechanical ninety days challenge, and only fifty four days to go! Today we open up I C engines."
   },
   {
    "kind": "card",
@@ -20,7 +19,7 @@
     "Applied Thermodynamics",
     "IC Engines"
    ],
-   "voice": "आज Applied Thermodynamics में हम I C engines पढ़ेंगे. पहले air standard cycles, फिर engine की performance. GATE में यहाँ से numerical अक्सर आते हैं."
+   "voice": "Today's subject is Applied Thermodynamics, and the topic is I C engines: the air standard cycles first, then engine performance. GATE loves numericals from here."
   },
   {
    "kind": "steps",
@@ -31,7 +30,7 @@
     "Power & efficiencies, bsfc",
     "Morse test & heat balance"
    ],
-   "voice": "Otto, Diesel और dual cycle की efficiency निकालिए, फिर mean effective pressure. उसके बाद indicated और brake power, bsfc, Morse test और heat balance."
+   "voice": "Work out Otto, Diesel and dual cycle efficiency, then mean effective pressure. After that, indicated and brake power, b s f c, the Morse test and the heat balance."
   },
   {
    "kind": "card",
@@ -41,7 +40,7 @@
     "Otto > Dual > Diesel",
     "Same peak p & T: reversed"
    ],
-   "voice": "[serious] Quick tip. Compression ratio और heat input same हों, तो efficiency में Otto सबसे आगे, फिर dual, फिर Diesel. Maximum pressure और temperature same हों, तो order उल्टा हो जाता है."
+   "voice": "Quick tip. For the same compression ratio and heat input, Otto is most efficient, then dual, then Diesel. For the same peak pressure and temperature, the order flips."
   },
   {
    "kind": "dates",
@@ -64,7 +63,7 @@
      "Next reel"
     ]
    ],
-   "voice": "Free practice PDF अभी Telegram पर है. Test आज रात सात से नौ बजे है. Test हमारे Telegram channel के link से दीजिए, या website पर, mobile या laptop दोनों पर."
+   "voice": "The free practice PDF is on Telegram now. Tonight's test runs from seven to nine P M. Take it through the link in our Telegram channel, or on our website, on mobile or laptop."
   },
   {
    "kind": "toppers",
@@ -91,7 +90,7 @@
      "marks": "5/30"
     }
    ],
-   "voice": "[warm] अब बारी है, दिन अड़तालीस के toppers की. बधाई हो! श्वेता रानी साहू पहले नंबर पर, मरांडी दूसरे पर, और प्रांशु कुमार यादव और पीयूष पटेल दोनों तीसरे नंबर पर. शाबाश!"
+   "voice": "Now, the Day forty eight toppers! Sweta Rani Sahoo is rank one, Marndi is rank two, and Pranshu Kumar Yadav and Piyush Patel share rank three. Well done!"
   }
  ]
 }

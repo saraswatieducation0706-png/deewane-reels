@@ -1,0 +1,10 @@
+{
+ "_about": "GATE90 reel voice from 13 Dec 2026 (owner's choice: English script, Indian male voice, free model). Kokoro-82M (Apache-2.0, hexgrad/Kokoro-82M), Hindi male voice speaking English. lang 'b' = British English pronunciation rules (non-rhotic, closer to Indian English than 'a' American). Change voice/lang/speed here; a change makes new clips (the cache name includes this file's voice_tag).",
+ "engine": "kokoro",
+ "voice": "hm_omega",
+ "lang": "b",
+ "speed": 1.0,
+ "voice_tag": "kokoro-hm_omega-b-1.0",
+ "python": "%USERPROFILE%\\LocalVoice\\kokoro_env\\Scripts\\python.exe",
+ "credit": "Voice: Kokoro-82M (Apache-2.0)"
+}
