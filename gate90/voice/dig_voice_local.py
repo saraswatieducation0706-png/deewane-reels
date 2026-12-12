@@ -73,12 +73,19 @@ def speak(items):
         open(PAUSE, "w").write("GATE90 reel voice has preference (made by gate90/voice/dig_voice_local.py)\n")
         made_pause = True
     try:
-        job = dict(voice=VOICE["voice"], lang=VOICE["lang"], speed=VOICE["speed"],
-                   items=[dict(text=it["line"], out=it["target"] + ".24k.wav") for it in items])
+        eng = VOICE.get(VOICE["engine"], VOICE)            # settings block of the chosen engine
+        clips = [dict(text=it["line"], out=it["target"] + ".24k.wav") for it in items]
+        if VOICE["engine"] == "parler":
+            job = dict(speaker=eng["speaker"], description=eng.get("description"), device=eng.get("device", "cpu"),
+                       seed=eng.get("seed", 7), items=clips)
+            script = "parler_say.py"
+        else:
+            job = dict(voice=eng["voice"], lang=eng["lang"], speed=eng["speed"], items=clips)
+            script = "kokoro_say.py"
         jf = os.path.join(tempfile.gettempdir(), "gate90_voice_job.json")
         json.dump(job, open(jf, "w", encoding="utf-8"), ensure_ascii=False)
-        py = os.path.expandvars(VOICE["python"])
-        r = subprocess.run([py, "-I", "-W", "ignore", os.path.join(HERE, "kokoro_say.py"), jf])
+        py = os.path.expandvars(eng["python"])
+        r = subprocess.run([py, "-I", "-W", "ignore", os.path.join(HERE, script), jf])
         if r.returncode:
             sys.exit(4)
     finally:

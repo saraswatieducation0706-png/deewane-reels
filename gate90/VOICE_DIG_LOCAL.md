@@ -54,7 +54,16 @@ Use the vidIQ voice "Raju" (voiceId `zT03pEAEi0VHKciJODfn`, `vidiq_voiceover_gen
 under the same cache name as in step 3, and tell the owner. If that fails too, don't book the reel. Send a push
 notification instead (HANDOVER.md §9).
 
-## Other free Indian-English option (not set up)
-AI4Bharat Indic Parler-TTS (Apache-2.0) has named Indian-English speakers. It is gated on Hugging Face, so the
-owner must sign in and accept AI4Bharat's terms at https://huggingface.co/ai4bharat/indic-parler-tts before it
-can be downloaded. The transformers 4.46.1 it needs is already in ToonStudio's py312.
+## Second engine: AI4Bharat Indic Parler-TTS (set up 13 Dec 2026)
+- **Model:** `ai4bharat/indic-parler-tts` (Apache-2.0), built for Indian-English accents. It is gated on Hugging
+  Face; the owner accepted AI4Bharat's terms on 13 Dec 2026. It is cached in `LocalVoice\models\parler_indic`
+  (3.75 GB).
+- **Code:** `gate90/voice/parler_say.py`, run with ToonStudio's py312 (transformers 4.46.1). The parler_tts
+  library is in `LocalVoice\pkgs_parler` and the newer protobuf in `LocalVoice\pkgs_pb`.
+- **Male English speakers:** Thoma, Dinesh, Jatin, Aakash, Kabir, Tarun, Raghav, Ravi and Vikas. The voice is
+  steered by a text description (`parler.description` in `voice_en.json`; the default is "friendly teacher").
+- **Speed:** CPU only, because the 4 GB graphics card can't hold it next to the lecture voice. It takes about
+  11 s per second of speech, so a reel takes about 15 minutes. That's fine for the nightly run.
+- **To use it:** in `voice_en.json` set `"engine": "parler"`, set `parler.speaker`, raise `voice_tag`
+  (e.g. `parler-Thoma-1`), and commit.
+- If a Hugging Face download is needed again and stalls, set `HF_HUB_DISABLE_XET=1`.

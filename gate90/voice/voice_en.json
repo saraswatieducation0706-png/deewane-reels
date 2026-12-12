@@ -1,10 +1,21 @@
 {
- "_about": "GATE90 reel voice from 13 Dec 2026 (owner's choice: English script, Indian male voice, free model). Kokoro-82M (Apache-2.0, hexgrad/Kokoro-82M), Hindi male voice speaking English. lang 'b' = British English pronunciation rules (non-rhotic, closer to Indian English than 'a' American). Change voice/lang/speed here; a change makes new clips (the cache name includes this file's voice_tag).",
+ "_about": "GATE90 reel voice (owner, 13 Dec 2026: English script, Indian male voice, free model). 'engine' picks the block below. Change a setting, then raise voice_tag: clips made with another tag are made again.",
  "engine": "kokoro",
- "voice": "hm_omega",
- "lang": "b",
- "speed": 1.0,
  "voice_tag": "kokoro-hm_omega-b-1.0",
- "python": "%USERPROFILE%\\LocalVoice\\kokoro_env\\Scripts\\python.exe",
- "credit": "Voice: Kokoro-82M (Apache-2.0)"
+ "kokoro": {
+  "about": "Kokoro-82M (hexgrad/Kokoro-82M, Apache-2.0, not gated). hm_omega = Hindi male voice speaking English; lang 'b' = British rules (non-rhotic, closer to Indian English). ~2 s per clip on the GPU.",
+  "voice": "hm_omega",
+  "lang": "b",
+  "speed": 1.0,
+  "python": "%USERPROFILE%\\LocalVoice\\kokoro_env\\Scripts\\python.exe",
+  "credit": "Voice: Kokoro-82M (Apache-2.0)"
+ },
+ "parler": {
+  "about": "AI4Bharat Indic Parler-TTS (ai4bharat/indic-parler-tts, Apache-2.0; gated on HF, terms accepted by the owner 13 Dec 2026; cached in LocalVoice\\models\\parler_indic). Indian-English male speakers: Thoma, Dinesh, Jatin, Aakash, Kabir, Tarun, Raghav, Ravi, Vikas. CPU only on this PC (~11 s per second of speech; a reel ~15 min).",
+  "speaker": "Thoma",
+  "device": "cpu",
+  "seed": 7,
+  "python": "%USERPROFILE%\\ToonStudio\\tools\\py312\\python.exe",
+  "credit": "Voice: AI4Bharat Indic Parler-TTS (Apache-2.0)"
+ }
 }
