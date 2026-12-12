@@ -57,10 +57,19 @@ Use a work folder outside the repo, e.g. `%USERPROFILE%\GATE90_work\dayNN`, and 
    py -I <repo>\tooling\scripts\render_challenge.py spec.json
    ```
    Never render with `--no-tts`, and never without `XI`: both give a silent reel.
-5. **Listen and look**: check 3 frames (hook, a middle scene, toppers) and the length (`ffprobe`). Play the
-   audio once. IndicF5 sometimes drops a word, most often the first word of a line or a short fragment after a
-   full stop. If that happens, reword the line (a comma, a longer lead-in), delete its clip from `.tts_cache`, and
-   repeat steps 3 and 4. Taking the same text again doesn't help.
+5. **Check what was said** with the local speech-to-text model. Build a job file from
+   `DayNN_reel_voice.json`: `{"items":[{"text": <its "text">, "out": <full path of .tts_cache\<its "file">>}, ...]}`.
+   Then run:
+   ```
+   %USERPROFILE%\ToonStudio\tools\py312\python.exe -I "<Claude Work>\marketing\stress-video\src\stt_check.py" stt_job.json stt_report.json
+   ```
+   Compare each "heard" line with the text. IndicF5 sometimes drops words. In the Day 49 dry run it dropped the
+   first word of a line ("दोस्तों", "दिन"), spaced letters ("M E"), and a word after a comma ("नाइंटी"). If a word is
+   missing, reword the line: add a lead-in such as "नमस्ते दोस्तों!" or "अब बारी है,", or use a full word
+   ("mechanical") instead of letters. Changed text means a new clip, so just repeat steps 3 and 4. Taking the
+   same text again doesn't help. The STT model itself often mis-writes "dot", "सेम" and number words, so judge
+   those by clip length or by ear.
+6. **Look**: check 3 frames (hook, a middle scene, toppers) and the length (`ffprobe`).
 
 ## One-line test
 ```
