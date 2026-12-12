@@ -1,0 +1,54 @@
+{
+ "out": "Day49_reel.mp4",
+ "footer": "Day 49/90  •  54 days to GATE 2027",
+ "welcome": false,
+ "end_voice": "[warm] सारे links के लिए comment कीजिए, GATE नाइंटी. Test series और study material के लिए हमारी website पर आइए, web dot D I G career thrust dot com. Codes scan करके Telegram भी join कीजिए.",
+ "scenes": [
+  {
+   "kind": "hook",
+   "title": ["DAY 49/90", "IC ENGINES"],
+   "sub": "Otto, Diesel or dual: which wins?",
+   "voice": "[excited] दोस्तों, GATE M E नब्बे दिन challenge का आज दिन उनचास है! GATE में अब सिर्फ़ चौवन दिन बचे हैं, और आज का topic है I C engines."
+  },
+  {
+   "kind": "card",
+   "title": "Today's Topic",
+   "lines": ["Applied Thermodynamics", "IC Engines"],
+   "voice": "आज Applied Thermodynamics में हम I C engines पढ़ेंगे. पहले air standard cycles, फिर engine की performance. GATE में यहाँ से numerical अक्सर आते हैं."
+  },
+  {
+   "kind": "steps",
+   "title": "Cover Today",
+   "steps": ["Otto, Diesel & dual cycles", "Mean effective pressure", "Power & efficiencies, bsfc", "Morse test & heat balance"],
+   "voice": "Otto, Diesel और dual cycle की efficiency निकालिए, फिर mean effective pressure. उसके बाद indicated और brake power, bsfc, Morse test और heat balance."
+  },
+  {
+   "kind": "card",
+   "title": "Quick Tip",
+   "lines": ["Same r & heat input:", "Otto > Dual > Diesel", "Same peak p & T: reversed"],
+   "voice": "[serious] Quick tip. Compression ratio और heat input same हों, तो efficiency में Otto सबसे आगे, फिर dual, फिर Diesel. Maximum pressure और temperature same हों, तो order उल्टा हो जाता है."
+  },
+  {
+   "kind": "dates",
+   "title": "Today's Plan",
+   "lines": [
+    ["Practice PDF", "Telegram, now"],
+    ["Test (₹1 course)", "7 to 9 PM"],
+    ["Take test", "Telegram link / website"],
+    ["Toppers", "Next reel"]
+   ],
+   "voice": "Free practice PDF अभी Telegram पर है. Test आज रात सात से नौ बजे है. Test हमारे Telegram channel के link से दीजिए, या website पर, mobile या laptop दोनों पर."
+  },
+  {
+   "kind": "toppers",
+   "title": "Day 48 Toppers",
+   "entries": [
+    {"rank": 1, "name": "Sweta Rani Sahoo", "marks": "27/30"},
+    {"rank": 2, "name": "Marndi", "marks": "8.33/30"},
+    {"rank": 3, "name": "Pranshu Kumar Yadav", "marks": "5/30"},
+    {"rank": 3, "name": "Piyush Patel", "marks": "5/30"}
+   ],
+   "voice": "[warm] दिन अड़तालीस के toppers को बधाई! श्वेता रानी साहू पहले नंबर पर, मरांडी दूसरे पर, और प्रांशु कुमार यादव और पीयूष पटेल दोनों तीसरे नंबर पर. शाबाश!"
+  }
+ ]
+}
