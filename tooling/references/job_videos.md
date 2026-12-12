@@ -157,6 +157,14 @@ posts at the same slot — see `posting.md` §3.
     रुपये". Acronyms spaced with capitals: "S I D B I", "B H E L", "G A T E".
   - Short sentences (≤ 15 words), conversational ("दोस्तों", "ध्यान दीजिए", "सबसे ज़रूरी बात") but no filler.
   - On-screen text stays English (cards, tables, titles) — only the voice is Hinglish.
+- **Third voice — "DIG Voice" (Naveen, 12 Dec 2026)**: when ElevenLabs AND Sarvam both fail (ElevenLabs
+  401/402/quota/payment, and SARVAM_KEY not set or Sarvam refusing), do NOT stop: use the vidIQ voice
+  **"Raju – Clear, Natural and Warm"** (Hindi male, voiceId `zT03pEAEi0VHKciJODfn`), billed in vidIQ credits
+  (~28 credits per 1,000 characters; ~45 credits per video + teaser). Steps in `scripts/vidiq_voice_cache.py`:
+  list the lines → one `vidiq_voiceover_generate` call with `scriptLines` → download the mp3s (curl to
+  assets.vidiq.com, or gh_fetch.py `file:` if the shell can't reach it) → `fill` the renderers' clip cache →
+  render as usual. Same Hinglish lines and tone tags. Say "Voice: DIG Voice (vidIQ Raju)" in SUMMARY.md and the
+  final message; don't send the "credits used up" push for this case.
 - **Playlists**: every job video goes into a playlist — permanent → "Job Notifications"
   (PLbjTnj-t5GknGF9SMm4uOIsIlmKVMPQVE); apprentice / contract (incl. urgent ones) and the Sunday roundup →
   "Apprentice & Contract Govt Jobs" (PLclE7tdz8arc). Metricool can't do this, so after booking add one line per
