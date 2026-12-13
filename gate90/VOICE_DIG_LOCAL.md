@@ -7,7 +7,12 @@ ElevenLabs is not used. vidIQ "Raju" is only a fallback (see the end of this fil
 This file holds no keys or passwords, and none are needed.
 
 ## The voice
-- **Model:** Kokoro-82M (`hexgrad/Kokoro-82M`, Apache-2.0, free for commercial use, not gated), running
+**In use since 13 Dec 2026 (owner's pick, sample I):** AI4Bharat Indic Parler-TTS, speaker **Raghav**
+(`"engine": "parler"` in `voice_en.json`). It runs on the processor and takes about 15 minutes per reel. Details
+are under "Second engine" below. Kokoro, described next, is the backup engine. Switch to it if Parler fails, and
+say so.
+
+- **Backup model:** Kokoro-82M (`hexgrad/Kokoro-82M`, Apache-2.0, free for commercial use, not gated), running
   locally. Voice `hm_omega` (Hindi male) speaking English with British pronunciation rules (`lang "b"`, which is
   non-rhotic and closer to Indian English than American). Speed 1.0. Settings: `gate90/voice/voice_en.json`.
 - **Python:** `%USERPROFILE%\LocalVoice\kokoro_env\Scripts\python.exe` (the venv already used for the Christ's
@@ -29,8 +34,9 @@ Use a work folder outside the repo, e.g. `%USERPROFILE%\GATE90_work\dayNN`, and 
    - Write numbers as words ("forty nine", "seven to nine P M"), and write spaced letters for acronyms that are
      said letter by letter ("I C engines", "b s f c", "P M"). Say "GATE Mechanical", not "M. E.".
    - Copy Day 49's spec as the pattern. It uses `"welcome": false` and the renderer's default English end line.
-     A reel must stay under 90 s, because that is the limit for a Facebook Reel. With the welcome line, Day 49
-     came to 90.0 s.
+     A reel must stay under 90 s, because that is the limit for a Facebook Reel. Raghav speaks more slowly
+     than Kokoro, so keep most lines to about 25 words. Day 49 came to 94.5 s at first and 85.2 s after two lines
+     were shortened.
 2. **Check:** `py -I <repo>\gate90\voice\dig_voice_local.py spec.json --check`. This lists every spoken line,
    including the renderer's fixed end line, and shows which clips still have to be made.
 3. **Make the clips:** `py -I <repo>\gate90\voice\dig_voice_local.py spec.json`. This writes 44.1 kHz mono WAVs,
