@@ -4,8 +4,8 @@
 Used by (Ritu, 30 Nov 2026: an upgrade here must reach all of them automatically):
   * the PC app LocalVoice\\dig_voice (video lectures): its engine.py updates its copy of this folder from the repo
     (git pull) every time it loads the voice, then uses HinglishVoice below;
-  * cloud renders (job videos, GATE90 reels, Christ's Blessings) through tooling/scripts/tts_engine.py - every
-    cloud run clones the repo, so it always has the latest version.
+  * cloud renders (job videos, Christ's Blessings) through tooling/scripts/tts_engine.py - every cloud run
+    clones the repo, so it always has the latest version.
 
 Voices:
   * "hinglish" - the lecture voice: IndicF5 cloning AI4Bharat Rasa Hindi male studio samples. Reads Devanagari

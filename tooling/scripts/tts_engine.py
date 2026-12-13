@@ -1,11 +1,10 @@
 #!/usr/bin/env python3
-"""Voice engines for every renderer in this repo: job videos/teasers (render_reel.py, render_job_landscape.py),
-GATE90 reels (render_challenge.py, render_landscape.py) and Christ's Blessings (christs-blessings/tooling/cb_common.py).
+"""Voice engines for the job videos/teasers (render_reel.py, render_job_landscape.py) and Christ's Blessings
+(christs-blessings/tooling/cb_common.py). GATE90 reels are voiced on the laptop instead (gate90/VOICE_DIG_LOCAL.md).
 
 Rules (Ritu): no more ElevenLabs top-ups (29 Nov 2026); everything moves to our own DIG Voice once the paid
 credits are used up (30 Nov 2026). Each renderer has a chain and moves down it when an engine is used up:
   job videos         ElevenLabs -> Sarvam AI (aditya, hi-IN) -> DIG Voice "hinglish" (lecture voice)
-  GATE90             ElevenLabs -> DIG Voice "hinglish" (lecture voice; scripts are then written in Hinglish)
   Christ's Blessings ElevenLabs -> Sarvam AI (aditya, en-IN) -> DIG Voice "en-us" (Kokoro am_michael)
 The run never stops for used-up credits.
 

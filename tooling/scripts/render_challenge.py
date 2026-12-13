@@ -6,8 +6,7 @@ Usage:  python3 render_reel.py spec.json [--no-tts]
 The fixed WELCOME scene (signature line) and END scene (website + 3 QR codes) are added
 automatically - the spec contains only the job scenes (first one must be kind "hook").
 See references/scene_kinds.md for every scene kind and its fields.
-Voice: ElevenLabs (config.json), one clip per scene, scene = clip + gap. When the ElevenLabs credits are used up
-it switches to DIG Voice in the lecture voice (Hinglish scripts; see tts_engine.py) and goes on. Clips are cached
+Voice: ElevenLabs (config.json), one clip per scene, scene = clip + gap. Clips are cached
 by text so the welcome/end lines are only billed once.
 
 Optional spec fields (defaults keep the nightly GATE90 reel unchanged):
@@ -39,56 +38,30 @@ END = dict(kind="end", voice="Comment GATE ninety to get all the links. For test
 QRS = [("Telegram", "qr_telegram.jpeg"), ("Website", "qr_website.jpeg")]  # no mobile app any more (Naveen, 10 Nov 2026)
 
 # ---------------- TTS ----------------
-# ElevenLabs while its credits last, then straight to our own DIG Voice in the lecture voice (no Sarvam) -
-# Ritu, 30 Nov 2026; see tts_engine.py. Once DIG Voice is in use the reel scripts are written in Hinglish
-# (Devanagari + English terms), like the lectures. Every clip is cached by engine + text.
-sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-import tts_engine as TE
-CHAIN = ("elevenlabs", "digvoice")
-
-def _xi_settings():
+def tts(text, out, cache, use_api=True):
+    key = os.environ.get("XI") or CFG.get("elevenlabs_api_key")
     voice = os.environ.get("VOICE_ID") or CFG["voice_id"]
     speed = float(os.environ.get("SPEED") or CFG.get("speed", 1.1))
-    return voice, CFG["tts_model"], speed
-
-def xi_cache_path(text, cache):
-    voice, model, speed = _xi_settings()
-    h = hashlib.sha1(f"{voice}|{speed}|{model}|{text}".encode()).hexdigest()[:16]
-    return os.path.join(cache, h + ".wav")
-
-# Hinglish versions of the fixed English lines, used once DIG Voice speaks (it reads Hindi letters only)
-HINGLISH_FIXED = {
-    WELCOME["voice"]: "[warmly] नमस्ते दोस्तों, उम्मीद है आपकी exam की preparation अच्छी चल रही है।",
-    END["voice"]: "[warmly] सारे links के लिए comment कीजिए GATE ninety. Test series और study material के लिए "
-                  "visit कीजिए web dot D I G career thrust dot com. QR codes scan करके हमारे Telegram channel "
-                  "से जुड़िए, और website भी देखिए।",
-}
-
-def tts(text, out, cache, use_api=True, cached_xi_ok=False):
-    """Write the clip for `text` to `out`; returns the engine used ("elevenlabs", "digvoice" or "silent")."""
-    if use_api and TE.xi_exhausted():
-        text = HINGLISH_FIXED.get(text, text)
-    if not use_api:   # silent placeholder for layout tests (~13 chars/sec)
-        cp = os.path.join(cache, "silent_" + hashlib.sha1(text.encode()).hexdigest()[:16] + ".wav")
-        if not os.path.exists(cp):
+    h = hashlib.sha1(f"{voice}|{speed}|{CFG['tts_model']}|{text}".encode()).hexdigest()[:16]
+    cp = os.path.join(cache, h + ".wav")
+    if not os.path.exists(cp):
+        if use_api and key:
+            body = {"text": text, "model_id": CFG["tts_model"],
+                    "voice_settings": {"stability": 0.5, "similarity_boost": 0.75, "speed": speed}}
+            req = urllib.request.Request(
+                f"https://api.elevenlabs.io/v1/text-to-speech/{voice}?output_format=mp3_44100_128",
+                data=json.dumps(body).encode(), headers={"xi-api-key": key, "Content-Type": "application/json"})
+            try:
+                data = urllib.request.urlopen(req, timeout=120).read()
+            except urllib.error.HTTPError as e:
+                sys.exit(f"ElevenLabs error {e.code}: {e.read()[:300]}")
+            open(cp + ".mp3", "wb").write(data)
+            subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", cp + ".mp3", cp], check=True)
+        else:  # silent placeholder for layout tests (~13 chars/sec)
             d = max(1.5, len(text) / 15)
             subprocess.run(["ffmpeg", "-y", "-v", "error", "-f", "lavfi", "-i", "anullsrc=r=44100:cl=mono",
                             "-t", str(d), cp], check=True)
-        shutil.copy(cp, out); return "silent"
-    key = os.environ.get("XI") or CFG.get("elevenlabs_api_key")
-    try:
-        path, engine = TE.clip(text, cache, CHAIN, xi=(key, *_xi_settings()), xi_path=xi_cache_path(text, cache),
-                               cached_xi_ok=cached_xi_ok, dv_kind="hinglish")
-    except Exception as e:     # credits ran out on this very line: say the Hinglish version of a fixed line
-        if type(e).__name__ != "UnknownWords" or HINGLISH_FIXED.get(text, text) == text:
-            raise
-        return tts(HINGLISH_FIXED[text], out, cache, use_api, cached_xi_ok)
-    shutil.copy(path, out); return engine
-
-def voice_scenes(scenes, work, cache, use_api, min_dur_fn):
-    """Voice all scenes (one voice per reel; see tts_engine.voice_scenes). Returns the engine used."""
-    return TE.voice_scenes(scenes, work, cache, use_api, CFG.get("scene_gap_s", 0.4), min_dur_fn,
-                           tts, xi_cache_path, dur, spoken_fn=lambda t: HINGLISH_FIXED.get(t, t))
+    shutil.copy(cp, out)
 
 dur = lambda p: float(subprocess.check_output(["ffprobe", "-v", "error", "-show_entries", "format=duration",
                                                 "-of", "csv=p=0", p]))
@@ -286,7 +259,10 @@ def main():
     series = spec.get("series", "GATE ME 90 Days Challenge")
     out = spec["out"]; work = out + ".work"; os.makedirs(work, exist_ok=True)
     cache = os.path.join(os.path.dirname(os.path.abspath(out)), ".tts_cache"); os.makedirs(cache, exist_ok=True)
-    engine = voice_scenes(scenes, work, cache, use_api, min_dur)   # ElevenLabs, then the next voice once credits are out
+    gap = CFG.get("scene_gap_s", 0.4)
+    for i, s in enumerate(scenes):
+        p = f"{work}/s{i}.wav"; tts(s["voice"], p, cache, use_api)
+        s["dur"] = max(dur(p) + gap, min_dur(s), s.get("min_dur", 0))
     ins = sum((["-i", f"{work}/s{i}.wav"] for i in range(len(scenes))), [])
     flt = "".join(f"[{i}]aresample=44100,aformat=channel_layouts=mono,apad=whole_dur={s['dur']}[a{i}];" for i, s in enumerate(scenes))
     flt += "".join(f"[a{i}]" for i in range(len(scenes))) + \
@@ -341,7 +317,7 @@ def main():
         st += s["dur"]
     ff.stdin.close(); ff.wait()
     shutil.rmtree(work, ignore_errors=True)
-    print(json.dumps({"out": out, "duration_s": round(total, 1), "scenes": len(scenes), "voice": engine}))
+    print(json.dumps({"out": out, "duration_s": round(total, 1), "scenes": len(scenes)}))
 
 if __name__ == "__main__":
     main()

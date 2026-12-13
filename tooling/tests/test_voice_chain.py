@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
 """Test the whole voice chain down to DIG Voice, with no paid voice used at all:
-  1. GATE90 reel: ElevenLabs "used up" -> DIG Voice lecture voice (Hinglish script).
-  2. Job teaser: ElevenLabs and Sarvam "used up" -> DIG Voice lecture voice.
-  3. A line with an English word DIG Voice can't spell stops with exit code 7 and lists the word.
-  4. Christ's Blessings Short: ElevenLabs and Sarvam "used up" -> DIG Voice en-us (am_michael), captions in order.
-  5. Re-renders use the cache (no new voice work).
+  1. Job teaser: ElevenLabs and Sarvam "used up" -> DIG Voice lecture voice.
+  2. A line with an English word DIG Voice can't spell stops with exit code 7 and lists the word.
+  3. Christ's Blessings Short: ElevenLabs and Sarvam "used up" -> DIG Voice en-us (am_michael), captions in order.
+  4. Re-renders use the cache (no new voice work).
+(GATE90 reels are voiced on the laptop, see gate90/VOICE_DIG_LOCAL.md, so they are not part of this test.)
 
-    python3 tooling/tests/test_sarvam_fallback_gate90_cb.py
+    python3 tooling/tests/test_voice_chain.py
 ElevenLabs and Sarvam are faked (every call answers "credits used up"). DIG Voice runs for real on CPU
 (bash tooling/digvoice/setup.sh first; HF_TOKEN, or DIGVOICE_INDICF5_DIR / DIGVOICE_VOCOS_DIR pointing at
 local model copies). Takes ~5-10 min on CPU.
@@ -64,27 +64,9 @@ def has_audio(p):
 def dv_files(folder):
     return sorted(f for f in os.listdir(folder) if f.startswith("dv_") and f.endswith(".wav")) if os.path.isdir(folder) else []
 
-import tts_engine as TE, render_challenge as rc, render_reel as rr
+import tts_engine as TE, render_reel as rr
 
-# ---- 1. GATE90 reel -> DIG Voice (lecture voice), no Sarvam ----
-t0 = time.time()
-out1 = os.path.join(tmp, "gate90", "reel.mp4"); os.makedirs(os.path.dirname(out1))
-spec1 = {"out": out1, "welcome": False, "end_voice": "[warmly] सारे links के लिए comment कीजिए GATE ninety.",
-         "scenes": [
-    {"kind": "hook", "title": ["DAY 1", "GATE ME"], "sub": "Engineering Mechanics",
-     "voice": "[excited] GATE M. E. ninety days challenge का पहला दिन आज से शुरू!"},
-    {"kind": "card", "title": "Today's topic", "lines": ["Statics", "Trusses", "Friction"],
-     "voice": "आज का subject है Engineering Mechanics, और topic है trusses और friction।"}]}
-p1 = os.path.join(tmp, "gate90_spec.json"); json.dump(spec1, open(p1, "w", encoding="utf-8"), ensure_ascii=False)
-miss = TE.digvoice_missing([s["voice"] for s in spec1["scenes"]] + [spec1["end_voice"]])
-assert not miss, f"add these words first: {miss}"
-r1 = run_main(rc, p1)
-assert r1.get("voice") == "digvoice", r1
-assert os.path.getsize(out1) > 100_000 and has_audio(out1)
-assert calls == {"elevenlabs": 1, "sarvam": 0}, calls          # GATE90 never asks Sarvam
-print(f"1. GATE90 reel OK: {r1['duration_s']} s, DIG Voice, {time.time()-t0:.0f} s", flush=True)
-
-# ---- 2. Job teaser -> Sarvam used up -> DIG Voice ----
+# ---- 1. Job teaser -> Sarvam used up -> DIG Voice ----
 t0 = time.time()
 out2 = os.path.join(tmp, "job", "teaser.mp4"); os.makedirs(os.path.dirname(out2))
 spec2 = {"out": out2, "source": "example.gov.in", "teaser": True, "scenes": [
@@ -95,11 +77,11 @@ need = TE.digvoice_missing([spec2["scenes"][0]["voice"], rr.TEASER_END["voice"]]
 assert not need, f"add these words first: {need}"
 r2 = run_main(rr, p2)
 assert r2.get("voice") == "digvoice", r2
-assert calls["sarvam"] == 1 and TE.sarvam_out(), calls         # Sarvam tried once, then remembered as used up
+assert calls == {"elevenlabs": 1, "sarvam": 1} and TE.sarvam_out(), calls   # each tried once, then remembered
 assert os.path.getsize(out2) > 100_000 and has_audio(out2)
-print(f"2. Job teaser OK: {r2['duration_s']} s, Sarvam used up -> DIG Voice, {time.time()-t0:.0f} s", flush=True)
+print(f"1. Job teaser OK: {r2['duration_s']} s, Sarvam used up -> DIG Voice, {time.time()-t0:.0f} s", flush=True)
 
-# ---- 3. unknown English word -> exit 7 with the list ----
+# ---- 2. unknown English word -> exit 7 with the list ----
 spec3 = dict(spec2, out=os.path.join(tmp, "job3", "t.mp4"), scenes=[dict(spec2["scenes"][0],
              voice="[calm] यह zyxwordx test है।")])
 os.makedirs(os.path.dirname(spec3["out"]))
@@ -112,9 +94,9 @@ except SystemExit as e:
 finally:
     sys.stderr = olderr
 assert code == TE.UNKNOWN_WORDS_EXIT and "zyxwordx" in err.getvalue(), (code, err.getvalue())
-print("3. Unknown word stops with exit 7 and names it: OK", flush=True)
+print("2. Unknown word stops with exit 7 and names it: OK", flush=True)
 
-# ---- 4. Christ's Blessings Short -> DIG Voice en-us ----
+# ---- 3. Christ's Blessings Short -> DIG Voice en-us ----
 t0 = time.time()
 import cb_common as cb, render_short as rs
 out4 = os.path.join(tmp, "cb", "s1.mp4"); os.makedirs(os.path.dirname(out4))
@@ -133,14 +115,14 @@ assert calls == before, (before, calls)                       # both paid engine
 assert len(dv_files(cb.CACHE)) == len(spec4["segments"]), dv_files(cb.CACHE)
 caps = json.load(open(out4.replace(".mp4", "_caps.json")))
 assert caps and all(c["t1"] > c["t0"] for c in caps) and all(a["t0"] <= b["t0"] for a, b in zip(caps, caps[1:])), caps
-print(f"4. Christ's Blessings Short OK: DIG Voice am_michael, {len(caps)} captions, {time.time()-t0:.0f} s", flush=True)
+print(f"3. Christ's Blessings Short OK: DIG Voice am_michael, {len(caps)} captions, {time.time()-t0:.0f} s", flush=True)
 
-# ---- 5. re-renders come from the cache ----
+# ---- 4. re-renders come from the cache ----
 t0 = time.time()
-n1, n2, n4 = (len(dv_files(os.path.join(os.path.dirname(o), ".tts_cache"))) for o in (out1, out2, out4))
-for o in (out1, out2, out4):
+n2 = len(dv_files(os.path.join(os.path.dirname(out2), ".tts_cache")))
+for o in (out2, out4):
     os.remove(o)
-run_main(rc, p1); run_main(rr, p2); run_main(rs, p4)
-assert (n1, n2) == tuple(len(dv_files(os.path.join(os.path.dirname(o), ".tts_cache"))) for o in (out1, out2))
+run_main(rr, p2); run_main(rs, p4)
+assert n2 == len(dv_files(os.path.join(os.path.dirname(out2), ".tts_cache")))
 assert calls == before, calls
-print(f"5. Re-renders from cache OK ({time.time()-t0:.0f} s).  Files in {tmp}")
+print(f"4. Re-renders from cache OK ({time.time()-t0:.0f} s).  Files in {tmp}")

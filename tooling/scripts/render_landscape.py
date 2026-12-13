@@ -3,8 +3,7 @@
 
 Usage:  python3 render_landscape.py spec.json [--no-tts]
 
-Same voice pipeline as render_challenge.py (ElevenLabs, then DIG Voice in the lecture voice once its credits are
-used up; one clip per scene, cached).
+Same voice pipeline as render_challenge.py (ElevenLabs, one clip per scene, cached).
 Scene kinds: hook, punch, big, versus, card, steps, grid, chips, table, qr, end.
 """
 import subprocess, os, sys, json, math
@@ -239,7 +238,10 @@ def main():
     spec = json.load(open(spec_path)); scenes = spec["scenes"]
     out = spec["out"]; work = out + ".work"; os.makedirs(work, exist_ok=True)
     cache = os.path.join(os.path.dirname(os.path.abspath(out)), ".tts_cache"); os.makedirs(cache, exist_ok=True)
-    engine = rc.voice_scenes(scenes, work, cache, use_api, min_dur)   # ElevenLabs, then the next voice once credits are out
+    gap = CFG.get("scene_gap_s", 0.4)
+    for i, s in enumerate(scenes):
+        p = f"{work}/s{i}.wav"; rc.tts(s["voice"], p, cache, use_api)
+        s["dur"] = max(rc.dur(p) + gap, min_dur(s), s.get("min_dur", 0))
     ins = sum((["-i", f"{work}/s{i}.wav"] for i in range(len(scenes))), [])
     flt = "".join(f"[{i}]aresample=44100,aformat=channel_layouts=mono,apad=whole_dur={s['dur']}[a{i}];" for i, s in enumerate(scenes))
     flt += "".join(f"[a{i}]" for i in range(len(scenes))) + \
@@ -286,7 +288,7 @@ def main():
             im.alpha_composite(lay); ff.stdin.write(im.convert("RGB").tobytes())
         st += s["dur"]
     ff.stdin.close(); ff.wait()
-    print(json.dumps({"out": out, "duration_s": round(total, 1), "scenes": len(scenes), "voice": engine}))
+    print(json.dumps({"out": out, "duration_s": round(total, 1), "scenes": len(scenes)}))
 
 if __name__ == "__main__":
     main()
