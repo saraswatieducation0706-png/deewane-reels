@@ -16,8 +16,19 @@
    "question": "CONV_13",
    "excited": "SURPRISE_03",
    "warm": "HAPPY_02",
-   "serious": "WIKI_01"
-  }
+   "serious": "WIKI_01",
+   "sv_riya": "SV_RIYA",
+   "sv_riya2": "SV_RIYA2",
+   "sv_kabir": "SV_KABIR",
+   "sv_kabir_w": "SV_KABIR_W",
+   "sv_kabir_h": "SV_KABIR_H",
+   "sv_bunty": "SV_BUNTY",
+   "sv_bunty_s": "SV_BUNTY_S",
+   "sv_bunty_h": "SV_BUNTY_H",
+   "sv_mum": "SV_MUM",
+   "sv_mum2": "SV_MUM2"
+  },
+  "styles_note": "sv_* = extra Rasa speakers (CC BY 4.0) for marketing story videos, added 6 Dec 2026 (marketing/stress-video/VOICES.md); the other styles are moods of the lecture speaker"
  },
  "en_us": {
   "voice_id": "kokoro-am_michael-v1",
