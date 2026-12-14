@@ -21,6 +21,12 @@ Two scheduled tasks run this runbook:
    `git clone --depth 1 https://github.com/saraswatieducation0706-png/deewane-reels ~/deewane-reels` (10-min timeout).
    `CB=~/deewane-reels/christs-blessings`, tools in `$CB/tooling`.
 2. ElevenLabs key: given in the task prompt. `export XI=<key>`. Never print it or commit it.
+   **Voice chain (Ritu, 29-30 Nov 2026):** ElevenLabs while its credits last → Sarvam AI "aditya" (English, env
+   `SARVAM_KEY`) → our own **DIG Voice "en-us"** (American male `am_michael`, Kokoro-82M, Apache-2.0, free, runs on
+   CPU in the run; installs itself on first use or `bash ~/deewane-reels/tooling/digvoice/setup.sh`). The renderers
+   switch by themselves when an engine reports its credits used up; never stop, never ask for a top-up. stderr says
+   `VOICE: …` when a switch happens: put it in the final message. `python3 ~/deewane-reels/tooling/scripts/tts_engine.py status`
+   shows the state. Scripts stay in English for every engine.
 3. `pip install fonttools --break-system-packages -q` is not needed (fonts are committed). Check `ffmpeg` exists.
 4. `config.json` holds the voice (`grmNvOIiKqGVQEIGb9XO`, Naveen's "Crist's Blessings" ElevenLabs voice),
    Metricool brand id `7503136`, timezone.

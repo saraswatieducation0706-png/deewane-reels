@@ -34,6 +34,8 @@ def main(spec_path):
     # ---- audio timeline
     clips, caps, chap = [], [], []
     t = 4.0  # intro card
+    cb.voice_all([it["say"] for ch in spec["chapters"] for it in ch.get("items", []) if "say" in it],
+                 speed=speed)   # ElevenLabs, or Sarvam once credits are out
     for ci, ch in enumerate(spec["chapters"]):
         c0 = t if ci else 0.0
         chap.append({"t0": c0, "title": ch.get("title"), "scene": ch["scene"], "dim": ch.get("dim", 0),

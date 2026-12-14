@@ -40,6 +40,7 @@ def main(spec_path):
     t = 0.35
     voice = np.zeros(int(sr * 120), np.float32)
     caps, labels = [], []
+    cb.voice_all([seg["text"] for seg in spec["segments"]])   # ElevenLabs, or Sarvam once credits are out
     for seg in spec["segments"]:
         mp3, chars, s0, s1 = cb.tts(seg["text"])
         x = cb.decode(mp3)
