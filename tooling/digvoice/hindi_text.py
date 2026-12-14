@@ -42,6 +42,55 @@ def number_words(n):
     return " ".join(out)
 
 
+MONTHS = ["जनवरी", "फ़रवरी", "मार्च", "अप्रैल", "मई", "जून", "जुलाई", "अगस्त", "सितंबर", "अक्टूबर", "नवंबर", "दिसंबर"]
+ORD_EN = {1: "फ़र्स्ट", 2: "सेकंड", 3: "थर्ड", 4: "फ़ोर्थ", 5: "फ़िफ़्थ", 6: "सिक्स्थ", 7: "सेवंथ", 8: "एट्थ", 9: "नाइंथ",
+          10: "टेंथ", 11: "इलेवंथ", 12: "ट्वेल्फ़्थ"}
+
+
+def _year_or_number(s):
+    """1100-1999 written as a bare 4-digit number is read the Hindi way: 1995 -> उन्नीस सौ पंचानबे"""
+    n = int(s)
+    if len(s) == 4 and 1100 <= n <= 1999:
+        return ONES[n // 100] + " सौ" + (" " + ONES[n % 100] if n % 100 else "")
+    return say_number(s)
+
+
+def _dates_money_times(t):
+    """Patterns the voice would otherwise misread (IndicF5 skips ₹ and Latin letters/digits silently):
+    28/12/2026, 28-12-2026, 28.12.2026 -> अट्ठाईस दिसंबर दो हज़ार छब्बीस;  ₹472, Rs. 472, INR 472, ₹500/- -> चार सौ
+    बहत्तर रुपये;  10:30 AM -> सुबह दस बजकर तीस मिनट;  1st, 12th -> फ़र्स्ट, ट्वेल्फ़्थ (13th -> तेरहवाँ)."""
+    def date(m):                                        # groups: day, separator, month, year
+        d, mo, y = int(m.group(1)), int(m.group(3)), m.group(4)
+        if not (1 <= d <= 31 and 1 <= mo <= 12):
+            return m.group(0)
+        y = ("20" + y) if len(y) == 2 else y
+        return f" {ONES[d]} {MONTHS[mo - 1]} {_year_or_number(y)} "
+    t = re.sub(r"(?<![\d.])(\d{1,2})([/.-])(\d{1,2})\2(\d{4}|\d{2})(?![\d.])", date, t)
+    t = re.sub(r"(?:₹|\bRs\.?|\bINR)\s*(\d[\d,]*(?:\.\d+)?)\s*(?:/-)?", lambda m: f" {say_number(m.group(1))} रुपये ", t)
+
+    def clock(m):
+        h, mi, ap = int(m.group(1)), int(m.group(2)), (m.group(3) or "").lower().replace(".", "")
+        if h > 23 or mi > 59:
+            return m.group(0)
+        part = ""
+        if ap == "am": part = "सुबह " if h != 12 else "रात "
+        elif ap == "pm": part = "दोपहर " if h in (12, 1, 2, 3) else "शाम " if h in (4, 5, 6) else "रात "
+        return f" {part}{ONES[h]} " + (f"बजकर {ONES[mi]} मिनट " if mi else "बजे ")
+    # only clear clock times (AM/PM, IST or बजे after it): "1:20" in a ratio must stay a ratio
+    t = re.sub(r"(?<![\d:])(\d{1,2}):(\d{2})(?![\d:])\s*(AM|PM|am|pm|a\.m\.|p\.m\.|IST|(?=बजे))", clock, t)
+
+    def ordinal(m):                                     # 21st December -> इक्कीस दिसंबर (a date), 12th -> ट्वेल्फ़्थ
+        n = int(m.group(1))
+        if m.group(2):
+            return f" {ONES[n] if n < 100 else number_words(n)} "
+        return f" {ORD_EN[n]} " if n in ORD_EN else f" {number_words(n)}वाँ "
+    month = r"jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec"
+    t = re.sub(rf"(?<![\w.])(\d{{1,3}})(?:st|nd|rd|th)\b(?=(\s*(?:of\s+)?(?:{month})[a-z]*\b))?", ordinal, t,
+               flags=re.IGNORECASE)
+    t = re.sub(r"(?<![\w.,])(1[1-9]\d\d)(?![\w.,]|\.\d)", lambda m: _year_or_number(m.group(1)), t)
+    return t
+
+
 def say_number(s):
     s = s.replace(",", "")
     neg = s.startswith("-"); s = s.lstrip("-")
@@ -69,6 +118,7 @@ def to_devanagari(text, words=None):
     unknown = []
     t = re.sub(r"\[[^\]]*\]", " ", text)                # ElevenLabs audio tags
     t = t.replace("’", "'").replace("%", " परसेंट")
+    t = _dates_money_times(t)                           # before "/", "-" and digits are touched
     for a, b in (("=", " बराबर "), ("+", " प्लस "), ("×", " इनटू "), ("÷", " डिवाइडेड बाय "), ("/", " बटा "),
                  ("&", " एंड "), ("°", " डिग्री")):
         t = t.replace(a, b)
@@ -85,6 +135,8 @@ def to_devanagari(text, words=None):
         unknown.append(w); return w
     t = _WORD.sub(rep, t)
     t = re.sub(r"[ \t]+", " ", t).strip()
+    # (tested 14 Dec 2026: removing the space in "मिलीमीटर्स ।" made no measurable difference, and it would change
+    #  6% of lecture lines, so they would be voiced again on a rebuild - left as it is)
     return t, sorted(set(unknown), key=str.lower)
 
 

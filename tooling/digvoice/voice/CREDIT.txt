@@ -1,5 +1,6 @@
 Reference voice: AI4Bharat Rasa dataset, Hindi male speaker, file HIN_M_WIKI_00637. Licence CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 Credit line for video descriptions: Voice: AI4Bharat Rasa dataset (CC BY 4.0)
+Calm sample from version 1.1 (14 Dec 2026): HIN_M_INDIC_00259, the same speaker, same dataset and licence.
 Mood samples CONV_06, CONV_13, SURPRISE_03, HAPPY_02, WIKI_01: the same speaker, same dataset and licence.
 SV_* files: other AI4Bharat Rasa speakers (CC BY 4.0) used for characters in marketing story videos since 6 Dec 2026;
 credit line for those videos: Voices: AI4Bharat Rasa dataset (CC BY 4.0).

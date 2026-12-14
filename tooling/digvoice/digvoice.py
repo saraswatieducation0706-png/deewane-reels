@@ -30,6 +30,8 @@ if HERE not in sys.path:
     sys.path.insert(0, HERE)
 import hindi_text  # noqa: E402
 importlib.reload(hindi_text)            # an upgrade pulled while a process runs must not keep the old rules
+import phrase_level  # noqa: E402
+importlib.reload(phrase_level)
 
 MANIFEST = json.load(open(os.path.join(HERE, "voice.json"), encoding="utf-8"))
 VERSION = MANIFEST["version"]
@@ -145,7 +147,10 @@ class HinglishVoice:
         wav = self.np.asarray(wav, dtype=self.np.float32)
         if not self.np.isfinite(wav).all() or len(wav) < sr * 0.2:
             raise RuntimeError("voice output was empty or broken")
-        return _trim(self.np, wav, sr), sr
+        wav = _trim(self.np, wav, sr)
+        if HI.get("phrase_level"):     # 1.1 (Ritu, 14 Dec 2026): no sudden loud/soft phrases inside a sentence
+            wav, _ = phrase_level.even(wav, sr)
+        return wav, sr
 
     def close(self):
         del self.model, self.voc
