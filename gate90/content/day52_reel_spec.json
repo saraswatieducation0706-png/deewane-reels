@@ -29,7 +29,7 @@
   {
    "kind": "card",
    "title": "Quick Tip",
-   "lines": ["Best blade speed ratio:", "Impulse: (cos α)/2", "50% reaction: cos α"],
+   "lines": ["Best blade speed ratio:", "Impulse: (cos alpha)/2", "50% reaction: cos alpha"],
    "voice": "Quick tip. For maximum blade efficiency, the blade speed ratio is half of cos alpha in a simple impulse stage, and cos alpha in a fifty percent reaction stage."
   },
   {
