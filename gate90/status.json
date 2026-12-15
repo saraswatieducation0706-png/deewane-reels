@@ -226,5 +226,15 @@
   90
  ],
  "course_link": "https://web.digcareerthrust.com/courses/gate-me-90-days-challenge/",
- "drive_upload_pending": []
+ "drive_upload_pending": [],
+ "reel_skipped": [
+  {
+   "day": 49,
+   "reason": "14 Dec 2026: waiting for owner OK of the new voice, date passed"
+  },
+  {
+   "day": 50,
+   "reason": "15 Dec 2026: reel ready only at 20:30 IST, after the 5 PM cutoff"
+  }
+ ]
 }

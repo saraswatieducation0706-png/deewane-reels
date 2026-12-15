@@ -1,0 +1,47 @@
+{
+ "out": "Day51_reel.mp4",
+ "footer": "Day 51/90  •  52 days to GATE 2027",
+ "welcome": false,
+ "scenes": [
+  {
+   "kind": "hook",
+   "title": ["DAY 51/90", "COMPLEX & NUMERICAL"],
+   "sub": "Two maths topics, one evening",
+   "voice": "Maths day! It is day fifty one of the GATE Mechanical ninety days challenge, with fifty two days left. Two short topics, and both reward careful practice."
+  },
+  {
+   "kind": "card",
+   "title": "Today's Topic",
+   "lines": ["Engineering Mathematics", "Complex Variables &", "Numerical Methods"],
+   "voice": "The subject is Engineering Mathematics. Today we pair complex variables with numerical methods."
+  },
+  {
+   "kind": "steps",
+   "title": "Cover Today",
+   "steps": [
+    "Cauchy-Riemann equations",
+    "Residues & Cauchy's formula",
+    "Newton-Raphson, bisection",
+    "Simpson's rule, Runge-Kutta"
+   ],
+   "voice": "Revise the Cauchy Riemann equations, then residues and the Cauchy integral formula. Next, root finding by Newton Raphson and bisection, numerical integration, and the Runge Kutta method."
+  },
+  {
+   "kind": "card",
+   "title": "Quick Tip",
+   "lines": ["Zero error up to:", "Trapezoidal: degree 1", "Simpson's 1/3: degree 3"],
+   "voice": "Quick tip. The trapezoidal rule is exact only for straight lines. Simpson's one third rule is exact for every polynomial up to degree three, cubics included."
+  },
+  {
+   "kind": "dates",
+   "title": "Today's Plan",
+   "lines": [
+    ["Practice PDF", "Telegram, now"],
+    ["Test (₹1 course)", "7 to 9 PM"],
+    ["Take test", "Telegram link / website"],
+    ["Toppers", "Next reel"]
+   ],
+   "voice": "Your free practice PDF is waiting on Telegram. The test opens tonight, seven to nine P M. Use the link in our Telegram channel, or visit our website, on mobile or laptop."
+  }
+ ]
+}
