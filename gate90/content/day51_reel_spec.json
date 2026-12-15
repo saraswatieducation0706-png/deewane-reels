@@ -42,6 +42,16 @@
     ["Toppers", "Next reel"]
    ],
    "voice": "Your free practice PDF is waiting on Telegram. The test opens tonight, seven to nine P M. Use the link in our Telegram channel, or visit our website, on mobile or laptop."
+  },
+  {
+   "kind": "toppers",
+   "title": "Day 50 Toppers",
+   "entries": [
+    {"rank": 1, "name": "Sweta Rani Sahoo", "marks": "28/30"},
+    {"rank": 2, "name": "Dikshant", "marks": "21/30"},
+    {"rank": 3, "name": "Marndi", "marks": "14.66/30"}
+   ],
+   "voice": "And here are the Day fifty toppers! Sweta Rani Sahoo leads at rank one, Dikshant is rank two, and Marndi is rank three. Well played!"
   }
  ]
 }

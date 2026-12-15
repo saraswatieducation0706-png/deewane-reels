@@ -1,0 +1,47 @@
+{
+ "out": "Day52_reel.mp4",
+ "footer": "Day 52/90  •  51 days to GATE 2027",
+ "welcome": false,
+ "scenes": [
+  {
+   "kind": "hook",
+   "title": ["DAY 52/90", "TURBOMACHINERY"],
+   "sub": "Steam, gas or water: one triangle",
+   "voice": "Steam, gas or water, every turbine question begins with a velocity triangle. Welcome to day fifty two of the GATE Mechanical ninety days challenge. Fifty one days remain."
+  },
+  {
+   "kind": "card",
+   "title": "Today's Topic",
+   "lines": ["Applied Thermodynamics", "Turbomachinery"],
+   "voice": "Back to Applied Thermodynamics. Tonight's topic is turbomachinery, from steam and gas turbines to hydraulic turbines."
+  },
+  {
+   "kind": "steps",
+   "title": "Cover Today",
+   "steps": [
+    "Velocity triangles, blade work",
+    "Compounding & reaction degree",
+    "Pelton, Francis & Kaplan",
+    "Specific speed & cavitation"
+   ],
+   "voice": "Draw velocity triangles and find the blade work. Then study compounding and degree of reaction. Finish with Pelton, Francis and Kaplan turbines, specific speed and cavitation."
+  },
+  {
+   "kind": "card",
+   "title": "Quick Tip",
+   "lines": ["Best blade speed ratio:", "Impulse: (cos α)/2", "50% reaction: cos α"],
+   "voice": "Quick tip. For maximum blade efficiency, the blade speed ratio is half of cos alpha in a simple impulse stage, and cos alpha in a fifty percent reaction stage."
+  },
+  {
+   "kind": "dates",
+   "title": "Today's Plan",
+   "lines": [
+    ["Practice PDF", "Telegram, now"],
+    ["Test (₹1 course)", "7 to 9 PM"],
+    ["Take test", "Telegram link / website"],
+    ["Toppers", "Next reel"]
+   ],
+   "voice": "Warm up with the free practice PDF on Telegram. Tonight, between seven and nine P M, take the test from our Telegram channel link or our website, on mobile or laptop."
+  }
+ ]
+}
