@@ -1,0 +1,57 @@
+{
+ "out": "Day55_reel.mp4",
+ "footer": "Day 55/90  •  47 days to GATE 2027",
+ "welcome": false,
+ "scenes": [
+  {
+   "kind": "hook",
+   "title": ["DAY 55/90", "CASTING"],
+   "sub": "Molten metal, solid marks",
+   "voice": "Pour it right, and the marks follow. Welcome to day fifty five of the GATE Mechanical ninety days challenge. Forty seven days remain."
+  },
+  {
+   "kind": "card",
+   "title": "Today's Topic",
+   "lines": ["Manufacturing", "Casting"],
+   "voice": "A new week starts with Manufacturing. Today's topic is casting, from sand moulds to risers."
+  },
+  {
+   "kind": "steps",
+   "title": "Cover Today",
+   "steps": [
+    "Patterns, allowances & sand",
+    "Solidification time",
+    "Sprue, gating & fill time",
+    "Riser design by modulus"
+   ],
+   "voice": "Start with patterns, allowances and moulding sand. Then solidification time. Next, sprue design, gating ratio and filling time. Finish with riser design."
+  },
+  {
+   "kind": "card",
+   "title": "Quick Tip",
+   "lines": ["Chvorinov's rule:", "t = B × (V/A)²", "Riser must freeze last"],
+   "voice": "Quick tip. By Chvorinov's rule, solidification time grows with the square of volume by surface area. So the riser needs a larger modulus, and freezes last."
+  },
+  {
+   "kind": "dates",
+   "title": "Today's Plan",
+   "lines": [
+    ["Practice PDF", "Telegram, now"],
+    ["Test (₹1 course)", "7 to 9 PM"],
+    ["Take test", "Telegram link / website"],
+    ["Toppers", "Next reel"]
+   ],
+   "voice": "Grab the free practice PDF on Telegram now. Tonight, from seven to nine P M, take the test through our Telegram channel link or our website, on mobile or laptop."
+  },
+  {
+   "kind": "toppers",
+   "title": "Day 54 Toppers",
+   "entries": [
+    {"rank": 1, "name": "Dikshant", "marks": "19/30"},
+    {"rank": 2, "name": "Sweta Rani Sahoo", "marks": "17.33/30"},
+    {"rank": 3, "name": "Rajeev Kumar", "marks": "4.34/30"}
+   ],
+   "voice": "Now the day fifty four toppers! Dikshant takes rank one, Sweta Rani Sahoo is rank two, and Rajeev Kumar is rank three. Great work!"
+  }
+ ]
+}
