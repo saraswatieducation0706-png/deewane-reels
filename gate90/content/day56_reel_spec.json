@@ -1,0 +1,47 @@
+{
+ "out": "Day56_reel.mp4",
+ "footer": "Day 56/90  •  46 days to GATE 2027",
+ "welcome": false,
+ "scenes": [
+  {
+   "kind": "hook",
+   "title": ["DAY 56/90", "FORMING"],
+   "sub": "Shape metal, not marks",
+   "voice": "Metal bends, but your marks should not. This is day fifty six of the GATE Mechanical ninety days challenge, with forty six days to go."
+  },
+  {
+   "kind": "card",
+   "title": "Today's Topic",
+   "lines": ["Manufacturing", "Metal Forming"],
+   "voice": "We stay with Manufacturing. Today's topic is metal forming, where metal is shaped by plastic deformation."
+  },
+  {
+   "kind": "steps",
+   "title": "Cover Today",
+   "steps": [
+    "Tresca & von Mises yield",
+    "Rolling: draft & roll force",
+    "Forging, extrusion, drawing",
+    "Blanking, bending, deep draw"
+   ],
+   "voice": "First, the Tresca and von Mises yield criteria. Then rolling, with draft and roll force. Next, forging, extrusion and wire drawing loads. Last, sheet metal work."
+  },
+  {
+   "kind": "card",
+   "title": "Quick Tip",
+   "lines": ["Max draft in rolling:", "Draft max = mu² × R", "More friction, bigger bite"],
+   "voice": "Quick tip. In flat rolling, the maximum possible draft equals mu squared times the roll radius. So more friction lets the rolls take a bigger bite."
+  },
+  {
+   "kind": "dates",
+   "title": "Today's Plan",
+   "lines": [
+    ["Practice PDF", "Telegram, now"],
+    ["Test (₹1 course)", "7 to 9 PM"],
+    ["Take test", "Telegram link / website"],
+    ["Toppers", "Next reel"]
+   ],
+   "voice": "Get the free practice PDF on Telegram now. From seven to nine P M tonight, take the test using our Telegram channel link or our website, on mobile or laptop."
+  }
+ ]
+}
