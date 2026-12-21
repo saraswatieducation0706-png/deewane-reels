@@ -42,6 +42,16 @@
     ["Toppers", "Next reel"]
    ],
    "voice": "Get the free practice PDF on Telegram now. From seven to nine P M tonight, take the test using our Telegram channel link or our website, on mobile or laptop."
+  },
+  {
+   "kind": "toppers",
+   "title": "Day 55 Toppers",
+   "entries": [
+    {"rank": 1, "name": "Dikshant", "marks": "24.33/30"},
+    {"rank": 2, "name": "Swati", "marks": "17.33/30"},
+    {"rank": 3, "name": "Marndi", "marks": "14.68/30"}
+   ],
+   "voice": "Big congratulations to the casting toppers! Dikshant takes rank one, Swati is rank two, and Marndi is rank three. Well done!"
   }
  ]
 }
