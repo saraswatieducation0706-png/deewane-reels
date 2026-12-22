@@ -5,14 +5,20 @@
  "scenes": [
   {
    "kind": "hook",
-   "title": ["DAY 57/90", "SPATIAL APTITUDE"],
+   "title": [
+    "DAY 57/90",
+    "SPATIAL APTITUDE"
+   ],
    "sub": "Can you see it in 3D?",
    "voice": "Can you fold a cube in your head? Day fifty seven of the GATE Mechanical ninety days challenge trains exactly that. Forty five days to go!"
   },
   {
    "kind": "card",
    "title": "Today's Topic",
-   "lines": ["General Aptitude", "Spatial Aptitude"],
+   "lines": [
+    "General Aptitude",
+    "Spatial Aptitude"
+   ],
    "voice": "Today we switch to General Aptitude. The topic is spatial aptitude: easy marks if you practise the patterns."
   },
   {
@@ -29,19 +35,62 @@
   {
    "kind": "card",
    "title": "Quick Tip",
-   "lines": ["Clock in a mirror:", "Shown = 11:60 − actual", "8:15 looks like 3:45"],
+   "lines": [
+    "Clock in a mirror:",
+    "Shown = 11:60 − actual",
+    "8:15 looks like 3:45"
+   ],
    "voice": "Quick tip. A clock in a mirror shows eleven sixty minus the actual time. So eight fifteen looks like three forty five."
   },
   {
    "kind": "dates",
    "title": "Today's Plan",
    "lines": [
-    ["Practice PDF", "Telegram, now"],
-    ["Test (₹1 course)", "7 to 9 PM"],
-    ["Take test", "Telegram link / website"],
-    ["Toppers", "Next reel"]
+    [
+     "Practice PDF",
+     "Telegram, now"
+    ],
+    [
+     "Test (₹1 course)",
+     "7 to 9 PM"
+    ],
+    [
+     "Take test",
+     "Telegram link / website"
+    ],
+    [
+     "Toppers",
+     "Next reel"
+    ]
    ],
    "voice": "Grab the free practice PDF on Telegram now. Tonight, seven to nine P M, take the test through our Telegram channel link or our website, on mobile or laptop."
+  },
+  {
+   "kind": "toppers",
+   "title": "Day 56 Toppers",
+   "entries": [
+    {
+     "rank": 1,
+     "name": "Dikshant",
+     "marks": "20/30"
+    },
+    {
+     "rank": 2,
+     "name": "Sai Avinash",
+     "marks": "6.67/30"
+    },
+    {
+     "rank": 3,
+     "name": "Pranshu Kumar Yadav",
+     "marks": "2/30"
+    },
+    {
+     "rank": 3,
+     "name": "Marndi",
+     "marks": "2/30"
+    }
+   ],
+   "voice": "Congratulations to the forming toppers! Dikshant tops again at rank one, Sai Avinash is rank two, and Pranshu Kumar Yadav and Marndi share rank three. Keep it up!"
   }
  ]
 }

@@ -1,0 +1,47 @@
+{
+ "out": "Day58_reel.mp4",
+ "footer": "Day 58/90  •  44 days to GATE 2027",
+ "welcome": false,
+ "scenes": [
+  {
+   "kind": "hook",
+   "title": ["DAY 58/90", "JOINING & PM"],
+   "sub": "Weld the concepts together",
+   "voice": "Two metals, one strong joint. Welcome to day fifty eight of the GATE Mechanical ninety days challenge. Only forty four days left!"
+  },
+  {
+   "kind": "card",
+   "title": "Today's Topic",
+   "lines": ["Manufacturing", "Joining, Powder Metallurgy", "& Polymers"],
+   "voice": "Manufacturing continues. Today we cover joining processes, powder metallurgy, and polymer and composite processing."
+  },
+  {
+   "kind": "steps",
+   "title": "Cover Today",
+   "steps": [
+    "Arc welding & duty cycle",
+    "Gas, resistance, solid-state",
+    "Brazing, soldering, defects",
+    "Powder metallurgy, polymers"
+   ],
+   "voice": "Start with arc welding, heat input and duty cycle. Then gas, resistance and solid state welding. Next, brazing and weld defects. Finish with powder metallurgy and polymers."
+  },
+  {
+   "kind": "card",
+   "title": "Quick Tip",
+   "lines": ["Duty cycle: I² × D = constant", "250 A at 60%", "so 200 A at 93.75%"],
+   "voice": "Quick tip. For a welding source, current squared times duty cycle stays constant. So a set rated two fifty amperes at sixty percent runs at two hundred amperes for about ninety four percent."
+  },
+  {
+   "kind": "dates",
+   "title": "Today's Plan",
+   "lines": [
+    ["Practice PDF", "Telegram, now"],
+    ["Test (₹1 course)", "7 to 9 PM"],
+    ["Take test", "Telegram link / website"],
+    ["Toppers", "Next reel"]
+   ],
+   "voice": "The free practice PDF is on our Telegram now. The test runs seven to nine P M tonight. Open it from our Telegram channel link or our website, on mobile or laptop."
+  }
+ ]
+}
