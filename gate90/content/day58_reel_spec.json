@@ -42,6 +42,16 @@
     ["Toppers", "Next reel"]
    ],
    "voice": "The free practice PDF is on our Telegram now. The test runs seven to nine P M tonight. Open it from our Telegram channel link or our website, on mobile or laptop."
+  },
+  {
+   "kind": "toppers",
+   "title": "Day 57 Toppers",
+   "entries": [
+    {"rank": 1, "name": "Dikshant Dixit", "marks": "19.33/30"},
+    {"rank": 2, "name": "Lokesh Gautam", "marks": "9/30"},
+    {"rank": 3, "name": "Marndi", "marks": "8.67/30"}
+   ],
+   "voice": "Well done, toppers! Dikshant Dixit is rank one, Lokesh Gautam rank two, and Marndi rank three."
   }
  ]
 }

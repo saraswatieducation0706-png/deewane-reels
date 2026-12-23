@@ -1,0 +1,47 @@
+{
+ "out": "Day59_reel.mp4",
+ "footer": "Day 59/90  •  43 days to GATE 2027",
+ "welcome": false,
+ "scenes": [
+  {
+   "kind": "hook",
+   "title": ["DAY 59/90", "METAL CUTTING"],
+   "sub": "Where does the chip come from?",
+   "voice": "Every chip tells a story about the tool. This is day fifty nine of the GATE Mechanical ninety days challenge. Forty three days to go!"
+  },
+  {
+   "kind": "card",
+   "title": "Today's Topic",
+   "lines": ["Manufacturing", "Machining Mechanics", "& Tool Life"],
+   "voice": "Manufacturing goes on. Today is the mechanics of machining: cutting forces, tool wear and tool life."
+  },
+  {
+   "kind": "steps",
+   "title": "Cover Today",
+   "steps": [
+    "Orthogonal vs oblique cutting",
+    "Tool signature, chip types",
+    "Merchant's circle & forces",
+    "Tool wear, Taylor's equation"
+   ],
+   "voice": "First, orthogonal and oblique cutting. Then tool signature and chip types. Next, Merchant's circle and the cutting forces. Last, tool wear and Taylor's tool life equation."
+  },
+  {
+   "kind": "card",
+   "title": "Quick Tip",
+   "lines": ["Merchant: 2S + F − R = 90°", "Rake 10°, friction 40°", "so shear angle S = 30°"],
+   "voice": "Quick tip. Merchant's relation: two times shear angle, plus friction angle, minus rake angle, equals ninety degrees. With rake ten and friction forty degrees, the shear angle is thirty degrees."
+  },
+  {
+   "kind": "dates",
+   "title": "Today's Plan",
+   "lines": [
+    ["Practice PDF", "Telegram, now"],
+    ["Test (₹1 course)", "7 to 9 PM"],
+    ["Take test", "Telegram link / website"],
+    ["Toppers", "Next reel"]
+   ],
+   "voice": "Download the free practice PDF from Telegram now. Then take tonight's test, seven to nine P M, from our Telegram channel link or our website, on mobile or laptop."
+  }
+ ]
+}
