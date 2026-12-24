@@ -1,0 +1,70 @@
+{
+ "out": "Day60_reel.mp4",
+ "footer": "Day 60/90  •  42 days to GATE 2027",
+ "welcome": false,
+ "scenes": [
+  {
+   "kind": "hook",
+   "title": [
+    "DAY 60/90",
+    "WEEK 10 TEST"
+   ],
+   "sub": "Two thirds done. Lock in the week!",
+   "voice": "Sixty days down, thirty to go! This is day sixty of the GATE Mechanical ninety days challenge, with forty two days left for GATE."
+  },
+  {
+   "kind": "card",
+   "title": "Today's Topic",
+   "lines": [
+    "Weekly Revision",
+    "Week 10: Manufacturing",
+    "+ Spatial Aptitude"
+   ],
+   "voice": "No new chapter today. It is week ten revision: casting, forming, joining, powder metallurgy, machining, and spatial aptitude."
+  },
+  {
+   "kind": "steps",
+   "title": "Cover Today",
+   "steps": [
+    "Casting & Chvorinov's rule",
+    "Forming work, spring-back",
+    "Welding, PM, polymers",
+    "Merchant & Taylor tool life"
+   ],
+   "voice": "Revise casting and solidification time. Then forming work and spring-back. Next, welding, powder metallurgy and polymers. Last, Merchant's circle and tool life."
+  },
+  {
+   "kind": "card",
+   "title": "Quick Tip",
+   "lines": [
+    "Chvorinov: t = B (V/A)²",
+    "Double every dimension:",
+    "V/A doubles, time × 4"
+   ],
+   "voice": "Quick tip. Chvorinov's rule: solidification time varies as volume by area, squared. Double every size of a casting, and it takes four times as long to freeze."
+  },
+  {
+   "kind": "dates",
+   "title": "Today's Plan",
+   "lines": [
+    [
+     "Practice PDF",
+     "Telegram, now"
+    ],
+    [
+     "Weekly test (₹1)",
+     "7 to 9 PM"
+    ],
+    [
+     "Take test",
+     "Telegram link / website"
+    ],
+    [
+     "Toppers",
+     "Next reel"
+    ]
+   ],
+   "voice": "Grab the free practice PDF on Telegram now. The weekly test runs seven to nine P M. Take it from our Telegram channel link or our website, on mobile or laptop."
+  }
+ ]
+}
