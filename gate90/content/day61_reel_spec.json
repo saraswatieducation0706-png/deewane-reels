@@ -1,0 +1,70 @@
+{
+ "out": "Day61_reel.mp4",
+ "footer": "Day 61/90  •  40 days to GATE 2027",
+ "welcome": false,
+ "scenes": [
+  {
+   "kind": "hook",
+   "title": [
+    "DAY 61/90",
+    "MACHINE TOOLS"
+   ],
+   "sub": "Cut it, erode it or print it?",
+   "voice": "Cut it, erode it, or print it? Three ways to make one part. It is day sixty one of the GATE Mechanical ninety days challenge, with forty days left!"
+  },
+  {
+   "kind": "card",
+   "title": "Today's Topic",
+   "lines": [
+    "Manufacturing",
+    "Machine Tools, NTM",
+    "& Additive Manufacturing"
+   ],
+   "voice": "A new week, and a big scoring area. Today is machine tools, non traditional machining, and additive manufacturing."
+  },
+  {
+   "kind": "steps",
+   "title": "Cover Today",
+   "steps": [
+    "Lathe, drill, mill: time",
+    "Jigs, fixtures, 3-2-1 rule",
+    "EDM, ECM, USM, AJM, LBM",
+    "Additive: process, build time"
+   ],
+   "voice": "Begin with machining time on the lathe, drill and milling machine. Then jigs, fixtures and location. Next, the non traditional processes. End with additive manufacturing and build time."
+  },
+  {
+   "kind": "card",
+   "title": "Quick Tip",
+   "lines": [
+    "EDM relaxation circuit",
+    "Max power: Vd ≈ 0.72 Vs",
+    "100 V supply: about 72 V"
+   ],
+   "voice": "Quick tip. In an E D M relaxation circuit, power is maximum when the discharge voltage is about seventy two percent of the supply. So for one hundred volts, take seventy two."
+  },
+  {
+   "kind": "dates",
+   "title": "Today's Plan",
+   "lines": [
+    [
+     "Practice PDF",
+     "Telegram, now"
+    ],
+    [
+     "Test (₹1 course)",
+     "7 to 9 PM"
+    ],
+    [
+     "Take test",
+     "Telegram link / website"
+    ],
+    [
+     "Toppers",
+     "Next reel"
+    ]
+   ],
+   "voice": "Solve the free practice PDF from our Telegram first. Then take the test, seven to nine P M tonight, through our Telegram channel link or our website, on mobile or laptop."
+  }
+ ]
+}
