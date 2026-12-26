@@ -1,0 +1,37 @@
+{
+ "out": "Day62_reel.mp4",
+ "footer": "Day 62/90  •  39 days to GATE 2027",
+ "welcome": false,
+ "scenes": [
+  {
+   "kind": "hook",
+   "title": ["DAY 62/90", "METROLOGY & CIM"],
+   "sub": "Will the shaft fit the hole?",
+   "voice": "Will this shaft slide in, or get stuck? A few microns decide. Welcome to day sixty two of the GATE Mechanical ninety days challenge. Thirty nine days left!"
+  },
+  {
+   "kind": "card",
+   "title": "Today's Topic",
+   "lines": ["Manufacturing", "Metrology", "& CIM"],
+   "voice": "Today we measure what we make. The topic is metrology, along with computer integrated manufacturing."
+  },
+  {
+   "kind": "steps",
+   "title": "Cover Today",
+   "steps": ["Limits, fits & tolerances", "Limit gauges, sine bar", "Optical flats, roughness", "CNC programs, BLU, CAPP"],
+   "voice": "Start with limits, fits and tolerances. Move to limit gauges and the sine bar. Then optical flats and surface roughness. Finish with C N C part programs and basic length unit."
+  },
+  {
+   "kind": "card",
+   "title": "Quick Tip",
+   "lines": ["Sine bar: H = L sin A", "L = 200 mm, A = 30°", "Slip gauges: H = 100 mm"],
+   "voice": "Quick tip. On a sine bar, slip gauge height equals bar length times sine of the angle. A two hundred millimetre bar at thirty degrees needs one hundred millimetres."
+  },
+  {
+   "kind": "dates",
+   "title": "Today's Plan",
+   "lines": [["Practice PDF", "Telegram, now"], ["Test (₹1 course)", "7 to 9 PM"], ["Take test", "Telegram link / website"], ["Toppers", "Next reel"]],
+   "voice": "Your free practice PDF is already on Telegram. Tonight's test is open seven to nine P M. Use the link in our Telegram channel, or our website, on mobile or laptop."
+  }
+ ]
+}
