@@ -1,0 +1,37 @@
+{
+ "out": "Day63_reel.mp4",
+ "footer": "Day 63/90  •  38 days to GATE 2027",
+ "welcome": false,
+ "scenes": [
+  {
+   "kind": "hook",
+   "title": ["DAY 63/90", "PROBABILITY"],
+   "sub": "What are the chances?",
+   "voice": "Toss a coin five times and get five heads. What about the sixth? Still fifty fifty! This is day sixty three of the GATE Mechanical ninety days challenge."
+  },
+  {
+   "kind": "card",
+   "title": "Today's Topic",
+   "lines": ["Engineering Maths", "Probability", "& Statistics"],
+   "voice": "Manufacturing is done, so we switch to engineering mathematics. Today's topic is probability and statistics, with thirty eight days left."
+  },
+  {
+   "kind": "steps",
+   "title": "Cover Today",
+   "steps": ["Conditional prob. & Bayes", "Random variables: E(X), Var", "Binomial, Poisson, normal", "Regression & correlation"],
+   "voice": "Open with conditional probability and Bayes theorem. Then expectation and variance of random variables. After that, the standard distributions. Close with correlation and regression."
+  },
+  {
+   "kind": "card",
+   "title": "Quick Tip",
+   "lines": ["Binomial: variance ÷ mean = q", "Mean 4, variance 2.4", "q = 0.6, p = 0.4, n = 10"],
+   "voice": "Quick tip. In a binomial distribution, variance divided by mean gives q. If the mean is four and variance is two point four, q is zero point six, and n is ten."
+  },
+  {
+   "kind": "dates",
+   "title": "Today's Plan",
+   "lines": [["Practice PDF", "Telegram, now"], ["Test (₹1 course)", "7 to 9 PM"], ["Take test", "Telegram link / website"], ["Toppers", "Next reel"]],
+   "voice": "Warm up with the free practice PDF on Telegram. The test is tonight, seven to nine P M. Open it from our Telegram channel link or our website, on mobile or laptop."
+  }
+ ]
+}
