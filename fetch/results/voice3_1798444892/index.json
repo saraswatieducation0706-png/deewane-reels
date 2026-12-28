@@ -1,0 +1,110 @@
+[
+ {
+  "n": 1,
+  "url": "file: https://assets.vidiq.com/voiceovers/56f4b67e-1e62-4b6e-a5ba-d4e2de015117/7cfd08f6-be6f-4b85-bc11-52e2e729c91f.mp3",
+  "ok": true,
+  "status": 200,
+  "type": "file",
+  "chars": 243670,
+  "file": "001.mp3"
+ },
+ {
+  "n": 2,
+  "url": "file: https://assets.vidiq.com/voiceovers/56f4b67e-1e62-4b6e-a5ba-d4e2de015117/81aa32cd-ed7c-4283-abfa-5a99170c128f.mp3",
+  "ok": true,
+  "status": 200,
+  "type": "file",
+  "chars": 256626,
+  "file": "002.mp3"
+ },
+ {
+  "n": 3,
+  "url": "file: https://assets.vidiq.com/voiceovers/56f4b67e-1e62-4b6e-a5ba-d4e2de015117/21b1d9dd-98d3-4994-b331-82e584354c68.mp3",
+  "ok": true,
+  "status": 200,
+  "type": "file",
+  "chars": 169691,
+  "file": "003.mp3"
+ },
+ {
+  "n": 4,
+  "url": "file: https://assets.vidiq.com/voiceovers/56f4b67e-1e62-4b6e-a5ba-d4e2de015117/f762cc84-ddd8-4bd8-8e6a-342d45f1921a.mp3",
+  "ok": true,
+  "status": 200,
+  "type": "file",
+  "chars": 242416,
+  "file": "004.mp3"
+ },
+ {
+  "n": 5,
+  "url": "file: https://assets.vidiq.com/voiceovers/56f4b67e-1e62-4b6e-a5ba-d4e2de015117/e4de91f1-fa30-479b-b379-bc1907422066.mp3",
+  "ok": true,
+  "status": 200,
+  "type": "file",
+  "chars": 160496,
+  "file": "005.mp3"
+ },
+ {
+  "n": 6,
+  "url": "file: https://assets.vidiq.com/voiceovers/56f4b67e-1e62-4b6e-a5ba-d4e2de015117/31811c91-1e8a-49e3-9e08-80aee2b34368.mp3",
+  "ok": true,
+  "status": 200,
+  "type": "file",
+  "chars": 220682,
+  "file": "006.mp3"
+ },
+ {
+  "n": 7,
+  "url": "file: https://assets.vidiq.com/voiceovers/56f4b67e-1e62-4b6e-a5ba-d4e2de015117/9068ffde-730f-426c-9ad4-fd4c2d116097.mp3",
+  "ok": true,
+  "status": 200,
+  "type": "file",
+  "chars": 147957,
+  "file": "007.mp3"
+ },
+ {
+  "n": 8,
+  "url": "file: https://assets.vidiq.com/voiceovers/56f4b67e-1e62-4b6e-a5ba-d4e2de015117/942004df-ec7c-43ed-acfa-b9feed449e52.mp3",
+  "ok": true,
+  "status": 200,
+  "type": "file",
+  "chars": 164257,
+  "file": "008.mp3"
+ },
+ {
+  "n": 9,
+  "url": "file: https://assets.vidiq.com/voiceovers/56f4b67e-1e62-4b6e-a5ba-d4e2de015117/4cf48c93-d149-42f6-814e-901080bb8ce1.mp3",
+  "ok": true,
+  "status": 200,
+  "type": "file",
+  "chars": 187663,
+  "file": "009.mp3"
+ },
+ {
+  "n": 10,
+  "url": "file: https://assets.vidiq.com/voiceovers/56f4b67e-1e62-4b6e-a5ba-d4e2de015117/b05a1029-1239-4371-8e30-3b4ccbe1118e.mp3",
+  "ok": true,
+  "status": 200,
+  "type": "file",
+  "chars": 115774,
+  "file": "010.mp3"
+ },
+ {
+  "n": 11,
+  "url": "file: https://assets.vidiq.com/voiceovers/56f4b67e-1e62-4b6e-a5ba-d4e2de015117/cf177d50-cf53-4567-a6e0-fda1312b0d51.mp3",
+  "ok": true,
+  "status": 200,
+  "type": "file",
+  "chars": 146703,
+  "file": "011.mp3"
+ },
+ {
+  "n": 12,
+  "url": "file: https://assets.vidiq.com/voiceovers/56f4b67e-1e62-4b6e-a5ba-d4e2de015117/81139e65-1ffb-48f6-b479-c90f4b37b195.mp3",
+  "ok": true,
+  "status": 200,
+  "type": "file",
+  "chars": 84009,
+  "file": "012.mp3"
+ }
+]
