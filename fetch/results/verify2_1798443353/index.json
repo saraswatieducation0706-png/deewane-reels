@@ -1,0 +1,119 @@
+[
+ {
+  "n": 1,
+  "url": "https://www.nabard.org/auth/writereaddata/CareerNotices/2144954755Final%20Advertisement%20Grade%20A%20-%202026.pdf",
+  "ok": false,
+  "error": "ConnectTimeout: HTTPSConnectionPool(host='www.nabard.org', port=443): Max retries exceeded with url: /auth/writereaddata/CareerNotices/2144954755Final%20Advertisement%20Grade%20A%20-%202026.pdf (Caused by ConnectTime"
+ },
+ {
+  "n": 2,
+  "url": "https://asrb.gov.in/UserDocs/__/__18ea8fec-98d2-432f-bd96-2cb9c8f6f924_Notification%20of%20Centralized%20Examination2026%20for%20the%20posts%20of%20T3%20%20T4%20in%20ICAR.pdf",
+  "ok": false,
+  "error": "SSLError: HTTPSConnectionPool(host='asrb.gov.in', port=443): Max retries exceeded with url: /UserDocs/__/__18ea8fec-98d2-432f-bd96-2cb9c8f6f924_Notification%20of%20Centralized%20Examination2026%20for%20the%20po"
+ },
+ {
+  "n": 3,
+  "url": "https://asrb.gov.in/UserDocs/__/__a8e35380-822a-4a20-bd98-26c948adc721_ASRB%20Addendum%20Notice%2023%2012%202026_.pdf",
+  "ok": false,
+  "error": "SSLError: HTTPSConnectionPool(host='asrb.gov.in', port=443): Max retries exceeded with url: /UserDocs/__/__a8e35380-822a-4a20-bd98-26c948adc721_ASRB%20Addendum%20Notice%2023%2012%202026_.pdf (Caused by SSLError"
+ },
+ {
+  "n": 4,
+  "url": "https://asrb.gov.in/UserDocs/__/__3039bf87-5ed1-4316-b9a9-89820b1b0582_doc01689820261217193516_.pdf",
+  "ok": false,
+  "error": "SSLError: HTTPSConnectionPool(host='asrb.gov.in', port=443): Max retries exceeded with url: /UserDocs/__/__3039bf87-5ed1-4316-b9a9-89820b1b0582_doc01689820261217193516_.pdf (Caused by SSLError(SSLCertVerificati"
+ },
+ {
+  "n": 5,
+  "url": "https://www.joinindiannavy.gov.in/files/SSC_Jan_28_Notification.pdf",
+  "ok": false,
+  "error": "ConnectTimeout: HTTPSConnectionPool(host='www.joinindiannavy.gov.in', port=443): Max retries exceeded with url: /files/SSC_Jan_28_Notification.pdf (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.joinindiann"
+ },
+ {
+  "n": 6,
+  "url": "https://www.orientalinsurance.org.in/careers",
+  "ok": true,
+  "status": 200,
+  "type": "html",
+  "chars": 52,
+  "file": "006.md"
+ },
+ {
+  "n": 7,
+  "url": "https://img2.freejobalert.com/news/2026/12/52369-6b2b4408a07d373308722.pdf",
+  "ok": true,
+  "status": 200,
+  "type": "pdf",
+  "chars": 1716,
+  "file": "007.md"
+ },
+ {
+  "n": 8,
+  "url": "https://rojgarresult.com/oicl-ao-administrative-officer-2027/",
+  "ok": false,
+  "status": 403,
+  "type": "html",
+  "chars": 110,
+  "file": "008.md"
+ },
+ {
+  "n": 9,
+  "url": "https://rojgarresult.com/indian-navy-ssc-officers-various-2027/",
+  "ok": false,
+  "status": 403,
+  "type": "html",
+  "chars": 112,
+  "file": "009.md"
+ },
+ {
+  "n": 10,
+  "url": "https://majhinaukri.in/nabard-assistant-manager-bharti/",
+  "ok": true,
+  "status": 200,
+  "type": "html",
+  "chars": 38372,
+  "file": "010.md"
+ },
+ {
+  "n": 11,
+  "url": "https://www.sarkariexam.com/indian-navy-ssc-officer-january-2028/",
+  "ok": true,
+  "status": 200,
+  "type": "html",
+  "chars": 17212,
+  "file": "011.md"
+ },
+ {
+  "n": 12,
+  "url": "https://majhinaukri.in/?s=mahatransco",
+  "ok": true,
+  "status": 200,
+  "type": "html",
+  "chars": 11406,
+  "file": "012.md"
+ },
+ {
+  "n": 13,
+  "url": "https://www.sarkariexam.com/?s=msetcl",
+  "ok": true,
+  "status": 200,
+  "type": "html",
+  "chars": 1767,
+  "file": "013.md"
+ },
+ {
+  "n": 14,
+  "url": "https://rojgarresult.com/?s=msetcl",
+  "ok": false,
+  "status": 403,
+  "type": "html",
+  "chars": 83,
+  "file": "014.md"
+ },
+ {
+  "n": 15,
+  "url": "https://www.mahatransco.in/",
+  "ok": false,
+  "error": "ConnectTimeout: HTTPSConnectionPool(host='www.mahatransco.in', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.mahatransco.in', port=443) at 0x7ff937933ed0>, 'Con"
+ }
+]
