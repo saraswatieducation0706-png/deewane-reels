@@ -1,0 +1,113 @@
+[
+ {
+  "n": 1,
+  "url": "https://www.freejobalert.com/articles/msetcl-recruitment-2026-assistant-engineer-3092753",
+  "ok": true,
+  "status": 200,
+  "type": "html",
+  "chars": 63499,
+  "file": "001.md"
+ },
+ {
+  "n": 2,
+  "url": "https://www.freejobalert.com/articles/haryana-pwd-assistant-engineer-recruitment-2027-3092833",
+  "ok": true,
+  "status": 200,
+  "type": "html",
+  "chars": 49098,
+  "file": "002.md"
+ },
+ {
+  "n": 3,
+  "url": "https://www.freejobalert.com/articles/sebi-grade-a-recruitment-2027-3093588",
+  "ok": true,
+  "status": 200,
+  "type": "html",
+  "chars": 63506,
+  "file": "003.md"
+ },
+ {
+  "n": 4,
+  "url": "https://www.freejobalert.com/articles/nabard-grade-a-assistant-manager-recruitment-2026-3092379",
+  "ok": true,
+  "status": 200,
+  "type": "html",
+  "chars": 67585,
+  "file": "004.md"
+ },
+ {
+  "n": 5,
+  "url": "https://www.freejobalert.com/articles/oicl-ao-recruitment-2026-3093319",
+  "ok": true,
+  "status": 200,
+  "type": "html",
+  "chars": 44077,
+  "file": "005.md"
+ },
+ {
+  "n": 6,
+  "url": "https://www.freejobalert.com/articles/asrb-recruitment-2026-apply-online-for-1393-posts-3080372",
+  "ok": true,
+  "status": 200,
+  "type": "html",
+  "chars": 61400,
+  "file": "006.md"
+ },
+ {
+  "n": 7,
+  "url": "https://www.freejobalert.com/articles/indian-navy-ssc-officer-recruitment-2027-3094078",
+  "ok": true,
+  "status": 200,
+  "type": "html",
+  "chars": 64864,
+  "file": "007.md"
+ },
+ {
+  "n": 8,
+  "url": "https://www.mahatransco.in/career",
+  "ok": false,
+  "error": "ConnectTimeout: HTTPSConnectionPool(host='www.mahatransco.in', port=443): Max retries exceeded with url: /career (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.mahatransco.in', port=443) at 0x7efdf6fa3ed0>"
+ },
+ {
+  "n": 9,
+  "url": "https://hpsc.gov.in/en-us/Advertisements",
+  "ok": false,
+  "error": "ConnectTimeout: HTTPSConnectionPool(host='hpsc.gov.in', port=443): Max retries exceeded with url: /en-us/Advertisements (Caused by ConnectTimeoutError(<HTTPSConnection(host='hpsc.gov.in', port=443) at 0x7efdf6fa2fd0>"
+ },
+ {
+  "n": 10,
+  "url": "https://www.sebi.gov.in/sebiweb/other/careerdetail.jsp",
+  "ok": true,
+  "status": 200,
+  "type": "html",
+  "chars": 1036,
+  "file": "010.md"
+ },
+ {
+  "n": 11,
+  "url": "https://www.nabard.org/careers-notices.aspx",
+  "ok": false,
+  "error": "ConnectTimeout: HTTPSConnectionPool(host='www.nabard.org', port=443): Max retries exceeded with url: /careers-notices.aspx (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.nabard.org', port=443) at 0x7efdf6f"
+ },
+ {
+  "n": 12,
+  "url": "https://orientalinsurance.org.in/careers",
+  "ok": true,
+  "status": 200,
+  "type": "html",
+  "chars": 48,
+  "file": "012.md"
+ },
+ {
+  "n": 13,
+  "url": "https://www.asrb.org.in/",
+  "ok": false,
+  "error": "ConnectTimeout: HTTPSConnectionPool(host='www.asrb.org.in', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.asrb.org.in', port=443) at 0x7efdf6d182d0>, 'Connectio"
+ },
+ {
+  "n": 14,
+  "url": "https://www.joinindiannavy.gov.in/en/event/list.html",
+  "ok": false,
+  "error": "ConnectTimeout: HTTPSConnectionPool(host='www.joinindiannavy.gov.in', port=443): Max retries exceeded with url: /en/event/list.html (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.joinindiannavy.gov.in', po"
+ }
+]
