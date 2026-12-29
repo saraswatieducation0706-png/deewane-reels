@@ -1,0 +1,95 @@
+[
+ {
+  "n": 1,
+  "url": "https://www.freejobalert.com/articles/ippb-recruitment-2026-apply-online-for-285-assistant-manager-junior-associate-posts-3092278",
+  "ok": true,
+  "status": 200,
+  "type": "html",
+  "chars": 61028,
+  "file": "001.md"
+ },
+ {
+  "n": 2,
+  "url": "https://www.govtjobguru.in/?s=UIIC",
+  "ok": true,
+  "status": 200,
+  "type": "html",
+  "chars": 21845,
+  "file": "002.md"
+ },
+ {
+  "n": 3,
+  "url": "https://www.govtjobguru.in/?s=NLC",
+  "ok": true,
+  "status": 200,
+  "type": "html",
+  "chars": 26621,
+  "file": "003.md"
+ },
+ {
+  "n": 4,
+  "url": "https://www.govtjobguru.in/?s=IPPB",
+  "ok": true,
+  "status": 200,
+  "type": "html",
+  "chars": 21701,
+  "file": "004.md"
+ },
+ {
+  "n": 5,
+  "url": "https://www.sarkariexam.com/?s=UIIC",
+  "ok": true,
+  "status": 200,
+  "type": "html",
+  "chars": 4157,
+  "file": "005.md"
+ },
+ {
+  "n": 6,
+  "url": "https://www.sarkariexam.com/?s=NLC",
+  "ok": true,
+  "status": 200,
+  "type": "html",
+  "chars": 4001,
+  "file": "006.md"
+ },
+ {
+  "n": 7,
+  "url": "https://majhinaukri.in/?s=UIIC",
+  "ok": true,
+  "status": 200,
+  "type": "html",
+  "chars": 12620,
+  "file": "007.md"
+ },
+ {
+  "n": 8,
+  "url": "https://majhinaukri.in/?s=NLC",
+  "ok": true,
+  "status": 200,
+  "type": "html",
+  "chars": 13467,
+  "file": "008.md"
+ },
+ {
+  "n": 9,
+  "url": "https://www.nlcindia.in/",
+  "ok": false,
+  "error": "ConnectTimeout: HTTPSConnectionPool(host='www.nlcindia.in', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.nlcindia.in', port=443) at 0x7f7cc6133ed0>, 'Connectio"
+ },
+ {
+  "n": 10,
+  "url": "https://www.ippbonline.com/web/ippb/current-openings",
+  "ok": false,
+  "error": "ConnectionError: HTTPSConnectionPool(host='www.ippbonline.com', port=443): Max retries exceeded with url: /web/ippb/current-openings (Caused by NameResolutionError(\"HTTPSConnection(host='www.ippbonline.com', port=443)"
+ },
+ {
+  "n": 11,
+  "url": "https://uiic.co.in/",
+  "ok": false,
+  "status": 403,
+  "type": "html",
+  "chars": 27,
+  "file": "011.md"
+ }
+]
