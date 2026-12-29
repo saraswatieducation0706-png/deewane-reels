@@ -1,0 +1,142 @@
+[
+ {
+  "id": "s1",
+  "date": "2027-01-04",
+  "template": "B",
+  "scene": "hills_sunset",
+  "seed": 103,
+  "music_key": "E",
+  "cover": ["Wait only", "on God"],
+  "title": "First Monday back and your mind is already racing? Psalm 62:5",
+  "description": "For the first Monday back after the holidays, when your thoughts run ahead of you: My soul, wait thou only upon God. Psalm 62:5 (KJV).\n\nA new prayer every morning, with longer prayers and Bible stories every week.\n\n🌙 Can't sleep? Our full guided sleep prayers are on the channel: open Christ's Blessings and look under Videos.\n\n#psalm62 #backtowork #prayer #peace #bibleverse #christianshorts",
+  "tags": ["psalm 62 5", "my soul wait thou only upon god", "back to work prayer", "first monday of the year", "prayer for a busy mind", "waiting on god"],
+  "segments": [
+   {"role": "hook", "text": "First Monday back, and your mind is already three weeks ahead of you?"},
+   {"role": "ref", "text": "Psalm 62, verse 5.", "label": "Psalm 62:5"},
+   {"role": "verse", "text": "My soul, wait thou only upon God; for my expectation is from him.", "label": "Psalm 62:5"},
+   {"role": "reflection", "text": "David wrote this while people around him were trying to pull him down. And notice who he's talking to. Not them. His own soul. He tells it where to look. Wait only upon God. Not on the inbox, the boss, or the to-do list. Expectation means hope. Those things can't carry your hope. God can. So before the day speeds up, tell your soul where to rest."},
+   {"role": "prayer", "text": "Lord, my mind is racing ahead. I put my hope in You today, and nothing else. Amen."},
+   {"role": "close", "text": "Tonight on our channel, a full Psalm 62 sleep prayer for a busy mind."}
+  ]
+ },
+ {
+  "id": "s2",
+  "date": "2027-01-05",
+  "template": "D",
+  "scene": "candle",
+  "seed": 104,
+  "music_key": "G",
+  "cover": ["Seen by", "Him"],
+  "title": "Doing work nobody notices or thanks you for? Read Colossians 3:23",
+  "description": "For anyone whose work goes unnoticed: whatsoever ye do, do it heartily, as to the Lord. Colossians 3:23 (KJV).\n\nA new prayer every morning, with longer prayers and Bible stories every week.\n\n🌙 Can't sleep? Our full guided sleep prayers are on the channel: open Christ's Blessings and look under Videos.\n\n#colossians3 #work #encouragement #prayer #bibleverse #christianshorts",
+  "tags": ["colossians 3 23", "do it heartily as to the lord", "prayer for work", "unappreciated at work", "work as worship", "encouragement for workers"],
+  "segments": [
+   {"role": "hook", "text": "Doing work that nobody notices, and nobody thanks you for?"},
+   {"role": "ref", "text": "Colossians 3, verse 23.", "label": "Colossians 3:23"},
+   {"role": "verse", "text": "And whatsoever ye do, do it heartily, as to the Lord, and not unto men;", "label": "Colossians 3:23"},
+   {"role": "reflection", "text": "Paul wrote this to ordinary people in ordinary houses, many of them servants with no title and no thanks. And he tells them their work is seen. Not by the boss. By the Lord. The dishes, the spreadsheets, the night shift, the care for an aging parent. Heartily means from the soul. Nothing you do for Him is invisible, and nothing is wasted."},
+   {"role": "prayer", "text": "Lord, I offer You the work in front of me today. Help me do it for You. Amen."},
+   {"role": "close", "text": "What work are you doing today? Tell us, and we'll pray over it."}
+  ]
+ },
+ {
+  "id": "s3",
+  "date": "2027-01-06",
+  "template": "C",
+  "scene": "dark_gold",
+  "seed": 105,
+  "music_key": "Bb",
+  "cover": ["Follow", "the light"],
+  "title": "Decorations down, and Christmas feels over? Remember the wise men",
+  "description": "On the day many Christians remember the wise men: When they saw the star, they rejoiced with exceeding great joy. Matthew 2:10 (KJV).\n\nA new prayer every morning, with longer prayers and Bible stories every week.\n\n🌙 Can't sleep? Our full guided sleep prayers are on the channel: open Christ's Blessings and look under Videos.\n\n#epiphany #wisemen #matthew2 #prayer #bibleverse #christianshorts",
+  "tags": ["matthew 2 10", "epiphany", "wise men", "they rejoiced with exceeding great joy", "after christmas", "follow the star"],
+  "segments": [
+   {"role": "hook", "text": "The decorations are down, and Christmas already feels far away?"},
+   {"role": "ref", "text": "Matthew 2, verse 10.", "label": "Matthew 2:10"},
+   {"role": "verse", "text": "When they saw the star, they rejoiced with exceeding great joy.", "label": "Matthew 2:10"},
+   {"role": "reflection", "text": "Today many Christians remember the wise men. They arrived long after the shepherds had gone home. They had travelled for months, lost sight of the way in Jerusalem, and had to ask for directions. Then they saw the star again. Matthew piles up the words: rejoiced, exceeding, great, joy. The decorations come down. The light doesn't. Keep following it."},
+   {"role": "prayer", "text": "Lord Jesus, when the season fades, keep my eyes on Your light. Amen."},
+   {"role": "close", "text": "The full story of the wise men comes to our channel this Saturday."}
+  ]
+ },
+ {
+  "id": "s4",
+  "date": "2027-01-07",
+  "template": "E",
+  "scene": "parchment",
+  "seed": 106,
+  "music_key": "F",
+  "cover": ["Look", "up"],
+  "title": "Dark, cold January morning? Pray this with me before your phone",
+  "description": "A short morning prayer for dark winter mornings: in the morning will I direct my prayer unto thee, and will look up. Psalm 5:3 (KJV).\n\nA new prayer every morning, with longer prayers and Bible stories every week.\n\n🌙 Can't sleep? Our full guided sleep prayers are on the channel: open Christ's Blessings and look under Videos.\n\n#morningprayer #psalm5 #praywithme #prayer #bibleverse #christianshorts",
+  "tags": ["psalm 5 3", "morning prayer", "my voice shalt thou hear in the morning", "pray with me", "january morning prayer", "start your day with god"],
+  "segments": [
+   {"role": "hook", "text": "Dark, cold January morning? Before you check your phone, pray this with me."},
+   {"role": "ref", "text": "Psalm 5, verse 3.", "label": "Psalm 5:3"},
+   {"role": "verse", "text": "My voice shalt thou hear in the morning, O LORD; in the morning will I direct my prayer unto thee, and will look up.", "label": "Psalm 5:3"},
+   {"role": "reflection", "text": "The Hebrew word behind direct means to set in order, the way a priest laid out the morning offering piece by piece. So David does two things. First he lays his day out before God: the meeting, the worry, the person he's dreading. Then he looks up, like someone watching for an answer. Lay it out. Then look up. That's a whole morning prayer."},
+   {"role": "prayer", "text": "Lord, here is my day, piece by piece. I lay it before You, and I look up. Amen."},
+   {"role": "close", "text": "Our full morning prayer comes to the channel tonight. Save it for tomorrow."}
+  ]
+ },
+ {
+  "id": "s5",
+  "date": "2027-01-08",
+  "template": "A",
+  "scene": "sunrise_lake",
+  "seed": 107,
+  "music_key": "C",
+  "cover": ["Your own", "road"],
+  "title": "Everyone's new year posts making you feel behind? Hear Galatians 6:4",
+  "description": "For anyone scrolling through other people's fresh starts and feeling behind: let every man prove his own work. Galatians 6:4 (KJV).\n\nA new prayer every morning, with longer prayers and Bible stories every week.\n\n🌙 Can't sleep? Our full guided sleep prayers are on the channel: open Christ's Blessings and look under Videos.\n\n#comparison #galatians6 #newyear #encouragement #bibleverse #christianshorts",
+  "tags": ["galatians 6 4", "stop comparing yourself", "comparison", "feeling behind in life", "new year pressure", "prove his own work"],
+  "segments": [
+   {"role": "hook", "text": "Everyone's new year posts making you feel like you're already behind?"},
+   {"role": "ref", "text": "Galatians 6, verse 4.", "label": "Galatians 6:4"},
+   {"role": "verse", "text": "But let every man prove his own work, and then shall he have rejoicing in himself alone, and not in another.", "label": "Galatians 6:4"},
+   {"role": "reflection", "text": "Paul tells the Galatians to look at their own work, and find their joy there, not in another. Comparison steals from both sides. Ahead of someone, we get proud. Behind them, we get crushed. Either way, our eyes are on the wrong road. God gave you your own road and your own pace. Look back at this week's small faithful steps. He sees every one."},
+   {"role": "prayer", "text": "Lord, turn my eyes from other people's roads back to the one You gave me. Amen."},
+   {"role": "close", "text": "Share this with a friend who needs a break from comparing."}
+  ]
+ },
+ {
+  "id": "s6",
+  "date": "2027-01-09",
+  "template": "B",
+  "scene": "forest_fork",
+  "seed": 108,
+  "music_key": "D",
+  "cover": ["Pour it", "out"],
+  "title": "Holding it all together, and holding it all in? Read Psalm 62:8",
+  "description": "For anyone who's been bottling everything up: pour out your heart before him: God is a refuge for us. Psalm 62:8 (KJV).\n\nA new prayer every morning, with longer prayers and Bible stories every week.\n\n🌙 Can't sleep? Our full guided sleep prayers are on the channel: open Christ's Blessings and look under Videos.\n\n#psalm62 #prayer #refuge #honestprayer #bibleverse #christianshorts",
+  "tags": ["psalm 62 8", "pour out your heart before him", "god is a refuge", "honest prayer", "holding it all in", "trust in him at all times"],
+  "segments": [
+   {"role": "hook", "text": "Been holding it all together, and holding it all in?"},
+   {"role": "ref", "text": "Psalm 62, verse 8.", "label": "Psalm 62:8"},
+   {"role": "verse", "text": "Trust in him at all times; ye people, pour out your heart before him: God is a refuge for us. Selah.", "label": "Psalm 62:8"},
+   {"role": "reflection", "text": "In this same psalm, David tells his soul to wait quietly on God. Then he turns to everyone else and says, pour out your heart. Quiet before God doesn't mean bottling it up. You pour a jug until it's empty. The worry, the anger, the tears you've held back all week. He is a refuge, a safe place to say all of it. Then, Selah. Pause, and breathe."},
+   {"role": "prayer", "text": "Lord, I've been holding so much in. Here it is. I pour out my heart to You. Amen."},
+   {"role": "close", "text": "Our Psalm 62 sleep prayer is on the channel, for the nights it's hard to let go."}
+  ]
+ },
+ {
+  "id": "s7",
+  "date": "2027-01-10",
+  "template": "C",
+  "scene": "dark_gold",
+  "seed": 109,
+  "music_key": "A",
+  "cover": ["Peace", "always"],
+  "title": "Before a new week starts, receive this blessing of peace",
+  "description": "A Sunday blessing for the week ahead: Now the Lord of peace himself give you peace always by all means. 2 Thessalonians 3:16 (KJV).\n\nA new prayer every morning, with longer prayers and Bible stories every week.\n\n🌙 Can't sleep? Our full guided sleep prayers are on the channel: open Christ's Blessings and look under Videos.\n\n#sundayblessing #peace #2thessalonians #prayer #bibleverse #christianshorts",
+  "tags": ["2 thessalonians 3 16", "the lord of peace himself give you peace", "sunday blessing", "prayer for the week ahead", "blessing of peace", "peace always"],
+  "segments": [
+   {"role": "hook", "text": "Before a new week starts, let this blessing rest on you."},
+   {"role": "ref", "text": "Second Thessalonians 3, verse 16.", "label": "2 Thessalonians 3:16"},
+   {"role": "verse", "text": "Now the Lord of peace himself give you peace always by all means. The Lord be with you all.", "label": "2 Thessalonians 3:16"},
+   {"role": "reflection", "text": "Paul ended a letter to a young church under real pressure with these words. Peace always. By all means, which means in every way, in every situation. The Monday meeting. The waiting room. The kitchen at six o'clock. And notice where it comes from. Not a peace you have to manufacture. The Lord of peace himself gives it. So receive it now, for the week ahead."},
+   {"role": "prayer", "text": "Lord of peace, give me Your peace this week, in every place I go. Amen."},
+   {"role": "close", "text": "Last night on our channel: the full story of the wise men. Watch it with your family today."}
+  ]
+ }
+]
