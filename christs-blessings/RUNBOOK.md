@@ -27,6 +27,10 @@ Two scheduled tasks run this runbook:
    switch by themselves when an engine reports its credits used up; never stop, never ask for a top-up. stderr says
    `VOICE: …` when a switch happens: put it in the final message. `python3 ~/deewane-reels/tooling/scripts/tts_engine.py status`
    shows the state. Scripts stay in English for every engine.
+   **DIG Voice in the cloud (29 Dec 2026):** when download.pytorch.org / huggingface.co are blocked, `digvoice.py` runs the
+   same Kokoro-82M am_michael voice through `kokoro-onnx` (pip) with the model downloaded from GitHub releases
+   (thewh1teagle/kokoro-onnx, ~350 MB, cached in ~/.cache/digvoice/kokoro-onnx). Nothing to do by hand; ~0.7x real time
+   on 2 CPUs (a week's 7 Shorts ≈ 7 min, a 35-min sleep prayer ≈ 15 min including render).
 3. `pip install fonttools --break-system-packages -q` is not needed (fonts are committed). Check `ffmpeg` exists.
 4. `config.json` holds the voice (`grmNvOIiKqGVQEIGb9XO`, Naveen's "Crist's Blessings" ElevenLabs voice),
    Metricool brand id `7503136`, timezone.
