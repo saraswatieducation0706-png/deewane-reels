@@ -1,0 +1,142 @@
+[
+ {
+  "id": "s1",
+  "date": "2026-12-28",
+  "template": "B",
+  "scene": "hills_sunset",
+  "seed": 93,
+  "music_key": "A",
+  "cover": ["Still", "waters"],
+  "title": "Time off, but your mind still won't switch off? Hear Psalm 23:2",
+  "description": "For the in-between days after Christmas, when you have time to rest but can't: He maketh me to lie down. Psalm 23:2 (KJV).\n\nA new prayer every morning, with longer prayers and Bible stories every week.\n\n🌙 Can't sleep? Our full guided sleep prayers are on the channel: open Christ's Blessings and look under Videos.\n\n#psalm23 #rest #prayer #lordismyshepherd #bibleverse #christianshorts",
+  "tags": ["psalm 23 2", "he maketh me to lie down", "still waters", "prayer for rest", "can't switch off", "the lord is my shepherd"],
+  "segments": [
+   {"role": "hook", "text": "The holidays are here, but your mind still won't switch off?"},
+   {"role": "ref", "text": "Psalm 23, verse 2.", "label": "Psalm 23:2"},
+   {"role": "verse", "text": "He maketh me to lie down in green pastures: he leadeth me beside the still waters.", "label": "Psalm 23:2"},
+   {"role": "reflection", "text": "People who keep sheep say a flock won't lie down while it's hungry, thirsty or afraid. So a good shepherd takes care of all three first. Now notice who does the work in this verse. He maketh me. He leadeth me. Rest isn't one more job for you to get right this week. It's something the Shepherd gives. Let Him lead you to quiet water today."},
+   {"role": "prayer", "text": "Good Shepherd, my mind is busy. Lead me beside Your still waters, and help me rest. Amen."},
+   {"role": "close", "text": "Our full Psalm 23 sleep prayer is on the channel tonight. Save it for bedtime."}
+  ]
+ },
+ {
+  "id": "s2",
+  "date": "2026-12-29",
+  "template": "C",
+  "scene": "dark_gold",
+  "seed": 94,
+  "music_key": "F",
+  "cover": ["Safe", "travels"],
+  "title": "Saying goodbye as family heads home? Pray this over their journey",
+  "description": "A short prayer for the people you love as they travel home after the holidays. Psalm 121:8 (KJV).\n\nA new prayer every morning, with longer prayers and Bible stories every week.\n\n🌙 Can't sleep? Our full guided sleep prayers are on the channel: open Christ's Blessings and look under Videos.\n\n#travelprayer #psalm121 #familyprayer #prayer #bibleverse #christianshorts",
+  "tags": ["psalm 121 8", "prayer for travel", "prayer for family travelling", "going out and coming in", "saying goodbye after christmas", "safe journey prayer"],
+  "segments": [
+   {"role": "hook", "text": "Hugging someone goodbye this week as they head home? Pray this over them."},
+   {"role": "ref", "text": "Psalm 121, verse 8.", "label": "Psalm 121:8"},
+   {"role": "verse", "text": "The LORD shall preserve thy going out and thy coming in from this time forth, and even for evermore.", "label": "Psalm 121:8"},
+   {"role": "reflection", "text": "Psalm 121 is one of the songs pilgrims sang on the long roads up to Jerusalem and home again. Going out and coming in covers the whole trip: the car packed at the door, the airport queue, the late arrival, the text that says we're home. You can't ride along with everyone you love. But the Lord goes with every one of them."},
+   {"role": "prayer", "text": "Lord, keep the ones I love on every road, and bring them safely home. Amen."},
+   {"role": "close", "text": "Type the name of someone travelling this week, and we'll pray for them too."}
+  ]
+ },
+ {
+  "id": "s3",
+  "date": "2026-12-30",
+  "template": "D",
+  "scene": "candle",
+  "seed": 95,
+  "music_key": "E",
+  "cover": ["Face", "forward"],
+  "title": "This year didn't go the way you planned? Read what Paul did next",
+  "description": "For anyone looking back on a year that didn't go to plan: forgetting those things which are behind. Philippians 3:13-14 (KJV).\n\nA new prayer every morning, with longer prayers and Bible stories every week.\n\n🌙 Can't sleep? Our full guided sleep prayers are on the channel: open Christ's Blessings and look under Videos.\n\n#philippians3 #newyear #encouragement #prayer #bibleverse #christianshorts",
+  "tags": ["philippians 3 13-14", "forgetting those things which are behind", "i press toward the mark", "year that didn't go to plan", "letting go of the past", "end of year encouragement"],
+  "segments": [
+   {"role": "hook", "text": "This year didn't turn out the way you planned? You're in good company."},
+   {"role": "ref", "text": "Philippians 3, verses 13 and 14.", "label": "Philippians 3:13-14"},
+   {"role": "verse", "text": "Brethren, I count not myself to have apprehended: but this one thing I do, forgetting those things which are behind, and reaching forth unto those things which are before, I press toward the mark for the prize of the high calling of God in Christ Jesus.", "label": "Philippians 3:13-14"},
+   {"role": "reflection", "text": "Paul had a past he wasn't proud of. A few verses earlier he admits he once persecuted the church. And he starts here by saying he hasn't arrived yet. Forgetting doesn't mean pretending the past never happened. It means the past no longer holds the steering wheel. You don't have to fix this whole year by Friday. Just turn and face forward, toward Jesus."},
+   {"role": "prayer", "text": "Lord, I give You what's behind me. Turn my face toward You for the year ahead. Amen."},
+   {"role": "close", "text": "What are you leaving behind this year? Tell us below."}
+  ]
+ },
+ {
+  "id": "s4",
+  "date": "2026-12-31",
+  "template": "E",
+  "scene": "parchment",
+  "seed": 96,
+  "music_key": "Bb",
+  "cover": ["Beginning", "to end"],
+  "title": "New Year's Eve: pray this over the year ahead before midnight",
+  "description": "A New Year's Eve prayer: the eyes of the LORD from the beginning of the year even unto the end of the year. Deuteronomy 11:12 (KJV).\n\nA new prayer every morning, with longer prayers and Bible stories every week.\n\n🌙 Can't sleep? Our full guided sleep prayers are on the channel: open Christ's Blessings and look under Videos.\n\n#newyearseve #newyearprayer #deuteronomy11 #prayer #bibleverse #christianshorts",
+  "tags": ["deuteronomy 11 12", "new year's eve prayer", "prayer for the new year", "from the beginning of the year", "pray with me", "god watches over me"],
+  "segments": [
+   {"role": "hook", "text": "It's New Year's Eve. Before the countdown, pray with me over the year ahead."},
+   {"role": "ref", "text": "Deuteronomy 11, verse 12.", "label": "Deuteronomy 11:12"},
+   {"role": "verse", "text": "A land which the LORD thy God careth for: the eyes of the LORD thy God are always upon it, from the beginning of the year even unto the end of the year.", "label": "Deuteronomy 11:12"},
+   {"role": "reflection", "text": "Moses said this about the land God's people were about to enter. Unlike Egypt, it had no great river to depend on. It needed rain, season by season. And God said His eyes would be on it from the first day of the year to the last. You don't know what next year holds. But you can step into it knowing whose eyes are on you."},
+   {"role": "prayer", "text": "Father, I give You this coming year. Keep Your eyes on me and the ones I love. Amen."},
+   {"role": "close", "text": "Our New Year's Eve sleep prayer is on the channel tonight."}
+  ]
+ },
+ {
+  "id": "s5",
+  "date": "2027-01-01",
+  "template": "A",
+  "scene": "sunrise_lake",
+  "seed": 97,
+  "music_key": "D",
+  "cover": ["A new", "thing"],
+  "title": "Happy New Year: carrying last year into today? Listen to this",
+  "description": "A New Year's Day prayer: Behold, I will do a new thing. Isaiah 43:18-19 (KJV).\n\nA new prayer every morning, with longer prayers and Bible stories every week.\n\n🌙 Can't sleep? Our full guided sleep prayers are on the channel: open Christ's Blessings and look under Videos.\n\n#happynewyear #newyear #isaiah43 #newbeginnings #bibleverse #christianshorts",
+  "tags": ["isaiah 43 18-19", "behold i will do a new thing", "new year's day prayer", "happy new year", "new beginnings", "a way in the wilderness"],
+  "segments": [
+   {"role": "hook", "text": "Happy New Year. If you're carrying last year into today, listen to this."},
+   {"role": "ref", "text": "Isaiah 43, verses 18 and 19.", "label": "Isaiah 43:18-19"},
+   {"role": "verse", "text": "Remember ye not the former things, neither consider the things of old. Behold, I will do a new thing; now it shall spring forth; shall ye not know it? I will even make a way in the wilderness, and rivers in the desert.", "label": "Isaiah 43:18-19"},
+   {"role": "reflection", "text": "God spoke these words to people far from home. Their greatest memory was the Red Sea, when He made a road through the water. Now He tells them not to stay looking back, even at the good old days. He isn't finished. A way in the wilderness. Rivers in the desert. Whatever this year brings, the God of new beginnings is still at work."},
+   {"role": "prayer", "text": "Lord, as this year begins, open my eyes to the new things You are doing. Amen."},
+   {"role": "close", "text": "Happy New Year from Christ's Blessings. Share this with a friend today."}
+  ]
+ },
+ {
+  "id": "s6",
+  "date": "2027-01-02",
+  "template": "B",
+  "scene": "forest_fork",
+  "seed": 98,
+  "music_key": "G",
+  "cover": ["Start", "again"],
+  "title": "Already broken a New Year's resolution? Read this before you quit",
+  "description": "For anyone who's already slipped on a New Year's resolution: he knoweth our frame. Psalm 103:13-14 (KJV).\n\nA new prayer every morning, with longer prayers and Bible stories every week.\n\n🌙 Can't sleep? Our full guided sleep prayers are on the channel: open Christ's Blessings and look under Videos.\n\n#newyearsresolution #psalm103 #grace #encouragement #bibleverse #christianshorts",
+  "tags": ["psalm 103 14", "he knoweth our frame", "new year's resolution", "broke my resolution", "starting again", "god is patient with me"],
+  "segments": [
+   {"role": "hook", "text": "Two days in, and you've already broken a New Year's resolution?"},
+   {"role": "ref", "text": "Psalm 103, verses 13 and 14.", "label": "Psalm 103:13-14"},
+   {"role": "verse", "text": "Like as a father pitieth his children, so the LORD pitieth them that fear him. For he knoweth our frame; he remembereth that we are dust.", "label": "Psalm 103:13-14"},
+   {"role": "reflection", "text": "David doesn't say God is shocked by our weakness. He says God knows our frame, the way a builder knows the timber he's working with. He remembers we are dust. That isn't an insult. It's compassion, like a father being gentle with a child learning to walk. A stumble on day two doesn't end the year. Get up, and start again today."},
+   {"role": "prayer", "text": "Father, thank You for being patient with me. Help me begin again today, with You. Amen."},
+   {"role": "close", "text": "What's one small thing you're starting again? Tell us below. We're cheering you on."}
+  ]
+ },
+ {
+  "id": "s7",
+  "date": "2027-01-03",
+  "template": "A",
+  "scene": "dawn_lake",
+  "seed": 99,
+  "music_key": "C",
+  "cover": ["A new", "road"],
+  "title": "Facing something you've never done before? Read Joshua 3:4",
+  "description": "For the first Sunday of the year, and anything new you're facing: ye have not passed this way heretofore. Joshua 3:4 (KJV).\n\nA new prayer every morning, with longer prayers and Bible stories every week.\n\n🌙 Can't sleep? Our full guided sleep prayers are on the channel: open Christ's Blessings and look under Videos.\n\n#joshua3 #newyear #faith #courage #bibleverse #christianshorts",
+  "tags": ["joshua 3 4", "ye have not passed this way heretofore", "crossing the jordan", "facing something new", "prayer for the new year", "first sunday of the year"],
+  "segments": [
+   {"role": "hook", "text": "Starting something this year that you've never done before?"},
+   {"role": "ref", "text": "Joshua 3, verse 4.", "label": "Joshua 3:4"},
+   {"role": "verse", "text": "Yet there shall be a space between you and it, about two thousand cubits by measure: come not near unto it, that ye may know the way by which ye must go: for ye have not passed this way heretofore.", "label": "Joshua 3:4"},
+   {"role": "reflection", "text": "Israel stood at the Jordan with a new leader, a flooded river and a road nobody had walked. So God gave them one instruction: watch the ark, the sign of His presence, and follow it. Leave a space, so everyone can see it. You have not passed this way before. You don't need the whole map for this year. Keep your eyes on Him, and take the next step."},
+   {"role": "prayer", "text": "Lord, I haven't walked this way before. Go ahead of me, and help me follow. Amen."},
+   {"role": "close", "text": "The full story of the Jordan crossing came out last night on our channel."}
+  ]
+ }
+]

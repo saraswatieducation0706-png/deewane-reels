@@ -158,20 +158,76 @@ class HinglishVoice:
             self.torch.cuda.empty_cache()
 
 
+ONNX_RELEASE = "https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/"
+
+
+def _kokoro_onnx():
+    """Kokoro-82M as ONNX (fp32 model: faster than int8 on cloud CPUs). Downloads ~350 MB from GitHub once."""
+    try:
+        from kokoro_onnx import Kokoro
+    except ImportError:
+        r = subprocess.run([sys.executable, "-m", "pip", "install", "-q", "--break-system-packages", "kokoro-onnx",
+                            "soundfile"], capture_output=True)
+        if r.returncode:
+            return None
+        importlib.invalidate_caches()
+        from kokoro_onnx import Kokoro
+    d = os.path.join(CACHE, "kokoro-onnx"); os.makedirs(d, exist_ok=True)
+    for f in ("kokoro-v1.0.onnx", "voices-v1.0.bin"):
+        dst = os.path.join(d, f)
+        if not os.path.exists(dst):
+            print(f"DIG Voice: downloading {f} (kokoro-onnx, GitHub)", file=sys.stderr, flush=True)
+            r = subprocess.run(["curl", "-sfL", "-o", dst + ".part", ONNX_RELEASE + f])
+            if r.returncode:
+                return None
+            os.replace(dst + ".part", dst)
+    return Kokoro(os.path.join(d, "kokoro-v1.0.onnx"), os.path.join(d, "voices-v1.0.bin"))
+
+
 # ---------------------------------------------------------------- American English (Kokoro)
 class USVoice:
     """American male. speak(text, speed) -> (float32 mono numpy 24 kHz, words [(word, start_s, end_s)])."""
     VOICE_ID = US["voice_id"]
 
     def __init__(self):
-        import torch
-        if not torch.cuda.is_available():
-            torch.set_num_threads(max(1, os.cpu_count() or 4))
-        from kokoro import KPipeline
-        self.p = KPipeline(lang_code="a", repo_id=US["model_repo"])
+        self.onnx = None
+        try:
+            import torch
+            if not torch.cuda.is_available():
+                torch.set_num_threads(max(1, os.cpu_count() or 4))
+            from kokoro import KPipeline
+            self.p = KPipeline(lang_code="a", repo_id=US["model_repo"])
+        except ImportError:
+            # Cloud runs where download.pytorch.org / huggingface.co are blocked (Dec 2026): the same Kokoro-82M
+            # model as ONNX from GitHub releases (kokoro-onnx, MIT; model Apache-2.0), pip install kokoro-onnx.
+            self.onnx = _kokoro_onnx()
+            if self.onnx is None:
+                raise
+
+    def _speak_onnx(self, text, speed):
+        """ONNX backend: one call per sentence; word timings spread over each sentence by length."""
+        import numpy as np
+        parts = [p for p in re.split(r"(?<=[.!?;:])\s+", text) if p.strip()] or [text]
+        audio, words, off = [], [], 0.0
+        for part in parts:
+            a, sr = self.onnx.create(part, voice=US["voice"], speed=float(speed or US["default_speed"]), lang="en-us")
+            a = np.asarray(a, dtype=np.float32)
+            if sr != SR:
+                raise RuntimeError(f"kokoro-onnx returned {sr} Hz")
+            dur = len(a) / SR
+            ws = part.split()
+            wts = [len(w) + 2.0 * bool(re.search(r"[.,!?;:]$", w)) + 1.0 for w in ws]
+            tot, acc, lead, span = sum(wts) or 1.0, 0.0, 0.05, max(0.1, dur - 0.2)
+            for w, x in zip(ws, wts):
+                words.append((w.strip(".,!?;:\"'()"), off + lead + span * acc / tot, off + lead + span * (acc + x) / tot))
+                acc += x
+            audio.append(a); off += dur
+        return np.concatenate(audio), words
 
     def speak(self, text, speed=None):
         import numpy as np
+        if self.onnx is not None:
+            return self._speak_onnx(text, speed)
         audio, words, off = [], [], 0.0
         for r in self.p(text, voice=US["voice"], speed=float(speed or US["default_speed"])):
             a = np.asarray(r.audio, dtype=np.float32)
