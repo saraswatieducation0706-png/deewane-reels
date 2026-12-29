@@ -1,0 +1,74 @@
+[
+ {
+  "n": 1,
+  "url": "https://govtjobguru.in/jobs/uiic-assistant-recruitment-2026-27/",
+  "ok": true,
+  "status": 200,
+  "type": "html",
+  "chars": 16073,
+  "file": "001.md"
+ },
+ {
+  "n": 2,
+  "url": "https://govtjobguru.in/jobs/nlc-junior-engineer-trainee-recruitment-2026-27/",
+  "ok": true,
+  "status": 200,
+  "type": "html",
+  "chars": 15410,
+  "file": "002.md"
+ },
+ {
+  "n": 3,
+  "url": "https://www.sarkariexam.com/uiic-assistant-2027/",
+  "ok": true,
+  "status": 200,
+  "type": "html",
+  "chars": 13722,
+  "file": "003.md"
+ },
+ {
+  "n": 4,
+  "url": "file: https://uiic.co.in/web/sites/default/files/Recruitment_UiiC/Uiic-assistant-notification-2026.pdf",
+  "ok": false,
+  "status": 403,
+  "type": "file",
+  "chars": 0,
+  "file": "004.pdf"
+ },
+ {
+  "n": 5,
+  "url": "https://www.fresherslive.com/articles/ntpc-assistant-officer-recruitment-2026-3093338",
+  "ok": true,
+  "status": 200,
+  "type": "html",
+  "chars": 12519,
+  "file": "005.md"
+ },
+ {
+  "n": 6,
+  "url": "https://www.govtjobguru.in/?s=NTPC",
+  "ok": true,
+  "status": 200,
+  "type": "html",
+  "chars": 25746,
+  "file": "006.md"
+ },
+ {
+  "n": 7,
+  "url": "https://www.sarkariexam.com/?s=NTPC",
+  "ok": true,
+  "status": 200,
+  "type": "html",
+  "chars": 6286,
+  "file": "007.md"
+ },
+ {
+  "n": 8,
+  "url": "https://www.ntpc.co.in/careers",
+  "ok": true,
+  "status": 200,
+  "type": "html",
+  "chars": 1620,
+  "file": "008.md"
+ }
+]
