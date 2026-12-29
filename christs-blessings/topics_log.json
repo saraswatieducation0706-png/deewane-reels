@@ -567,5 +567,138 @@
   "theme": "A Morning Prayer for Advent | The Dayspring from on High (Zacharias' Song, Luke 1, KJV)",
   "ref": "Luke 1:64-79; Psalm 143:8; Psalm 90:14",
   "template": "morning prayer (Advent)"
+ },
+ {
+  "week": "2026-12-28",
+  "id": "s2",
+  "theme": "Saying goodbye as family heads home? Pray this over their journey",
+  "ref": "Psalm 121:8",
+  "template": "C"
+ },
+ {
+  "week": "2026-12-28",
+  "id": "s3",
+  "theme": "This year didn't go the way you planned? Read what Paul did next",
+  "ref": "Philippians 3:13-14",
+  "template": "D"
+ },
+ {
+  "week": "2026-12-28",
+  "id": "s4",
+  "theme": "New Year's Eve: pray this over the year ahead before midnight",
+  "ref": "Deuteronomy 11:12",
+  "template": "E"
+ },
+ {
+  "week": "2026-12-28",
+  "id": "s5",
+  "theme": "Happy New Year: carrying last year into today? Listen to this",
+  "ref": "Isaiah 43:18-19",
+  "template": "A"
+ },
+ {
+  "week": "2026-12-28",
+  "id": "s6",
+  "theme": "Already broken a New Year's resolution? Read this before you quit",
+  "ref": "Psalm 103:13-14",
+  "template": "B"
+ },
+ {
+  "week": "2026-12-28",
+  "id": "s7",
+  "theme": "Facing something you've never done before? Read Joshua 3:4",
+  "ref": "Joshua 3:4",
+  "template": "A"
+ },
+ {
+  "week": "2026-12-28",
+  "id": "long1",
+  "theme": "The LORD Is My Shepherd | A Psalm 23 Sleep Prayer for the Quiet Days After Christmas (KJV)",
+  "ref": "Psalm 23:1-6; Isaiah 40:11; Psalm 127:2",
+  "template": "sleep prayer"
+ },
+ {
+  "week": "2026-12-28",
+  "id": "long2",
+  "theme": "My Times Are in Thy Hand | A New Year's Eve Sleep Prayer to Leave This Year with God (KJV)",
+  "ref": "Ecclesiastes 3:1, 4; Psalm 77:11; Psalm 103:12; Psalm 31:14-15; Deuteronomy 11:12; Hebrews 13:8; Philippians 1:6; Psalm 121:8; Psalm 3:5",
+  "template": "sleep prayer (New Year's Eve)"
+ },
+ {
+  "week": "2026-12-28",
+  "id": "long3",
+  "theme": "Crossing the Jordan Explained | Joshua 3-4, the Ark, the Flood and Twelve Stones (KJV)",
+  "ref": "Joshua 1:2; 3:1-17; 4:1-9, 19-24; Numbers 14:8; Isaiah 43:2",
+  "template": "Bible story explained"
+ },
+ {
+  "week": "2027-01-04",
+  "id": "s1",
+  "theme": "First Monday back and your mind is already racing? Psalm 62:5",
+  "ref": "Psalm 62:5",
+  "template": "B"
+ },
+ {
+  "week": "2027-01-04",
+  "id": "s2",
+  "theme": "Doing work nobody notices or thanks you for? Read Colossians 3:23",
+  "ref": "Colossians 3:23",
+  "template": "D"
+ },
+ {
+  "week": "2027-01-04",
+  "id": "s3",
+  "theme": "Decorations down, and Christmas feels over? Remember the wise men",
+  "ref": "Matthew 2:10",
+  "template": "C"
+ },
+ {
+  "week": "2027-01-04",
+  "id": "s4",
+  "theme": "Dark, cold January morning? Pray this with me before your phone",
+  "ref": "Psalm 5:3",
+  "template": "E"
+ },
+ {
+  "week": "2027-01-04",
+  "id": "s5",
+  "theme": "Everyone's new year posts making you feel behind? Hear Galatians 6:4",
+  "ref": "Galatians 6:4",
+  "template": "A"
+ },
+ {
+  "week": "2027-01-04",
+  "id": "s6",
+  "theme": "Holding it all together, and holding it all in? Read Psalm 62:8",
+  "ref": "Psalm 62:8",
+  "template": "B"
+ },
+ {
+  "week": "2027-01-04",
+  "id": "s7",
+  "theme": "Before a new week starts, receive this blessing of peace",
+  "ref": "2 Thessalonians 3:16",
+  "template": "C"
+ },
+ {
+  "week": "2027-01-04",
+  "id": "long1",
+  "theme": "Truly My Soul Waiteth upon God | A Psalm 62 Sleep Prayer for a Busy Mind (KJV)",
+  "ref": "Psalm 62:1-2, 5-8; Exodus 33:14; Psalm 116:7",
+  "template": "sleep prayer"
+ },
+ {
+  "week": "2027-01-04",
+  "id": "long2",
+  "theme": "Lay It Out and Look Up | A Guided Morning Prayer for the New Year from Psalm 5 (KJV)",
+  "ref": "Mark 1:35; Psalm 5:1-3, 8, 11-12; James 1:5; Psalm 19:14; Isaiah 50:4; 2 Corinthians 13:14",
+  "template": "morning prayer"
+ },
+ {
+  "week": "2027-01-04",
+  "id": "long3",
+  "theme": "The Wise Men Explained | Matthew 2, the Star, Herod and Three Gifts (Epiphany Bible Story, KJV)",
+  "ref": "Matthew 2:1-12; Isaiah 60:3; Micah 5:2 (Matthew 2:6); Numbers 24:17; John 8:12",
+  "template": "Bible story explained"
  }
 ]
