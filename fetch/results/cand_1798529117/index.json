@@ -1,0 +1,104 @@
+[
+ {
+  "n": 1,
+  "url": "https://www.freejobalert.com/articles/nmdc-junior-associate-junior-engineer-recruitment-2026-3093980",
+  "ok": true,
+  "status": 200,
+  "type": "html",
+  "chars": 57170,
+  "file": "001.md"
+ },
+ {
+  "n": 2,
+  "url": "https://www.freejobalert.com/articles/nlc-junior-engineer-trainee-recruitment-2027-3092407",
+  "ok": true,
+  "status": 200,
+  "type": "html",
+  "chars": 58477,
+  "file": "002.md"
+ },
+ {
+  "n": 3,
+  "url": "https://www.freejobalert.com/articles/cgssb-sub-engineer-recruitment-2026-3084095",
+  "ok": true,
+  "status": 200,
+  "type": "html",
+  "chars": 56773,
+  "file": "003.md"
+ },
+ {
+  "n": 4,
+  "url": "https://www.freejobalert.com/articles/uiic-assistant-recruitment-2026-3093749",
+  "ok": true,
+  "status": 200,
+  "type": "html",
+  "chars": 59696,
+  "file": "004.md"
+ },
+ {
+  "n": 5,
+  "url": "https://www.freejobalert.com/articles/ntpc-assistant-officer-recruitment-2026-3093338",
+  "ok": true,
+  "status": 200,
+  "type": "html",
+  "chars": 46467,
+  "file": "005.md"
+ },
+ {
+  "n": 6,
+  "url": "https://www.nmdc.co.in/careers",
+  "ok": true,
+  "status": 200,
+  "type": "html",
+  "chars": 38,
+  "file": "006.md"
+ },
+ {
+  "n": 7,
+  "url": "https://www.nlcindia.in/new_website/careers/jobs.htm",
+  "ok": false,
+  "error": "ConnectTimeout: HTTPSConnectionPool(host='www.nlcindia.in', port=443): Max retries exceeded with url: /new_website/careers/jobs.htm (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.nlcindia.in', port=443) at"
+ },
+ {
+  "n": 8,
+  "url": "https://vyapam.cgstate.gov.in",
+  "ok": false,
+  "error": "ConnectTimeout: HTTPSConnectionPool(host='vyapam.cgstate.gov.in', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='vyapam.cgstate.gov.in', port=443) at 0x7f64467eb110>"
+ },
+ {
+  "n": 9,
+  "url": "https://uiic.co.in/en/recruitment",
+  "ok": false,
+  "status": 403,
+  "type": "html",
+  "chars": 41,
+  "file": "009.md"
+ },
+ {
+  "n": 10,
+  "url": "https://careers.ntpc.co.in/recruitment/",
+  "ok": false,
+  "status": 403,
+  "type": "html",
+  "chars": 160,
+  "file": "010.md"
+ },
+ {
+  "n": 11,
+  "url": "https://www.govtjobguru.in/?s=NMDC",
+  "ok": true,
+  "status": 200,
+  "type": "html",
+  "chars": 24682,
+  "file": "011.md"
+ },
+ {
+  "n": 12,
+  "url": "https://www.sarkariexam.com/?s=NMDC",
+  "ok": true,
+  "status": 200,
+  "type": "html",
+  "chars": 3027,
+  "file": "012.md"
+ }
+]
