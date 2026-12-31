@@ -1,0 +1,86 @@
+{
+ "out": "Day65_reel.mp4",
+ "footer": "Day 65/90  •  36 days to GATE 2027",
+ "welcome": false,
+ "scenes": [
+  {
+   "kind": "hook",
+   "title": [
+    "DAY 65/90",
+    "OPS RESEARCH"
+   ],
+   "sub": "Find the shortest path to your goal",
+   "voice": "Happy new year! Let's start it by finding the shortest path to GATE. Day sixty five of the GATE Mechanical ninety days challenge."
+  },
+  {
+   "kind": "card",
+   "title": "Today's Topic",
+   "lines": [
+    "Industrial Engineering",
+    "Operations Research"
+   ],
+   "voice": "We stay with industrial engineering. Today's topic is operations research, with thirty six days left for GATE."
+  },
+  {
+   "kind": "steps",
+   "title": "Cover Today",
+   "steps": [
+    "LP: graphical & simplex",
+    "Transportation & assignment",
+    "PERT / CPM: critical path",
+    "Queues: M/M/1 basics"
+   ],
+   "voice": "Start with linear programming, graphical and simplex. Then transportation and assignment problems. Next, PERT and CPM networks. Finish with simple queuing models."
+  },
+  {
+   "kind": "card",
+   "title": "Quick Tip",
+   "lines": [
+    "PERT: te = (a + 4m + b) / 6",
+    "Variance = ((b − a) / 6)²",
+    "a, m, b = 2, 5, 14: te = 6, var = 4"
+   ],
+   "voice": "Quick tip. PERT expected time is a plus four m plus b, over six. Variance is b minus a over six, squared. Two, five, fourteen gives six and four."
+  },
+  {
+   "kind": "dates",
+   "title": "Today's Plan",
+   "lines": [
+    [
+     "Practice PDF",
+     "Telegram, now"
+    ],
+    [
+     "Test (₹1 course)",
+     "7 to 9 PM"
+    ],
+    [
+     "Take test",
+     "Telegram link / website"
+    ],
+    [
+     "Toppers",
+     "Next reel"
+    ]
+   ],
+   "voice": "Grab the free practice PDF on Telegram now. Tonight's test runs seven to nine P M, through our Telegram channel link or our website, on mobile or laptop."
+  },
+  {
+   "kind": "toppers",
+   "title": "Day 64 Toppers",
+   "entries": [
+    {
+     "rank": 1,
+     "name": "Rajeev Kumar",
+     "marks": "2/30"
+    },
+    {
+     "rank": 2,
+     "name": "Marndi",
+     "marks": "1.33/30"
+    }
+   ],
+   "voice": "Congratulations to our day sixty four toppers! Rajeev Kumar takes rank one, and Marndi is rank two."
+  }
+ ]
+}
