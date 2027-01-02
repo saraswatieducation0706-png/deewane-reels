@@ -36,7 +36,7 @@ Two scheduled tasks run this runbook:
    Metricool brand id `7503136`, timezone.
 
 "Next week" = the Monday after the run date. `python3 $CB/tooling/slots.py <monday>` prints the IST posting
-times (Shorts 07:00 US Eastern daily; long videos 20:00 US Eastern on Monday, Thursday and Saturday). The script
+times (Shorts 07:00 US Eastern daily; long videos 00:30 US Pacific on Monday, Thursday and Saturday). The script
 handles US daylight-saving changes.
 
 ## 1. Weekly scripts task
@@ -132,8 +132,12 @@ handles US daylight-saving changes.
 6. Confirm with `getScheduledPosts` (brand 7503136, next 8 days) that every video is booked once **and at the
    requested IST time**. Metricool's servers run on Madrid time and shift posts by ±1 hour near the European
    clock changes (last Sunday of March and October): on 25 Oct 2026 a 05:30 IST booking was stored as 06:30,
-   and 05:29 as 04:29. If a stored time is off, update the post and re-check; any time between 18:00 and 22:00
-   US Eastern is acceptable for long videos, 06:00–08:00 US Eastern for Shorts.
+   and 05:29 as 04:29. If a stored time is off, update the post and re-check; any time between 00:15 and 02:00
+   US Pacific is acceptable for long videos, 06:00–08:00 US Eastern for Shorts.
+   **YouTube upload quota (2 Jan 2027):** Metricool's YouTube "Video Uploads per day" quota resets at midnight Pacific
+   (13:30 IST) and is shared with the other brand on this Metricool account. Uploads at 06:30 IST (end of the quota day)
+   failed on 30 Dec-1 Jan while 17:30 IST uploads went through. slots.py now gives long videos 00:30 Pacific
+   (14:00 IST, 13:00 during US DST; 03:30 ET on the intended US day), YouTube + Instagram teaser together.
 7. Posting check for the past 7 days: `getScheduledPosts` (now − 7 days → now), per network (YouTube and
    Instagram). Any network with status ERROR, or still PENDING/PUBLISHING > 30 min after its time, and not live
    there through another post: re-book that video once on ONLY the failed network at the next free 2-hour gap
